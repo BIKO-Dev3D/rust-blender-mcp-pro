@@ -1,25 +1,20 @@
-# Contributors and acknowledgments
+# Contributors
 
-## Project leadership
+![Project lead, AI development team and upstream author](docs/brand/team.svg)
 
-[Abdellah Oubouhouch](https://github.com/abdellah-oubouhouch) directed Rust Blender MCP Pro, selected the workloads and reviewed the results.
+| Contributor | Role | Contribution |
+|---|---|---|
+| [Abdellah Oubouhouch](https://github.com/abdellah-oubouhouch) | Project lead | Directed development, selected workloads and reviewed results. |
+| ChatGPT Codex | AI development lead | Led implementation, benchmark analysis and documentation. |
+| Character | Specialist AI agent | Assisted with character tools and workflows. |
+| Motion | Specialist AI agent | Assisted with animation and motion workflows. |
+| Dynamics | Specialist AI agent | Assisted with simulation and dynamics workflows. |
+| [EL4CTEO](https://github.com/EL4CTEO) | Upstream author | Created the [Rust Blender MCP](https://github.com/EL4CTEO/rust-blender-mcp) foundation. |
 
-## AI assistance
+The three specialist names describe AI roles. GitHub lists linked commit authors separately. Upstream credit identifies the source of the base project and does not imply endorsement.
 
-ChatGPT Codex led implementation and analysis with three specialist AI agents.
+## Source and attribution
 
-| Agent | Area |
-| --- | --- |
-| Character | Character tools and workflows |
-| Motion | Animation and motion workflows |
-| Dynamics | Simulation and dynamics workflows |
+This extension modifies the server, bridge, tool schemas, geometry processing, tests and documentation. The [Blender skills collection](https://github.com/EL4CTEO/blender-skills) served as a reference. The upstream [Apache 2.0 license](LICENSE) is included.
 
-These credits describe AI assistance. The agents have no separate GitHub identities for this project.
-
-## Upstream work
-
-[EL4CTEO](https://github.com/EL4CTEO) authored [rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp), the base for this extension. The [blender-skills](https://github.com/EL4CTEO/blender-skills) collection served as a reference. See the [Apache 2.0 license](LICENSE).
-
-## Publication history
-
-The original [source archive](rust-blender-mcp-pro-0.6.0-source.zip) contains the 204-file snapshot. The browsable edition adds this credits page and a link from the README. The [benchmark study](BENCHMARKS.md) links directly to the evidence.
+[Current source](https://github.com/abdellah-oubouhouch/rust-blender-mcp-pro) · [Original 204-file snapshot](rust-blender-mcp-pro-0.6.0-source.zip) · [Benchmark evidence](BENCHMARKS.md)

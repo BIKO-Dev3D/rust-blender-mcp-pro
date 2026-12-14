@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="210" viewBox="0 0 1120 210" font-family="Arial, Helvetica, sans-serif"><title>Historical comparison of measured MCP traffic and calls</title>
+<rect x="0" y="0" width="1120" height="210" rx="14" fill="#0c1829"/>
+<text x="36" y="43" font-size="19" fill="#a9bbd2" font-weight="700" text-anchor="start">CAMERA-HEAVY SUITE    /    PRO VS BLENDER AUTHORS MCP</text>
+<text x="36" y="127" font-size="58" fill="#57e8e1" font-weight="700" text-anchor="start">94.4%</text>
+<text x="36" y="171" font-size="24" fill="#f5f8ff" font-weight="500" text-anchor="start">fewer payload tokens</text>
+<path d="M373 70v106" stroke="#293d55" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="401" y="127" font-size="58" fill="#57e8e1" font-weight="700" text-anchor="start">37.1%</text>
+<text x="401" y="171" font-size="24" fill="#f5f8ff" font-weight="500" text-anchor="start">less total call time</text>
+<path d="M738 70v106" stroke="#293d55" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="766" y="127" font-size="58" fill="#ff9760" font-weight="700" text-anchor="start">522 / 522</text>
+<text x="766" y="171" font-size="24" fill="#f5f8ff" font-weight="500" text-anchor="start">Pro checks passed</text>
+</svg>

@@ -1,37 +1,98 @@
-# Rust Blender MCP Pro
+![Rust Blender MCP Pro · 0.6.0 · 28 tools · Apache 2.0 · Experimental](docs/brand/hero.svg)
 
-An experimental extension of [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp) for Blender automation. Pro exposes 28 tools, including on-demand argument discovery, camera checks, rigging, retargeting, animation QA, facial controls and garment fitting.
+<p align="center">
+  <a href="#quick-start"><strong>Quick start</strong></a>　·　
+  <a href="docs/pro.md">Tool guide</a>　·　
+  <a href="BENCHMARKS.md">Benchmarks</a>　·　
+  <a href="CONTRIBUTORS.md">Contributors</a>　·　
+  <a href="https://github.com/abdellah-oubouhouch/rust-blender-mcp-pro/archive/refs/heads/main.zip">Download source ↓</a>
+</p>
 
-[Benchmark study](BENCHMARKS.md) · [Usage](docs/pro.md) · [Execution permissions](docs/blender-access.md) · [Tool discovery](docs/pro-info.md) · [Render planning](docs/render-plan.md)
+Control Blender from an MCP client. Ask for a camera check, build an export rig or find a broken animation loop. Pro returns compact summaries and lets you request the details you need.
 
-## What we measured
+[![Abdellah Oubouhouch, project lead · ChatGPT Codex, AI lead · Character, Motion and Dynamics, AI specialists · EL4CTEO, upstream author](docs/brand/team.svg)](CONTRIBUTORS.md)
 
-![Server comparison of payload tokens, total call time and peak memory](docs/server-comparison.svg)
+## Choose a workflow
 
-In a camera-heavy suite of 522 scored calls per server, the tested Pro build used **94.4% fewer serialized payload tokens** and **37.1% less summed call time** than the Blender Authors MCP. These measurements do not establish lower AI bills or faster frame rendering.
+| | Start here | What you can do |
+|---|---|---|
+| 🎥 | [Camera](docs/camera-qa.md) · [Render](docs/render-plan.md) | Find framing issues and check render settings before rendering. |
+| 🦴 | [Rig](docs/rig.md) · [Retarget](docs/retarget.md) | Check a skeleton, build a game rig and transfer motion. |
+| 🎭 | [Facial](docs/facial.md) · [Garment](docs/garment.md) | Adjust expressions and fit a shell to selected faces. |
+| 🏃 | [Animation QA](docs/animation-qa.md) | Flag possible foot sliding and loop discontinuities. |
+| 🧭 | [Workspaces](docs/workspaces.md) · [Editors](docs/editors.md) · [Focus](docs/focus.md) | Switch layouts and bring the right editor into view. |
+| 🔎 | [Tool fields](docs/pro-info.md) · [API](docs/api-search.md) · [Manual](docs/manual-search.md) | Look up one operation without loading every schema. |
 
-![100-cube comparison of median execution, verification time and payload tokens](docs/cube-comparison.svg)
+<details>
+<summary><strong>See the rig comparison from three saved Blender projects</strong></summary>
 
-In a separate 100-cube pilot within Pro 0.6.0, Python through exec took **13.18 ms** median versus **333.01 ms** for dedicated tools. The Python approach reused mesh construction while the dedicated workflow repeated a Blender operator. See the [pilot audit](results/01-grid100-audit.md) for limitations.
+![Orthographic plots of the human and quadruped rest skeletons read from Blender files](docs/rig-preview.png)
 
-## Build from source
+The lines compare joint positions at rest. Matching positions alone cannot establish motion quality. [Read the rig tests and limitations](docs/rig-benchmark.md).
 
-Use a Rust toolchain supporting edition 2024 and a compatible Blender installation. The study used Windows and Blender 5.3 RC. Run these commands from the repository root in PowerShell.
+</details>
+
+## Quick start
+
+**1. Build on Windows.** Use a Rust toolchain supporting edition 2024. From the repository root, run these PowerShell commands.
 
 ~~~powershell
-cargo build --release --locked
-cargo test --locked
+cargo build --release --locked --workspace
+cargo test --locked --workspace
 .\target\release\rust-blender-mcp.exe install --zip Rust-MCP-Pro-Blender.zip
 ~~~
 
-Install the ZIP from disk in Blender and enable the extension. Configure your MCP client to launch the built executable with the argument `--pro`. Check the connection with `session`. Keep the server and bridge from the same build.
+**2. Connect Blender.** Install the ZIP from disk in Blender and enable the extension. Launch the matching server executable from your MCP client with `--pro`. The default execution policy is guarded. [Review permissions](docs/blender-access.md) before allowing broader Python access.
 
-The Rust bridge uses PyO3 to call Blender's Python API. Blender evaluates scenes and renders frames. Dedicated operations can also run native Rust calculations. Guarded execution is the default. Broad Python execution gives scripts access to your computer with your account permissions. Only enable it for trusted clients and code.
+**3. Try a read-only request.** Paste this into your connected client.
 
-## Credits and license
+> List Blender sessions. If more than one is open, ask which to use. Inspect the scene and report the active camera, resolution and frame range. Leave the scene unchanged.
 
-[Abdellah Oubouhouch](https://github.com/abdellah-oubouhouch) directed the project with ChatGPT Codex as development lead and three specialist AI agents covering character, motion and dynamics. The [Blender skills collection](https://github.com/EL4CTEO/blender-skills) served as a reference.
+<details>
+<summary><strong>Client configuration and tool discovery</strong></summary>
 
-This fork modifies the upstream server, bridge, tool schemas, geometry processing, tests and documentation. Original work by EL4CTEO. See the [Apache 2.0 license](LICENSE) and [change history](CHANGELOG.md). Historical benchmark data includes retired tools.
+Replace the example path with the absolute path to your built executable. Merge this entry into your existing client configuration.
 
-[Contributor roles and acknowledgments](CONTRIBUTORS.md) · [Original source archive](rust-blender-mcp-pro-0.6.0-source.zip)
+~~~json
+{
+  "mcpServers": {
+    "blender-pro": {
+      "command": "C:/path/to/target/release/rust-blender-mcp.exe",
+      "args": ["--pro", "--exec", "guarded"]
+    }
+  }
+}
+~~~
+
+Call `session` with `{"action":"list"}` to confirm the bridge. Ask `pro_info` for `{"tool":"render","fields":"action=plan,frames"}` to inspect render planning arguments.
+
+</details>
+
+## Measured performance
+
+[![Historical camera-heavy suite against Blender Authors MCP. Pro used 94.4% fewer payload tokens and 37.1% less summed call time. All 522 Pro checks passed.](docs/brand/stats.svg)](BENCHMARKS.md)
+
+The December 13 suite compared historical builds on Windows with Blender 5.3 RC. Pro returned shorter replies. These figures measure serialized MCP traffic and call time. AI billing and frame rendering speed remain unproven.
+
+**Python won the 100-cube pilot.** Inside Pro 0.6.0, the BMesh workflow took **13.18 ms** median versus **333.01 ms** for the dedicated batch. It built the geometry once. The batch ran a Blender operator for every cube.
+
+<details>
+<summary><strong>Compare time, memory and tokens across both experiments</strong></summary>
+
+![Three servers compared on payload size, total time and memory](docs/server-comparison.svg)
+
+![100-cube strategies compared on call time, time through verification and payload size](docs/cube-comparison.svg)
+
+</details>
+
+[Study and raw data](BENCHMARKS.md) · [Cube pilot audit](results/01-grid100-audit.md) · [Rig benchmark](docs/rig-benchmark.md)
+
+## How it works
+
+![The AI client calls the Rust server. Dedicated tools and Python exec use the bridge to reach Blender.](docs/brand/architecture.svg)
+
+The Rust bridge uses PyO3 to reach Blender’s Python API. Native Rust routines handle supported calculations. Blender evaluates the scene and renders frames. The optional `exec` route runs Python under the selected policy.
+
+---
+
+**Built on [EL4CTEO/rust-blender-mcp](https://github.com/EL4CTEO/rust-blender-mcp)** · [Team and attribution](CONTRIBUTORS.md) · [Apache 2.0](LICENSE) · [Change history](CHANGELOG.md)

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="316" viewBox="0 0 1120 316" font-family="Arial, Helvetica, sans-serif"><title>Dedicated operations and Python execution inside the Rust bridge</title>
+<rect x="0" y="0" width="1120" height="316" rx="14" fill="#0c1829"/>
+<text x="34" y="43" font-size="19" fill="#a9bbd2" font-weight="700" text-anchor="start">REQUEST PATH    /    RUST MCP SERVER AND BRIDGE</text>
+<rect x="28" y="136" width="188" height="88" rx="14" fill="#192c43"/>
+<text x="122" y="172" font-size="24" fill="#f5f8ff" font-weight="700" text-anchor="middle">AI client</text>
+<text x="122" y="202" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">Tool request</text>
+<rect x="256" y="136" width="198" height="88" rx="14" fill="#192c43"/>
+<text x="355" y="172" font-size="24" fill="#57e8e1" font-weight="700" text-anchor="middle">Rust MCP</text>
+<text x="355" y="202" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">Policy + routing</text>
+<rect x="502" y="68" width="337" height="88" rx="14" fill="#192c43"/>
+<text x="670.5" y="104" font-size="24" fill="#57e8e1" font-weight="700" text-anchor="middle">Dedicated tools</text>
+<text x="670.5" y="134" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">Rust checks + PyO3</text>
+<rect x="502" y="204" width="337" height="88" rx="14" fill="#192c43"/>
+<text x="670.5" y="240" font-size="24" fill="#ff9760" font-weight="700" text-anchor="middle">exec</text>
+<text x="670.5" y="270" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">Python script + bpy</text>
+<rect x="887" y="136" width="205" height="88" rx="14" fill="#192c43"/>
+<text x="989.5" y="172" font-size="24" fill="#f5f8ff" font-weight="700" text-anchor="middle">Blender</text>
+<text x="989.5" y="202" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">Scene + render</text>
+<path d="M216 180h38m-9 -7 9 7-9 7M454 180h24v-68h22m-8 -7 8 7-8 7M478 180v68h22m-8 -7 8 7-8 7M839 112h22v68h24m-9 -7 9 7-9 7M839 248h22v-68" stroke="#a9bbd2" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

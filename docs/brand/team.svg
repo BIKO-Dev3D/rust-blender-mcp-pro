@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="174" viewBox="0 0 1120 174" font-family="Arial, Helvetica, sans-serif"><title>Project and upstream credits</title>
+<rect x="6" y="3" width="176" height="168" rx="14" fill="#101e31"/>
+<circle cx="94" cy="50" r="31" stroke="#ff9760" stroke-width="2" fill="#192e45"/>
+<text x="94" y="58" font-size="23" fill="#ff9760" font-weight="700" text-anchor="middle">AO</text>
+<text x="94" y="112" font-size="24" fill="#f5f8ff" font-weight="700" text-anchor="middle">Abdellah</text>
+<text x="94" y="144" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">Project lead</text>
+<rect x="192" y="3" width="176" height="168" rx="14" fill="#101e31"/>
+<circle cx="280" cy="50" r="31" stroke="#57e8e1" stroke-width="2" fill="#192e45"/>
+<text x="280" y="58" font-size="23" fill="#57e8e1" font-weight="700" text-anchor="middle">>_</text>
+<text x="280" y="112" font-size="24" fill="#f5f8ff" font-weight="700" text-anchor="middle">Codex</text>
+<text x="280" y="144" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">AI lead</text>
+<rect x="378" y="3" width="176" height="168" rx="14" fill="#101e31"/>
+<circle cx="466" cy="50" r="31" stroke="#57e8e1" stroke-width="2" fill="#192e45"/>
+<text x="466" y="58" font-size="23" fill="#57e8e1" font-weight="700" text-anchor="middle">01</text>
+<text x="466" y="112" font-size="24" fill="#f5f8ff" font-weight="700" text-anchor="middle">Character</text>
+<text x="466" y="144" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">AI specialist</text>
+<rect x="564" y="3" width="176" height="168" rx="14" fill="#101e31"/>
+<circle cx="652" cy="50" r="31" stroke="#57e8e1" stroke-width="2" fill="#192e45"/>
+<text x="652" y="58" font-size="23" fill="#57e8e1" font-weight="700" text-anchor="middle">02</text>
+<text x="652" y="112" font-size="24" fill="#f5f8ff" font-weight="700" text-anchor="middle">Motion</text>
+<text x="652" y="144" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">AI specialist</text>
+<rect x="750" y="3" width="176" height="168" rx="14" fill="#101e31"/>
+<circle cx="838" cy="50" r="31" stroke="#57e8e1" stroke-width="2" fill="#192e45"/>
+<text x="838" y="58" font-size="23" fill="#57e8e1" font-weight="700" text-anchor="middle">03</text>
+<text x="838" y="112" font-size="24" fill="#f5f8ff" font-weight="700" text-anchor="middle">Dynamics</text>
+<text x="838" y="144" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">AI specialist</text>
+<rect x="936" y="3" width="176" height="168" rx="14" fill="#101e31"/>
+<circle cx="1024" cy="50" r="31" stroke="#ff9760" stroke-width="2" fill="#192e45"/>
+<text x="1024" y="58" font-size="23" fill="#ff9760" font-weight="700" text-anchor="middle">EL</text>
+<text x="1024" y="112" font-size="24" fill="#f5f8ff" font-weight="700" text-anchor="middle">EL4CTEO</text>
+<text x="1024" y="144" font-size="19" fill="#a9bbd2" font-weight="500" text-anchor="middle">Upstream</text>
+</svg>

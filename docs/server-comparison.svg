@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="697" viewBox="0 0 1040 697" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>Camera-heavy workload</title><desc>01     /     522 SCORED CALLS PER SERVER. 13 Dec 2026    /    Windows · Blender 5.3 RC    /    Reply detail varied. Payload counts exclude model context.</desc>
+<rect width="1040" height="697" rx="22" fill="#0d1726"/>
+<path d="M36 31h30" stroke="#52e4bf" stroke-width="5"/>
+<text x="80" y="37" font-size="16" fill="#52e4bf" font-weight="700" text-anchor="start">RUST BLENDER MCP PRO     /     01     /     522 SCORED CALLS PER SERVER</text>
+<text x="34" y="84" font-size="36" fill="#f3f7ff" font-weight="700" text-anchor="start">Camera-heavy workload</text>
+<text x="1004" y="81" font-size="18" fill="#b2c2d7" font-weight="500" text-anchor="end">Lower is better</text>
+<rect x="20" y="110" width="1000" height="166" fill="#152337" rx="14"/>
+<text x="38" y="144" font-size="22" fill="#f3f7ff" font-weight="700" text-anchor="start">Serialized payload tokens · requests and full replies</text>
+<text x="38" y="180" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Blender Authors MCP</text>
+<rect x="273" y="165" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="165" width="127.219" height="16" rx="3" fill="#89b6ff"/>
+<text x="997" y="180" font-size="21" fill="#89b6ff" font-weight="700" text-anchor="end">988,313</text>
+<text x="38" y="217" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Rust extended</text>
+<rect x="273" y="202" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="202" width="574.000" height="16" rx="3" fill="#ffae76"/>
+<text x="997" y="217" font-size="21" fill="#ffae76" font-weight="700" text-anchor="end">4,459,157</text>
+<text x="38" y="254" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Rust Pro</text>
+<rect x="273" y="239" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="239" width="7.091" height="16" rx="3" fill="#52e4bf"/>
+<text x="997" y="254" font-size="21" fill="#52e4bf" font-weight="700" text-anchor="end">55,085</text>
+<rect x="20" y="287" width="1000" height="166" fill="#152337" rx="14"/>
+<text x="38" y="321" font-size="22" fill="#f3f7ff" font-weight="700" text-anchor="start">Total time across scored calls</text>
+<text x="38" y="357" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Blender Authors MCP</text>
+<rect x="273" y="342" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="342" width="574.000" height="16" rx="3" fill="#89b6ff"/>
+<text x="997" y="357" font-size="21" fill="#89b6ff" font-weight="700" text-anchor="end">45.25 s</text>
+<text x="38" y="394" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Rust extended</text>
+<rect x="273" y="379" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="379" width="357.337" height="16" rx="3" fill="#ffae76"/>
+<text x="997" y="394" font-size="21" fill="#ffae76" font-weight="700" text-anchor="end">28.17 s</text>
+<text x="38" y="431" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Rust Pro</text>
+<rect x="273" y="416" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="416" width="361.296" height="16" rx="3" fill="#52e4bf"/>
+<text x="997" y="431" font-size="21" fill="#52e4bf" font-weight="700" text-anchor="end">28.48 s</text>
+<rect x="20" y="464" width="1000" height="166" fill="#152337" rx="14"/>
+<text x="38" y="498" font-size="22" fill="#f3f7ff" font-weight="700" text-anchor="start">Peak observed working set · Blender and server</text>
+<text x="38" y="534" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Blender Authors MCP</text>
+<rect x="273" y="519" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="519" width="574.000" height="16" rx="3" fill="#89b6ff"/>
+<text x="997" y="534" font-size="21" fill="#89b6ff" font-weight="700" text-anchor="end">357.39 MiB</text>
+<text x="38" y="571" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Rust extended</text>
+<rect x="273" y="556" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="556" width="514.527" height="16" rx="3" fill="#ffae76"/>
+<text x="997" y="571" font-size="21" fill="#ffae76" font-weight="700" text-anchor="end">320.36 MiB</text>
+<text x="38" y="608" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Rust Pro</text>
+<rect x="273" y="593" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="593" width="514.607" height="16" rx="3" fill="#52e4bf"/>
+<text x="997" y="608" font-size="21" fill="#52e4bf" font-weight="700" text-anchor="end">320.41 MiB</text>
+<text x="36" y="674" font-size="17" fill="#b2c2d7" font-weight="500" text-anchor="start">13 Dec 2026    /    Windows · Blender 5.3 RC    /    Reply detail varied. Payload counts exclude model context.</text>
+</svg>

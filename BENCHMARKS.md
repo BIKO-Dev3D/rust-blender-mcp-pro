@@ -6,6 +6,8 @@ Two experiments answer different questions. The first compared servers on a came
 
 On Windows with Blender 5.3 RC, the December 13, 2026 suite scored 522 calls per server. Compared with the Blender Authors MCP, the tested Pro build used **94.4% fewer serialized payload tokens** and **37.1% less summed call time**. The extended Rust build finished slightly faster than Pro. All three passed the checks for all 522 calls, including expected errors.
 
+![Server comparison of payload tokens, total call time and peak memory](docs/server-comparison.svg)
+
 | Metric | Blender Authors MCP | Rust extended | Pro |
 |---|---:|---:|---:|
 | Tool definitions and instructions, tokens | 5,769 | 19,653 | 2,393 |
@@ -22,6 +24,8 @@ These are historical builds. Pro returned shorter summaries and offered details 
 
 The December 14 pilot used Rust MCP Pro 0.6.0 in Blender access mode. Each method made one workload call to create 100 independently editable cubes. Each strategy had one fresh AI trial, one warm-up and five timed replays.
 
+![100-cube comparison of median execution, verification time and payload tokens](docs/cube-comparison.svg)
+
 | Metric | Dedicated batch | Python via exec | Free choice, chose Python |
 |---|---:|---:|---:|
 | Median workload call, ms | 333.01 | 13.18 | 16.66 |
@@ -36,6 +40,10 @@ The Python BMesh workflow completed the median workload call **25.3 times as fas
 The checker verified the grid, mesh independence by datablock, basic topology, selection and undo. Exact equivalence of UVs, winding and normals was not established. Unequal cache conditions and tool discovery confound the single AI trials. Actual charges and separate reasoning time were unavailable. No general language winner follows from this pilot.
 
 [Pilot observations](results/01-grid100-run01/observations.md) · [Audit](results/01-grid100-audit.md) · [Next tests](BENCHMARK_PLAN.md)
+
+## Reproduce the charts
+
+Run `node benchmark/charts.mjs` from the repository root. The [chart generator](benchmark/charts.mjs) reads the [server results](docs/pro-results.json) and the [cube replay data](results/01-grid100-run01/metrics.json). Each panel uses a linear scale starting at zero.
 
 ## Other evidence
 

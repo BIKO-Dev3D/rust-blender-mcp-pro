@@ -6,7 +6,11 @@ An experimental extension of [EL4CTEO/rust-blender-mcp](https://github.com/EL4CT
 
 ## What we measured
 
+![Server comparison of payload tokens, total call time and peak memory](docs/server-comparison.svg)
+
 In a camera-heavy suite of 522 scored calls per server, the tested Pro build used **94.4% fewer serialized payload tokens** and **37.1% less summed call time** than the Blender Authors MCP. These measurements do not establish lower AI bills or faster frame rendering.
+
+![100-cube comparison of median execution, verification time and payload tokens](docs/cube-comparison.svg)
 
 In a separate 100-cube pilot within Pro 0.6.0, Python through exec took **13.18 ms** median versus **333.01 ms** for dedicated tools. The Python approach reused mesh construction while the dedicated workflow repeated a Blender operator. See the [pilot audit](results/01-grid100-audit.md) for limitations.
 

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="697" viewBox="0 0 1040 697" font-family="Arial, Helvetica, sans-serif" role="img">
+<title>100 independently editable cubes</title><desc>02     /     MCP PRO 0.6.0. 14 Dec 2026    /    Five replays per method    /    All 15 replays passed. The mesh creation strategies differed.</desc>
+<rect width="1040" height="697" rx="22" fill="#0d1726"/>
+<path d="M36 31h30" stroke="#52e4bf" stroke-width="5"/>
+<text x="80" y="37" font-size="16" fill="#52e4bf" font-weight="700" text-anchor="start">RUST BLENDER MCP PRO     /     02     /     MCP PRO 0.6.0</text>
+<text x="34" y="84" font-size="36" fill="#f3f7ff" font-weight="700" text-anchor="start">100 independently editable cubes</text>
+<text x="1004" y="81" font-size="18" fill="#b2c2d7" font-weight="500" text-anchor="end">Lower is better</text>
+<rect x="20" y="110" width="1000" height="166" fill="#152337" rx="14"/>
+<text x="38" y="144" font-size="22" fill="#f3f7ff" font-weight="700" text-anchor="start">Median workload call</text>
+<text x="38" y="180" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Dedicated batch</text>
+<rect x="273" y="165" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="165" width="574.000" height="16" rx="3" fill="#52e4bf"/>
+<text x="997" y="180" font-size="21" fill="#52e4bf" font-weight="700" text-anchor="end">333.01 ms</text>
+<text x="38" y="217" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Python via exec</text>
+<rect x="273" y="202" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="202" width="22.711" height="16" rx="3" fill="#ffae76"/>
+<text x="997" y="217" font-size="21" fill="#ffae76" font-weight="700" text-anchor="end">13.18 ms</text>
+<text x="38" y="254" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">AI choice · Python</text>
+<rect x="273" y="239" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="239" width="28.712" height="16" rx="3" fill="#89b6ff"/>
+<text x="997" y="254" font-size="21" fill="#89b6ff" font-weight="700" text-anchor="end">16.66 ms</text>
+<rect x="20" y="287" width="1000" height="166" fill="#152337" rx="14"/>
+<text x="38" y="321" font-size="22" fill="#f3f7ff" font-weight="700" text-anchor="start">Median time through verification</text>
+<text x="38" y="357" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Dedicated batch</text>
+<rect x="273" y="342" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="342" width="574.000" height="16" rx="3" fill="#52e4bf"/>
+<text x="997" y="357" font-size="21" fill="#52e4bf" font-weight="700" text-anchor="end">382.42 ms</text>
+<text x="38" y="394" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Python via exec</text>
+<rect x="273" y="379" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="379" width="78.073" height="16" rx="3" fill="#ffae76"/>
+<text x="997" y="394" font-size="21" fill="#ffae76" font-weight="700" text-anchor="end">52.02 ms</text>
+<text x="38" y="431" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">AI choice · Python</text>
+<rect x="273" y="416" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="416" width="84.539" height="16" rx="3" fill="#89b6ff"/>
+<text x="997" y="431" font-size="21" fill="#89b6ff" font-weight="700" text-anchor="end">56.32 ms</text>
+<rect x="20" y="464" width="1000" height="166" fill="#152337" rx="14"/>
+<text x="38" y="498" font-size="22" fill="#f3f7ff" font-weight="700" text-anchor="start">Median workload payload tokens</text>
+<text x="38" y="534" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Dedicated batch</text>
+<rect x="273" y="519" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="519" width="574.000" height="16" rx="3" fill="#52e4bf"/>
+<text x="997" y="534" font-size="21" fill="#52e4bf" font-weight="700" text-anchor="end">5,339</text>
+<text x="38" y="571" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">Python via exec</text>
+<rect x="273" y="556" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="556" width="126.325" height="16" rx="3" fill="#ffae76"/>
+<text x="997" y="571" font-size="21" fill="#ffae76" font-weight="700" text-anchor="end">1,175</text>
+<text x="38" y="608" font-size="20" fill="#b2c2d7" font-weight="500" text-anchor="start">AI choice · Python</text>
+<rect x="273" y="593" width="574" height="16" rx="4" fill="#293b52"/>
+<rect x="273" y="593" width="136.969" height="16" rx="3" fill="#89b6ff"/>
+<text x="997" y="608" font-size="21" fill="#89b6ff" font-weight="700" text-anchor="end">1,274</text>
+<text x="36" y="674" font-size="17" fill="#b2c2d7" font-weight="500" text-anchor="start">14 Dec 2026    /    Five replays per method    /    All 15 replays passed. The mesh creation strategies differed.</text>
+</svg>

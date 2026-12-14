@@ -47,12 +47,12 @@ for(const [label,width,col] of [['v0.6.0',103,cyan],['28 TOOLS',132,white],['APA
 }
 save('hero',420,'Rust Blender MCP Pro · 28 tools',hero)
 const tiles=[]
-const people=[['AO','Abdellah','Project lead',orange],['>_','Codex','AI lead',cyan],['01','Character','AI specialist',cyan],['02','Motion','AI specialist',cyan],['03','Dynamics','AI specialist',cyan],['EL','EL4CTEO','Upstream',orange]]
+const people=[['AO','Abdellah','Project owner',orange],['>_','ChatGPT Codex','AI lead',cyan],['01','Character','AI specialist',cyan],['02','Motion','AI specialist',cyan],['03','Dynamics','AI specialist',cyan]]
 people.forEach(([icon,name,role,c],i)=>{
- const x=94+i*186
- tiles.push(box(x-88,3,176,168,'#101e31'),'<circle cx="'+x+'" cy="50" r="31" stroke="'+c+'" stroke-width="2" fill="#192e45"/>',t(x,58,icon,23,c,700,'middle'),t(x,112,name,24,white,700,'middle'),t(x,144,role,19,muted,500,'middle'))
+ const x=112+i*224
+ tiles.push(box(x-107,3,214,168,'#101e31'),'<circle cx="'+x+'" cy="50" r="31" stroke="'+c+'" stroke-width="2" fill="#192e45"/>',t(x,58,icon,23,c,700,'middle'),t(x,112,name,24,white,700,'middle'),t(x,144,role,19,muted,500,'middle'))
 })
-save('team',174,'Project and upstream credits',tiles)
+save('team',174,'Rust Blender MCP Pro development team',tiles)
 const {pro,official}=JSON.parse(readFileSync(new URL('pro-results.json',root)))
 const pct=k=>((1-pro[k]/official[k])*100).toFixed(1)+'%'
 const stats=[box(0,0,1120,210,'#0c1829'),t(36,43,'CAMERA-HEAVY SUITE    /    PRO VS BLENDER AUTHORS MCP',19,muted,700)]

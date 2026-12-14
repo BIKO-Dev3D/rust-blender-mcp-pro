@@ -10,7 +10,9 @@
 
 Control Blender from an MCP client. Ask for a camera check, build an export rig or find a broken animation loop. Pro returns compact summaries and lets you request the details you need.
 
-[![Abdellah Oubouhouch, project lead · ChatGPT Codex, AI lead · Character, Motion and Dynamics, AI specialists · EL4CTEO, upstream author](docs/brand/team.svg)](CONTRIBUTORS.md)
+## Pro development team
+
+[![Abdellah Oubouhouch, project owner · ChatGPT Codex, AI lead · Character, Motion and Dynamics, AI specialists](docs/brand/team.svg)](CONTRIBUTORS.md)
 
 ## Choose a workflow
 

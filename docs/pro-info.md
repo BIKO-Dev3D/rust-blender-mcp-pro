@@ -2,6 +2,8 @@
 
 The read-only `pro_info` helper works from the active server's registered schemas. It never calls a tool it describes.
 
+If `pro_info` is missing from the tool list, check that your MCP client launches the server with `--pro`. Restart the server after changing the launch arguments and refresh the tool list. To verify discovery without editing a scene, call `pro_info` with `{"tool":"pro_info","fields":"*"}`. The response should list the helper’s own fields.
+
 | Task | Arguments |
 | --- | --- |
 | Find a tool by keywords | `{"search":"camera framing"}` |

@@ -1,0 +1,478 @@
+{
+  "official": {
+    "catalog": 4534,
+    "instructions": 1235,
+    "initial": 5769,
+    "scored": {
+      "calls": 93,
+      "fullTokens": 28535,
+      "requestTokens": 7200,
+      "textOnlyTokens": 10243,
+      "ms": 5441.44
+    },
+    "allCalls": {
+      "calls": 123,
+      "fullTokens": 35219,
+      "requestTokens": 7650,
+      "textOnlyTokens": 13273,
+      "ms": 6166.52
+    },
+    "peakMiB": 273.15,
+    "peakServerMiB": 74.48,
+    "medianSampleMs": 41,
+    "tasks": {
+      "basic_human": {
+        "wrong": {
+          "calls": 1,
+          "fullTokens": 465,
+          "requestTokens": 70,
+          "textOnlyTokens": 181,
+          "ms": 43.55,
+          "medianMs": 43.55,
+          "medianTokens": 465
+        },
+        "check": {
+          "calls": 10,
+          "fullTokens": 4040,
+          "requestTokens": 690,
+          "textOnlyTokens": 1630,
+          "ms": 250.59,
+          "medianMs": 18.25,
+          "medianTokens": 404,
+          "facts": {
+            "bones": 222,
+            "deform": 35,
+            "pass": true,
+            "warnings": [
+              "10 root bones ['root', 'MCH-torso.parent', 'MCH-hand_ik.parent.L', 'MCH-upper_arm_ik_target.parent.L', 'MCH-hand_ik.parent.R'] - engines expect one hierarchy root",
+              "asymmetric bone roll vs mirror: ['ORG-heel.02.L'] (recalc roll / symmetrize)",
+              "29 deform bones have constraints - bake animation before export"
+            ]
+          }
+        },
+        "build": {
+          "calls": 10,
+          "fullTokens": 2540,
+          "requestTokens": 930,
+          "textOnlyTokens": 760,
+          "ms": 1313.06,
+          "medianMs": 123.04,
+          "medianTokens": 254
+        },
+        "verify": {
+          "calls": 10,
+          "fullTokens": 2510,
+          "requestTokens": 710,
+          "textOnlyTokens": 860,
+          "ms": 95.23,
+          "medianMs": 6.98,
+          "medianTokens": 251,
+          "facts": {
+            "bones": 36,
+            "deform": 35,
+            "pass": true,
+            "warnings": [
+              "35 deform bones have constraints - bake animation before export"
+            ]
+          }
+        },
+        "workflow": {
+          "medianMs": 160.61,
+          "medianTokens": 909,
+          "firstWithError": {
+            "calls": 4,
+            "fullTokens": 1374,
+            "requestTokens": 303,
+            "textOnlyTokens": 506,
+            "ms": 230.21
+          }
+        },
+        "observedMiB": 259.27
+      },
+      "human": {
+        "wrong": {
+          "calls": 1,
+          "fullTokens": 465,
+          "requestTokens": 70,
+          "textOnlyTokens": 181,
+          "ms": 11.45,
+          "medianMs": 11.45,
+          "medianTokens": 465
+        },
+        "check": {
+          "calls": 10,
+          "fullTokens": 4350,
+          "requestTokens": 690,
+          "textOnlyTokens": 1790,
+          "ms": 235.36,
+          "medianMs": 20.22,
+          "medianTokens": 435,
+          "facts": {
+            "bones": 706,
+            "deform": 160,
+            "pass": true,
+            "warnings": [
+              "10 root bones ['root', 'MCH-torso.parent', 'MCH-hand_ik.parent.L', 'MCH-upper_arm_ik_target.parent.L', 'MCH-hand_ik.parent.R'] - engines expect one hierarchy root",
+              "L/R bones without mirror partner: ['MCH-mouth_lock']",
+              "asymmetric bone roll vs mirror: ['ORG-heel.02.L'] (recalc roll / symmetrize)",
+              "144 deform bones have constraints - bake animation before export"
+            ]
+          }
+        },
+        "build": {
+          "calls": 10,
+          "fullTokens": 2540,
+          "requestTokens": 930,
+          "textOnlyTokens": 760,
+          "ms": 1686.26,
+          "medianMs": 159.87,
+          "medianTokens": 254
+        },
+        "verify": {
+          "calls": 10,
+          "fullTokens": 2510,
+          "requestTokens": 710,
+          "textOnlyTokens": 860,
+          "ms": 130.07,
+          "medianMs": 8.43,
+          "medianTokens": 251,
+          "facts": {
+            "bones": 161,
+            "deform": 160,
+            "pass": true,
+            "warnings": [
+              "160 deform bones have constraints - bake animation before export"
+            ]
+          }
+        },
+        "workflow": {
+          "medianMs": 195.82,
+          "medianTokens": 940,
+          "firstWithError": {
+            "calls": 4,
+            "fullTokens": 1405,
+            "requestTokens": 303,
+            "textOnlyTokens": 522,
+            "ms": 192.47
+          }
+        },
+        "observedMiB": 273.15
+      },
+      "basic_quadruped": {
+        "wrong": {
+          "calls": 1,
+          "fullTokens": 465,
+          "requestTokens": 70,
+          "textOnlyTokens": 181,
+          "ms": 13.46,
+          "medianMs": 13.46,
+          "medianTokens": 465
+        },
+        "check": {
+          "calls": 10,
+          "fullTokens": 3600,
+          "requestTokens": 690,
+          "textOnlyTokens": 1420,
+          "ms": 197.71,
+          "medianMs": 16.13,
+          "medianTokens": 360,
+          "facts": {
+            "bones": 283,
+            "deform": 46,
+            "pass": true,
+            "warnings": [
+              "10 root bones ['root', 'MCH-torso.parent', 'MCH-front_foot_ik.parent.L', 'MCH-front_thigh_ik_target.parent.L', 'MCH-front_foot_ik.parent.R'] - engines expect one hierarchy root",
+              "40 deform bones have constraints - bake animation before export"
+            ]
+          }
+        },
+        "build": {
+          "calls": 10,
+          "fullTokens": 2540,
+          "requestTokens": 930,
+          "textOnlyTokens": 760,
+          "ms": 1345.14,
+          "medianMs": 134.05,
+          "medianTokens": 254
+        },
+        "verify": {
+          "calls": 10,
+          "fullTokens": 2510,
+          "requestTokens": 710,
+          "textOnlyTokens": 860,
+          "ms": 119.56,
+          "medianMs": 7.55,
+          "medianTokens": 251,
+          "facts": {
+            "bones": 47,
+            "deform": 46,
+            "pass": true,
+            "warnings": [
+              "46 deform bones have constraints - bake animation before export"
+            ]
+          }
+        },
+        "workflow": {
+          "medianMs": 170,
+          "medianTokens": 865,
+          "firstWithError": {
+            "calls": 4,
+            "fullTokens": 1330,
+            "requestTokens": 303,
+            "textOnlyTokens": 485,
+            "ms": 157.1
+          }
+        },
+        "observedMiB": 261.04
+      }
+    }
+  },
+  "pro": {
+    "catalog": 2235,
+    "instructions": 157,
+    "initial": 2392,
+    "scored": {
+      "calls": 93,
+      "fullTokens": 6789,
+      "requestTokens": 1359,
+      "textOnlyTokens": 2739,
+      "ms": 1724.7
+    },
+    "allCalls": {
+      "calls": 183,
+      "fullTokens": 16449,
+      "requestTokens": 3849,
+      "textOnlyTokens": 6219,
+      "ms": 26773.64
+    },
+    "peakMiB": 211.86,
+    "peakServerMiB": 15.41,
+    "medianSampleMs": 36,
+    "tasks": {
+      "basic_human": {
+        "wrong": {
+          "calls": 1,
+          "fullTokens": 43,
+          "requestTokens": 13,
+          "textOnlyTokens": 13,
+          "ms": 0.68,
+          "medianMs": 0.68,
+          "medianTokens": 43
+        },
+        "check": {
+          "calls": 10,
+          "fullTokens": 690,
+          "requestTokens": 120,
+          "textOnlyTokens": 370,
+          "ms": 14.44,
+          "medianMs": 1.42,
+          "medianTokens": 69,
+          "facts": {
+            "bones": 222,
+            "deform": 35,
+            "pass": true,
+            "warnings": [
+              "multiple_roots",
+              "mirror_roll",
+              "bake_constraints"
+            ]
+          }
+        },
+        "build": {
+          "calls": 10,
+          "fullTokens": 890,
+          "requestTokens": 180,
+          "textOnlyTokens": 230,
+          "ms": 320.59,
+          "medianMs": 30.47,
+          "medianTokens": 89
+        },
+        "verify": {
+          "calls": 10,
+          "fullTokens": 640,
+          "requestTokens": 140,
+          "textOnlyTokens": 300,
+          "ms": 7,
+          "medianMs": 0.66,
+          "medianTokens": 64,
+          "facts": {
+            "bones": 36,
+            "deform": 35,
+            "pass": true,
+            "warnings": [
+              "bake_constraints"
+            ]
+          }
+        },
+        "workflow": {
+          "medianMs": 32.82,
+          "medianTokens": 222,
+          "firstWithError": {
+            "calls": 4,
+            "fullTokens": 265,
+            "requestTokens": 57,
+            "textOnlyTokens": 103,
+            "ms": 33.56
+          }
+        },
+        "observedMiB": 196.89
+      },
+      "human": {
+        "wrong": {
+          "calls": 1,
+          "fullTokens": 43,
+          "requestTokens": 13,
+          "textOnlyTokens": 13,
+          "ms": 0.72,
+          "medianMs": 0.72,
+          "medianTokens": 43
+        },
+        "check": {
+          "calls": 10,
+          "fullTokens": 720,
+          "requestTokens": 120,
+          "textOnlyTokens": 400,
+          "ms": 35.2,
+          "medianMs": 2.88,
+          "medianTokens": 72,
+          "facts": {
+            "bones": 706,
+            "deform": 160,
+            "pass": true,
+            "warnings": [
+              "multiple_roots",
+              "unpaired",
+              "mirror_roll",
+              "bake_constraints"
+            ]
+          }
+        },
+        "build": {
+          "calls": 10,
+          "fullTokens": 890,
+          "requestTokens": 180,
+          "textOnlyTokens": 230,
+          "ms": 919.56,
+          "medianMs": 90.99,
+          "medianTokens": 89
+        },
+        "verify": {
+          "calls": 10,
+          "fullTokens": 640,
+          "requestTokens": 140,
+          "textOnlyTokens": 300,
+          "ms": 15.33,
+          "medianMs": 1.28,
+          "medianTokens": 64,
+          "facts": {
+            "bones": 161,
+            "deform": 160,
+            "pass": true,
+            "warnings": [
+              "bake_constraints"
+            ]
+          }
+        },
+        "workflow": {
+          "medianMs": 95.88,
+          "medianTokens": 225,
+          "firstWithError": {
+            "calls": 4,
+            "fullTokens": 268,
+            "requestTokens": 57,
+            "textOnlyTokens": 106,
+            "ms": 101.33
+          }
+        },
+        "observedMiB": 211.86
+      },
+      "basic_quadruped": {
+        "wrong": {
+          "calls": 1,
+          "fullTokens": 43,
+          "requestTokens": 13,
+          "textOnlyTokens": 13,
+          "ms": 0.55,
+          "medianMs": 0.55,
+          "medianTokens": 43
+        },
+        "check": {
+          "calls": 10,
+          "fullTokens": 660,
+          "requestTokens": 120,
+          "textOnlyTokens": 340,
+          "ms": 16.04,
+          "medianMs": 1.49,
+          "medianTokens": 66,
+          "facts": {
+            "bones": 283,
+            "deform": 46,
+            "pass": true,
+            "warnings": [
+              "multiple_roots",
+              "bake_constraints"
+            ]
+          }
+        },
+        "build": {
+          "calls": 10,
+          "fullTokens": 890,
+          "requestTokens": 180,
+          "textOnlyTokens": 230,
+          "ms": 388.24,
+          "medianMs": 35.49,
+          "medianTokens": 89
+        },
+        "verify": {
+          "calls": 10,
+          "fullTokens": 640,
+          "requestTokens": 140,
+          "textOnlyTokens": 300,
+          "ms": 6.34,
+          "medianMs": 0.63,
+          "medianTokens": 64,
+          "facts": {
+            "bones": 47,
+            "deform": 46,
+            "pass": true,
+            "warnings": [
+              "bake_constraints"
+            ]
+          }
+        },
+        "workflow": {
+          "medianMs": 37.84,
+          "medianTokens": 219,
+          "firstWithError": {
+            "calls": 4,
+            "fullTokens": 262,
+            "requestTokens": 57,
+            "textOnlyTokens": 100,
+            "ms": 37.67
+          }
+        },
+        "observedMiB": 198.77
+      }
+    }
+  },
+  "quality": {
+    "basic_human": {
+      "bones": 36,
+      "hierarchy": 0,
+      "endpoint": 0,
+      "axis": 0
+    },
+    "human": {
+      "bones": 161,
+      "hierarchy": 0,
+      "endpoint": 0,
+      "axis": 0
+    },
+    "basic_quadruped": {
+      "bones": 47,
+      "hierarchy": 0,
+      "endpoint": 0,
+      "axis": 0
+    }
+  }
+}

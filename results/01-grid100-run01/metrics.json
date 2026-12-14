@@ -1,0 +1,590 @@
+[
+  {
+    "dir": "A-2026-12-14T08-06-11-627Z",
+    "attempt": "fresh-A",
+    "method": "A",
+    "phase": "fresh",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:06:12.414Z",
+    "tool": "batch",
+    "ms": 331.01,
+    "throughCheckMs": 397.9839999999999,
+    "requestTokens": 3555,
+    "replyTokens": 1784,
+    "mem": {
+      "blender": {
+        "samples": 11,
+        "baseline": 659066880,
+        "peak": 661942272,
+        "delta": 2875392
+      },
+      "server": {
+        "samples": 11,
+        "baseline": 15872000,
+        "peak": 16564224,
+        "delta": 692224
+      }
+    }
+  },
+  {
+    "dir": "B-2026-12-14T08-07-05-250Z",
+    "attempt": "fresh-B",
+    "method": "B",
+    "phase": "fresh",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:07:05.730Z",
+    "tool": "exec",
+    "ms": 15.19399999999996,
+    "throughCheckMs": 59.88840000000005,
+    "requestTokens": 135,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 2,
+        "baseline": 662646784,
+        "peak": 663142400,
+        "delta": 495616
+      },
+      "server": {
+        "samples": 2,
+        "baseline": 15949824,
+        "peak": 16220160,
+        "delta": 270336
+      }
+    }
+  },
+  {
+    "dir": "C-2026-12-14T08-08-00-595Z",
+    "attempt": "fresh-C",
+    "method": "C",
+    "phase": "fresh",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:01.039Z",
+    "tool": "exec",
+    "ms": 14.514699999999948,
+    "throughCheckMs": 58.886600000000044,
+    "requestTokens": 234,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 1,
+        "baseline": 664154112,
+        "peak": 664584192,
+        "delta": 430080
+      },
+      "server": {
+        "samples": 1,
+        "baseline": 16035840,
+        "peak": 16130048,
+        "delta": 94208
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "warmup-A",
+    "method": "A",
+    "phase": "warmup",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:43.412Z",
+    "tool": "batch",
+    "ms": 304.9209999999998,
+    "throughCheckMs": 364.3479,
+    "requestTokens": 3555,
+    "replyTokens": 1784,
+    "mem": {
+      "blender": {
+        "samples": 10,
+        "baseline": 664981504,
+        "peak": 665247744,
+        "delta": 266240
+      },
+      "server": {
+        "samples": 10,
+        "baseline": 15958016,
+        "peak": 16723968,
+        "delta": 765952
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "warmup-B",
+    "method": "B",
+    "phase": "warmup",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:43.502Z",
+    "tool": "exec",
+    "ms": 13.817900000000009,
+    "throughCheckMs": 57.41190000000006,
+    "requestTokens": 135,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 2,
+        "baseline": 665235456,
+        "peak": 665808896,
+        "delta": 573440
+      },
+      "server": {
+        "samples": 1,
+        "baseline": 16736256,
+        "peak": 16867328,
+        "delta": 131072
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "warmup-C",
+    "method": "C",
+    "phase": "warmup",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:43.581Z",
+    "tool": "exec",
+    "ms": 14.785499999999956,
+    "throughCheckMs": 52.825000000000045,
+    "requestTokens": 234,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 1,
+        "baseline": 665812992,
+        "peak": 665833472,
+        "delta": 20480
+      },
+      "server": {
+        "samples": 1,
+        "baseline": 16867328,
+        "peak": 16871424,
+        "delta": 4096
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round1-B",
+    "method": "B",
+    "phase": "round1",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:43.655Z",
+    "tool": "exec",
+    "ms": 13.726799999999912,
+    "throughCheckMs": 52.728799999999865,
+    "requestTokens": 135,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 1,
+        "baseline": 665833472,
+        "peak": 665870336,
+        "delta": 36864
+      },
+      "server": {
+        "samples": 1,
+        "baseline": 16871424,
+        "peak": 16871424,
+        "delta": 0
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round1-C",
+    "method": "C",
+    "phase": "round1",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:43.741Z",
+    "tool": "exec",
+    "ms": 16.75520000000006,
+    "throughCheckMs": 58.33660000000009,
+    "requestTokens": 234,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 2,
+        "baseline": 665853952,
+        "peak": 665952256,
+        "delta": 98304
+      },
+      "server": {
+        "samples": 2,
+        "baseline": 16871424,
+        "peak": 16875520,
+        "delta": 4096
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round1-A",
+    "method": "A",
+    "phase": "round1",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:44.151Z",
+    "tool": "batch",
+    "ms": 335.1405,
+    "throughCheckMs": 382.4212,
+    "requestTokens": 3555,
+    "replyTokens": 1784,
+    "mem": {
+      "blender": {
+        "samples": 10,
+        "baseline": 665976832,
+        "peak": 666021888,
+        "delta": 45056
+      },
+      "server": {
+        "samples": 10,
+        "baseline": 16875520,
+        "peak": 16875520,
+        "delta": 0
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round2-C",
+    "method": "C",
+    "phase": "round2",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:44.234Z",
+    "tool": "exec",
+    "ms": 15.784799999999905,
+    "throughCheckMs": 54.335399999999936,
+    "requestTokens": 234,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 2,
+        "baseline": 666009600,
+        "peak": 666619904,
+        "delta": 610304
+      },
+      "server": {
+        "samples": 2,
+        "baseline": 16879616,
+        "peak": 16916480,
+        "delta": 36864
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round2-A",
+    "method": "A",
+    "phase": "round2",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:44.612Z",
+    "tool": "batch",
+    "ms": 306.59979999999996,
+    "throughCheckMs": 355.14879999999994,
+    "requestTokens": 3555,
+    "replyTokens": 1784,
+    "mem": {
+      "blender": {
+        "samples": 9,
+        "baseline": 666619904,
+        "peak": 667082752,
+        "delta": 462848
+      },
+      "server": {
+        "samples": 8,
+        "baseline": 16916480,
+        "peak": 17088512,
+        "delta": 172032
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round2-B",
+    "method": "B",
+    "phase": "round2",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:44.695Z",
+    "tool": "exec",
+    "ms": 13.71329999999989,
+    "throughCheckMs": 54.10289999999986,
+    "requestTokens": 135,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 2,
+        "baseline": 667099136,
+        "peak": 667533312,
+        "delta": 434176
+      },
+      "server": {
+        "samples": 2,
+        "baseline": 17088512,
+        "peak": 17088512,
+        "delta": 0
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round3-A",
+    "method": "A",
+    "phase": "round3",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:45.109Z",
+    "tool": "batch",
+    "ms": 333.0077000000001,
+    "throughCheckMs": 387.15369999999984,
+    "requestTokens": 3555,
+    "replyTokens": 1784,
+    "mem": {
+      "blender": {
+        "samples": 11,
+        "baseline": 667533312,
+        "peak": 667717632,
+        "delta": 184320
+      },
+      "server": {
+        "samples": 11,
+        "baseline": 17088512,
+        "peak": 17125376,
+        "delta": 36864
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round3-B",
+    "method": "B",
+    "phase": "round3",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:45.187Z",
+    "tool": "exec",
+    "ms": 13.175699999999779,
+    "throughCheckMs": 51.79250000000002,
+    "requestTokens": 135,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 2,
+        "baseline": 667701248,
+        "peak": 668000256,
+        "delta": 299008
+      },
+      "server": {
+        "samples": 2,
+        "baseline": 17125376,
+        "peak": 17125376,
+        "delta": 0
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round3-C",
+    "method": "C",
+    "phase": "round3",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:45.279Z",
+    "tool": "exec",
+    "ms": 19.697700000000168,
+    "throughCheckMs": 62.165899999999965,
+    "requestTokens": 234,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 1,
+        "baseline": 668016640,
+        "peak": 668033024,
+        "delta": 16384
+      },
+      "server": {
+        "samples": 1,
+        "baseline": 17125376,
+        "peak": 17125376,
+        "delta": 0
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round4-B",
+    "method": "B",
+    "phase": "round4",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:45.356Z",
+    "tool": "exec",
+    "ms": 12.70719999999983,
+    "throughCheckMs": 52.01509999999962,
+    "requestTokens": 135,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 2,
+        "baseline": 668016640,
+        "peak": 668033024,
+        "delta": 16384
+      },
+      "server": {
+        "samples": 2,
+        "baseline": 17125376,
+        "peak": 17125376,
+        "delta": 0
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round4-C",
+    "method": "C",
+    "phase": "round4",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:45.450Z",
+    "tool": "exec",
+    "ms": 14.520100000000184,
+    "throughCheckMs": 53.73250000000007,
+    "requestTokens": 234,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 1,
+        "baseline": 668024832,
+        "peak": 668024832,
+        "delta": 0
+      },
+      "server": {
+        "samples": 1,
+        "baseline": 17125376,
+        "peak": 17125376,
+        "delta": 0
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round4-A",
+    "method": "A",
+    "phase": "round4",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:45.843Z",
+    "tool": "batch",
+    "ms": 317.92560000000003,
+    "throughCheckMs": 365.96320000000014,
+    "requestTokens": 3555,
+    "replyTokens": 1784,
+    "mem": {
+      "blender": {
+        "samples": 9,
+        "baseline": 668016640,
+        "peak": 668020736,
+        "delta": 4096
+      },
+      "server": {
+        "samples": 9,
+        "baseline": 17125376,
+        "peak": 17125376,
+        "delta": 0
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round5-C",
+    "method": "C",
+    "phase": "round5",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:45.922Z",
+    "tool": "exec",
+    "ms": 16.657199999999648,
+    "throughCheckMs": 56.32330000000002,
+    "requestTokens": 234,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 2,
+        "baseline": 668389376,
+        "peak": 668725248,
+        "delta": 335872
+      },
+      "server": {
+        "samples": 2,
+        "baseline": 17063936,
+        "peak": 17068032,
+        "delta": 4096
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round5-A",
+    "method": "A",
+    "phase": "round5",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:46.346Z",
+    "tool": "batch",
+    "ms": 346.2104000000004,
+    "throughCheckMs": 396.3363999999997,
+    "requestTokens": 3555,
+    "replyTokens": 1784,
+    "mem": {
+      "blender": {
+        "samples": 11,
+        "baseline": 668725248,
+        "peak": 669134848,
+        "delta": 409600
+      },
+      "server": {
+        "samples": 11,
+        "baseline": 17068032,
+        "peak": 17248256,
+        "delta": 180224
+      }
+    }
+  },
+  {
+    "dir": "replay-2026-12-14T08-08-42-649Z",
+    "attempt": "round5-B",
+    "method": "B",
+    "phase": "round5",
+    "success": true,
+    "reset": true,
+    "verified": "2026-12-14T08:08:46.428Z",
+    "tool": "exec",
+    "ms": 13.089599999999336,
+    "throughCheckMs": 50.6275999999998,
+    "requestTokens": 135,
+    "replyTokens": 1040,
+    "mem": {
+      "blender": {
+        "samples": 1,
+        "baseline": 669679616,
+        "peak": 669765632,
+        "delta": 86016
+      },
+      "server": {
+        "samples": 1,
+        "baseline": 17248256,
+        "peak": 17252352,
+        "delta": 4096
+      }
+    }
+  }
+]

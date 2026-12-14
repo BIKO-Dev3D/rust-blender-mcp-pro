@@ -1,0 +1,504 @@
+{
+  "source": "Cesium Man, Cesium 2017 CC BY 4.0, https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CesiumMan",
+  "method": "One bind per method. Euclidean distances vs authored positions exported at 0.001 m precision, frames 1-48. Edge checks every sixth frame starting at 1. No memory samples.",
+  "out": {
+    "official": {
+      "call": {
+        "task": "bind-human",
+        "rep": 0,
+        "start": 1797158750009,
+        "ms": 108.59760000000006,
+        "end": 1797158750118,
+        "name": "execute_blender_code",
+        "error": false,
+        "request": 98,
+        "response": 164,
+        "text": 83
+      },
+      "frames": 48,
+      "n": 112224,
+      "mean_mm": 7.560297740821392,
+      "p95_mm": 20.518284528683207,
+      "max_mm": 62.24146527838175,
+      "checks": 8,
+      "extreme": 28.625,
+      "strain": 0.024290994786259054,
+      "unweighted": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "pro": {
+      "call": {
+        "task": "bind-human",
+        "rep": 0,
+        "start": 1797158752043,
+        "ms": 22.146400000000085,
+        "end": 1797158752065,
+        "name": "skin",
+        "error": false,
+        "request": 26,
+        "response": 70,
+        "text": 20
+      },
+      "frames": 48,
+      "n": 112224,
+      "mean_mm": 16.199917621165714,
+      "p95_mm": 43.58898943540675,
+      "max_mm": 73.43023900274329,
+      "checks": 8,
+      "extreme": 195.375,
+      "strain": 0.07618079845747758,
+      "unweighted": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "q": {
+    "authored-1": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 32,
+          "signed_volume_ratio_abs": 0.9564673718845972,
+          "max_ratio": 4.4028182070896404,
+          "mean_abs_strain": 0.02600245857784899
+        }
+      }
+    },
+    "authored-7": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 21,
+          "signed_volume_ratio_abs": 0.9566553651296424,
+          "max_ratio": 3.658042079257227,
+          "mean_abs_strain": 0.024316744914185725
+        }
+      }
+    },
+    "authored-13": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 44,
+          "signed_volume_ratio_abs": 0.9414520866640436,
+          "max_ratio": 5.566910933872623,
+          "mean_abs_strain": 0.030831571321498386
+        }
+      }
+    },
+    "authored-19": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 39,
+          "signed_volume_ratio_abs": 0.9453451063422309,
+          "max_ratio": 5.7444114098363865,
+          "mean_abs_strain": 0.028371751053713364
+        }
+      }
+    },
+    "authored-25": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 36,
+          "signed_volume_ratio_abs": 0.9530049422850083,
+          "max_ratio": 5.376944177329659,
+          "mean_abs_strain": 0.02489666263734251
+        }
+      }
+    },
+    "authored-31": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 26,
+          "signed_volume_ratio_abs": 0.9538230743050166,
+          "max_ratio": 4.266469620060626,
+          "mean_abs_strain": 0.026210798680339587
+        }
+      }
+    },
+    "authored-37": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 33,
+          "signed_volume_ratio_abs": 0.9501969651519209,
+          "max_ratio": 4.861817320979148,
+          "mean_abs_strain": 0.028682594564216676
+        }
+      }
+    },
+    "authored-43": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 29,
+          "signed_volume_ratio_abs": 0.9513895501019856,
+          "max_ratio": 4.986247702196063,
+          "mean_abs_strain": 0.026339890008175538
+        }
+      }
+    },
+    "official-1": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 27,
+          "signed_volume_ratio_abs": 0.9705227499637223,
+          "max_ratio": 2.4397498290894903,
+          "mean_abs_strain": 0.02510434186134266
+        }
+      }
+    },
+    "official-7": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 17,
+          "signed_volume_ratio_abs": 0.9800789381390596,
+          "max_ratio": 1.7419461027215535,
+          "mean_abs_strain": 0.020954164740007726
+        }
+      }
+    },
+    "official-13": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 41,
+          "signed_volume_ratio_abs": 0.9721047908987303,
+          "max_ratio": 1.882182533541319,
+          "mean_abs_strain": 0.027673781312057937
+        }
+      }
+    },
+    "official-19": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 34,
+          "signed_volume_ratio_abs": 0.9716169172910798,
+          "max_ratio": 1.8672175960611248,
+          "mean_abs_strain": 0.024302216821478782
+        }
+      }
+    },
+    "official-25": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 29,
+          "signed_volume_ratio_abs": 0.9740638205534944,
+          "max_ratio": 1.8243099769684574,
+          "mean_abs_strain": 0.023133663414071956
+        }
+      }
+    },
+    "official-31": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 20,
+          "signed_volume_ratio_abs": 0.9788174384118246,
+          "max_ratio": 2.066791668732688,
+          "mean_abs_strain": 0.023220943231373997
+        }
+      }
+    },
+    "official-37": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 31,
+          "signed_volume_ratio_abs": 0.974499912274779,
+          "max_ratio": 2.429263418601701,
+          "mean_abs_strain": 0.026054944537492075
+        }
+      }
+    },
+    "official-43": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 30,
+          "signed_volume_ratio_abs": 0.9736562048013957,
+          "max_ratio": 2.5361485065932268,
+          "mean_abs_strain": 0.02388390237224731
+        }
+      }
+    },
+    "pro-1": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 178,
+          "signed_volume_ratio_abs": 0.9751599098671444,
+          "max_ratio": 3.930909772234109,
+          "mean_abs_strain": 0.07215544380911716
+        }
+      }
+    },
+    "pro-7": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 175,
+          "signed_volume_ratio_abs": 0.9896083367875328,
+          "max_ratio": 3.2345067073921245,
+          "mean_abs_strain": 0.06565384040508591
+        }
+      }
+    },
+    "pro-13": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 212,
+          "signed_volume_ratio_abs": 0.9747442739887371,
+          "max_ratio": 2.9925050487735425,
+          "mean_abs_strain": 0.08115198100623795
+        }
+      }
+    },
+    "pro-19": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 221,
+          "signed_volume_ratio_abs": 0.977854767187671,
+          "max_ratio": 3.029296525154688,
+          "mean_abs_strain": 0.08423619107203785
+        }
+      }
+    },
+    "pro-25": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 197,
+          "signed_volume_ratio_abs": 0.9827920955425006,
+          "max_ratio": 3.2334927665555715,
+          "mean_abs_strain": 0.07878425787246303
+        }
+      }
+    },
+    "pro-31": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 198,
+          "signed_volume_ratio_abs": 0.9915012565965404,
+          "max_ratio": 3.368516563355593,
+          "mean_abs_strain": 0.07434689865581012
+        }
+      }
+    },
+    "pro-37": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 188,
+          "signed_volume_ratio_abs": 0.9858980337424619,
+          "max_ratio": 3.809833413609444,
+          "mean_abs_strain": 0.07408577051762358
+        }
+      }
+    },
+    "pro-43": {
+      "weights_ok": true,
+      "meshes": {
+        "Cesium_Man": {
+          "linked": true,
+          "vertices": 2338,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 7008,
+          "extreme": 194,
+          "signed_volume_ratio_abs": 0.9846814894419813,
+          "max_ratio": 4.200886943666987,
+          "mean_abs_strain": 0.07903200432144505
+        }
+      }
+    }
+  }
+}

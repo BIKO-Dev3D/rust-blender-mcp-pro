@@ -1,0 +1,1820 @@
+{
+  "official": {
+    "initial": 5769,
+    "definitions": 4534,
+    "instructions": 1235,
+    "outputs": {
+      "centered-report": {
+        "ok": true,
+        "mesh": "Mesh_2",
+        "keys": 55,
+        "unsculpted": [
+          "tongueOut"
+        ],
+        "max_offset": {
+          "browInnerUp": 677.4503784,
+          "browDown_L": 524.7027588,
+          "browDown_R": 524.7027588,
+          "browOuterUp_L": 696.4294434,
+          "browOuterUp_R": 696.4294434,
+          "eyeLookUp_L": 220.1181488,
+          "eyeLookUp_R": 220.1181488,
+          "eyeLookDown_L": 264.0018921,
+          "eyeLookDown_R": 264.0018921,
+          "eyeLookIn_L": 219.3991852,
+          "eyeLookIn_R": 219.3991852,
+          "eyeLookOut_L": 214.7184143,
+          "eyeLookOut_R": 214.7184143,
+          "eyeBlink_L": 531.2080688,
+          "eyeBlink_R": 531.2080688,
+          "eyeSquint_L": 296.8130798,
+          "eyeSquint_R": 296.8130798,
+          "eyeWide_L": 204.9073029,
+          "eyeWide_R": 204.9073029,
+          "cheekPuff": 557.3706055,
+          "cheekSquint_L": 454.809845,
+          "cheekSquint_R": 454.809845,
+          "noseSneer_L": 288.0642395,
+          "noseSneer_R": 288.0642395,
+          "jawOpen": 2385.8391113,
+          "jawForward": 544.1268311,
+          "jawLeft": 522.9177856,
+          "jawRight": 522.9177856,
+          "mouthFunnel": 810.5424194,
+          "mouthPucker": 677.6724854,
+          "mouthLeft": 716.7147217,
+          "mouthRight": 716.7147217,
+          "mouthRollUpper": 608.2449951,
+          "mouthRollLower": 540.3933716,
+          "mouthShrugUpper": 279.0447998,
+          "mouthShrugLower": 435.4962769,
+          "mouthClose": 1578.6428223,
+          "mouthSmile_L": 1097.4830322,
+          "mouthSmile_R": 1097.4830322,
+          "mouthFrown_L": 414.1159363,
+          "mouthFrown_R": 414.1159363,
+          "mouthDimple_L": 600.0625,
+          "mouthDimple_R": 600.0625,
+          "mouthUpperUp_L": 559.2110596,
+          "mouthUpperUp_R": 559.2110596,
+          "mouthLowerDown_L": 425.0658875,
+          "mouthLowerDown_R": 425.0658875,
+          "mouthPress_L": 616.6011963,
+          "mouthPress_R": 616.6011963,
+          "mouthStretch_L": 820.2548218,
+          "mouthStretch_R": 820.2548218,
+          "Smile": 1097.4830322,
+          "Blink": 531.2080688,
+          "Frown": 415.4106445
+        },
+        "arkit_missing": [
+          "browDownLeft",
+          "browDownRight",
+          "browOuterUpLeft",
+          "browOuterUpRight",
+          "cheekSquintLeft",
+          "cheekSquintRight",
+          "eyeBlinkLeft",
+          "eyeBlinkRight",
+          "eyeLookDownLeft",
+          "eyeLookDownRight",
+          "eyeLookInLeft",
+          "eyeLookInRight",
+          "eyeLookOutLeft",
+          "eyeLookOutRight",
+          "eyeLookUpLeft",
+          "eyeLookUpRight",
+          "eyeSquintLeft",
+          "eyeSquintRight",
+          "eyeWideLeft",
+          "eyeWideRight",
+          "mouthDimpleLeft",
+          "mouthDimpleRight",
+          "mouthFrownLeft",
+          "mouthFrownRight",
+          "mouthLowerDownLeft",
+          "mouthLowerDownRight",
+          "mouthPressLeft",
+          "mouthPressRight",
+          "mouthSmileLeft",
+          "mouthSmileRight",
+          "mouthStretchLeft",
+          "mouthStretchRight",
+          "mouthUpperUpLeft",
+          "mouthUpperUpRight",
+          "noseSneerLeft",
+          "noseSneerRight"
+        ]
+      },
+      "centered-Smile": {
+        "ok": true,
+        "mesh": "Mesh_2",
+        "split": [
+          "SmileLeft",
+          "SmileRight"
+        ]
+      },
+      "centered-Blink": {
+        "ok": true,
+        "mesh": "Mesh_2",
+        "split": [
+          "BlinkLeft",
+          "BlinkRight"
+        ]
+      },
+      "centered-Frown": {
+        "ok": true,
+        "mesh": "Mesh_2",
+        "split": [
+          "FrownLeft",
+          "FrownRight"
+        ]
+      },
+      "fixture-report": {
+        "ok": true,
+        "mesh": "Mesh_2",
+        "keys": 55,
+        "unsculpted": [
+          "tongueOut"
+        ],
+        "max_offset": {
+          "browInnerUp": 677.4503784,
+          "browDown_L": 524.7027588,
+          "browDown_R": 524.7027588,
+          "browOuterUp_L": 696.4294434,
+          "browOuterUp_R": 696.4294434,
+          "eyeLookUp_L": 220.1181488,
+          "eyeLookUp_R": 220.1181488,
+          "eyeLookDown_L": 264.0018921,
+          "eyeLookDown_R": 264.0018921,
+          "eyeLookIn_L": 219.3991852,
+          "eyeLookIn_R": 219.3991852,
+          "eyeLookOut_L": 214.7184143,
+          "eyeLookOut_R": 214.7184143,
+          "eyeBlink_L": 531.2080688,
+          "eyeBlink_R": 531.2080688,
+          "eyeSquint_L": 296.8130798,
+          "eyeSquint_R": 296.8130798,
+          "eyeWide_L": 204.9073029,
+          "eyeWide_R": 204.9073029,
+          "cheekPuff": 557.3706055,
+          "cheekSquint_L": 454.809845,
+          "cheekSquint_R": 454.809845,
+          "noseSneer_L": 288.0642395,
+          "noseSneer_R": 288.0642395,
+          "jawOpen": 2385.8391113,
+          "jawForward": 544.1268311,
+          "jawLeft": 522.9177856,
+          "jawRight": 522.9177856,
+          "mouthFunnel": 810.5424194,
+          "mouthPucker": 677.6724854,
+          "mouthLeft": 716.7147217,
+          "mouthRight": 716.7147217,
+          "mouthRollUpper": 608.2449951,
+          "mouthRollLower": 540.3933716,
+          "mouthShrugUpper": 279.0447998,
+          "mouthShrugLower": 435.4962769,
+          "mouthClose": 1578.6428223,
+          "mouthSmile_L": 1097.4830322,
+          "mouthSmile_R": 1097.4830322,
+          "mouthFrown_L": 414.1159363,
+          "mouthFrown_R": 414.1159363,
+          "mouthDimple_L": 600.0625,
+          "mouthDimple_R": 600.0625,
+          "mouthUpperUp_L": 559.2110596,
+          "mouthUpperUp_R": 559.2110596,
+          "mouthLowerDown_L": 425.0658875,
+          "mouthLowerDown_R": 425.0658875,
+          "mouthPress_L": 616.6011963,
+          "mouthPress_R": 616.6011963,
+          "mouthStretch_L": 820.2548218,
+          "mouthStretch_R": 820.2548218,
+          "Smile": 1097.4830322,
+          "Blink": 531.2080688,
+          "Frown": 415.4106445
+        },
+        "arkit_missing": [
+          "browDownLeft",
+          "browDownRight",
+          "browOuterUpLeft",
+          "browOuterUpRight",
+          "cheekSquintLeft",
+          "cheekSquintRight",
+          "eyeBlinkLeft",
+          "eyeBlinkRight",
+          "eyeLookDownLeft",
+          "eyeLookDownRight",
+          "eyeLookInLeft",
+          "eyeLookInRight",
+          "eyeLookOutLeft",
+          "eyeLookOutRight",
+          "eyeLookUpLeft",
+          "eyeLookUpRight",
+          "eyeSquintLeft",
+          "eyeSquintRight",
+          "eyeWideLeft",
+          "eyeWideRight",
+          "mouthDimpleLeft",
+          "mouthDimpleRight",
+          "mouthFrownLeft",
+          "mouthFrownRight",
+          "mouthLowerDownLeft",
+          "mouthLowerDownRight",
+          "mouthPressLeft",
+          "mouthPressRight",
+          "mouthSmileLeft",
+          "mouthSmileRight",
+          "mouthStretchLeft",
+          "mouthStretchRight",
+          "mouthUpperUpLeft",
+          "mouthUpperUpRight",
+          "noseSneerLeft",
+          "noseSneerRight"
+        ]
+      },
+      "fixture-Smile": {
+        "ok": true,
+        "mesh": "Mesh_2",
+        "split": [
+          "SmileLeft",
+          "SmileRight"
+        ]
+      },
+      "fixture-Blink": {
+        "ok": true,
+        "mesh": "Mesh_2",
+        "split": [
+          "BlinkLeft",
+          "BlinkRight"
+        ]
+      },
+      "fixture-Frown": {
+        "ok": true,
+        "mesh": "Mesh_2",
+        "split": [
+          "FrownLeft",
+          "FrownRight"
+        ]
+      }
+    },
+    "centered": {
+      "summary": {
+        "withSetup": 2951,
+        "ms": 181.45490000000063,
+        "audit": 134.33610000000044,
+        "split": 41.093699999998535,
+        "splitTokens": 581,
+        "tokens": 2607,
+        "MiB": 268.859375
+      },
+      "trials": [
+        {
+          "withSetup": 2949,
+          "ms": 189.24419999999827,
+          "audit": 148.15049999999974,
+          "split": 41.093699999998535,
+          "splitTokens": 581,
+          "request": 339,
+          "response": 2268,
+          "tokens": 2607,
+          "MiB": 268.859375,
+          "samples": 9,
+          "calls": [
+            {
+              "task": "centered-report",
+              "rep": 0,
+              "start": 1797162904485,
+              "ms": 148.15049999999974,
+              "end": 1797162904633,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 80,
+              "response": 1946,
+              "text": 1042
+            },
+            {
+              "task": "centered-Smile",
+              "rep": 0,
+              "start": 1797162904638,
+              "ms": 9.201999999999316,
+              "end": 1797162904647,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "centered-Blink",
+              "rep": 0,
+              "start": 1797162904648,
+              "ms": 24.55079999999998,
+              "end": 1797162904673,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "centered-Frown",
+              "rep": 0,
+              "start": 1797162904674,
+              "ms": 7.3408999999992375,
+              "end": 1797162904681,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 87,
+              "response": 110,
+              "text": 50
+            }
+          ]
+        },
+        {
+          "withSetup": 2951,
+          "ms": 155.41910000000007,
+          "audit": 131.22180000000026,
+          "split": 24.197299999999814,
+          "splitTokens": 581,
+          "request": 339,
+          "response": 2268,
+          "tokens": 2607,
+          "MiB": 268.9296875,
+          "samples": 6,
+          "calls": [
+            {
+              "task": "centered-report",
+              "rep": 1,
+              "start": 1797162907170,
+              "ms": 131.22180000000026,
+              "end": 1797162907301,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 80,
+              "response": 1946,
+              "text": 1042
+            },
+            {
+              "task": "centered-Smile",
+              "rep": 1,
+              "start": 1797162907306,
+              "ms": 8.92109999999957,
+              "end": 1797162907315,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "centered-Blink",
+              "rep": 1,
+              "start": 1797162907315,
+              "ms": 7.971300000000156,
+              "end": 1797162907323,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "centered-Frown",
+              "rep": 1,
+              "start": 1797162907324,
+              "ms": 7.304900000000089,
+              "end": 1797162907331,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 87,
+              "response": 110,
+              "text": 50
+            }
+          ]
+        },
+        {
+          "withSetup": 2951,
+          "ms": 189.15460000000166,
+          "audit": 142.71620000000075,
+          "split": 46.43840000000091,
+          "splitTokens": 581,
+          "request": 339,
+          "response": 2268,
+          "tokens": 2607,
+          "MiB": 268.75,
+          "samples": 9,
+          "calls": [
+            {
+              "task": "centered-report",
+              "rep": 2,
+              "start": 1797162909797,
+              "ms": 142.71620000000075,
+              "end": 1797162909940,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 80,
+              "response": 1946,
+              "text": 1042
+            },
+            {
+              "task": "centered-Smile",
+              "rep": 2,
+              "start": 1797162909944,
+              "ms": 9.3075000000008,
+              "end": 1797162909953,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "centered-Blink",
+              "rep": 2,
+              "start": 1797162909954,
+              "ms": 29.705700000000434,
+              "end": 1797162909984,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "centered-Frown",
+              "rep": 2,
+              "start": 1797162909984,
+              "ms": 7.425199999999677,
+              "end": 1797162909992,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 87,
+              "response": 110,
+              "text": 50
+            }
+          ]
+        },
+        {
+          "withSetup": 2951,
+          "ms": 132.63130000000274,
+          "audit": 108.39160000000084,
+          "split": 24.239700000001903,
+          "splitTokens": 581,
+          "request": 339,
+          "response": 2268,
+          "tokens": 2607,
+          "MiB": 268.890625,
+          "samples": 7,
+          "calls": [
+            {
+              "task": "centered-report",
+              "rep": 3,
+              "start": 1797162912429,
+              "ms": 108.39160000000084,
+              "end": 1797162912537,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 80,
+              "response": 1946,
+              "text": 1042
+            },
+            {
+              "task": "centered-Smile",
+              "rep": 3,
+              "start": 1797162912541,
+              "ms": 9.21770000000106,
+              "end": 1797162912550,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "centered-Blink",
+              "rep": 3,
+              "start": 1797162912551,
+              "ms": 7.5020000000004075,
+              "end": 1797162912558,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "centered-Frown",
+              "rep": 3,
+              "start": 1797162912559,
+              "ms": 7.520000000000437,
+              "end": 1797162912566,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 87,
+              "response": 110,
+              "text": 50
+            }
+          ]
+        },
+        {
+          "withSetup": 2951,
+          "ms": 181.45490000000063,
+          "audit": 134.33610000000044,
+          "split": 47.11880000000019,
+          "splitTokens": 581,
+          "request": 339,
+          "response": 2268,
+          "tokens": 2607,
+          "MiB": 268.7421875,
+          "samples": 8,
+          "calls": [
+            {
+              "task": "centered-report",
+              "rep": 4,
+              "start": 1797162915011,
+              "ms": 134.33610000000044,
+              "end": 1797162915145,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 80,
+              "response": 1946,
+              "text": 1042
+            },
+            {
+              "task": "centered-Smile",
+              "rep": 4,
+              "start": 1797162915149,
+              "ms": 8.999699999998484,
+              "end": 1797162915158,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "centered-Blink",
+              "rep": 4,
+              "start": 1797162915159,
+              "ms": 7.423800000000483,
+              "end": 1797162915166,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "centered-Frown",
+              "rep": 4,
+              "start": 1797162915167,
+              "ms": 30.695300000001225,
+              "end": 1797162915197,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 87,
+              "response": 110,
+              "text": 50
+            }
+          ]
+        }
+      ],
+      "geo": {
+        "Smile": {
+          "left": 511,
+          "right": 511,
+          "wrongSide": 0,
+          "maxError": 0.0000152587890625,
+          "diff": 0,
+          "relativeErrorPercent": 9.950427716796552
+        },
+        "Blink": {
+          "left": 164,
+          "right": 164,
+          "wrongSide": 0,
+          "maxError": 0,
+          "diff": 0,
+          "relativeErrorPercent": 0
+        },
+        "Frown": {
+          "left": 390,
+          "right": 390,
+          "wrongSide": 0,
+          "maxError": 0.0000152587890625,
+          "diff": 0,
+          "relativeErrorPercent": 6.04063897894073
+        }
+      }
+    },
+    "fixture": {
+      "summary": {
+        "withSetup": 2947,
+        "ms": 169.81279999999606,
+        "audit": 107.04469999999856,
+        "split": 24.90009999999893,
+        "splitTokens": 581,
+        "tokens": 2607,
+        "MiB": 268.77734375
+      },
+      "trials": [
+        {
+          "withSetup": 2947,
+          "ms": 130.29179999999906,
+          "audit": 106.83109999999942,
+          "split": 23.460699999999633,
+          "splitTokens": 581,
+          "request": 339,
+          "response": 2268,
+          "tokens": 2607,
+          "MiB": 269.015625,
+          "samples": 6,
+          "calls": [
+            {
+              "task": "fixture-report",
+              "rep": 0,
+              "start": 1797162917591,
+              "ms": 106.83109999999942,
+              "end": 1797162917698,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 80,
+              "response": 1946,
+              "text": 1042
+            },
+            {
+              "task": "fixture-Smile",
+              "rep": 0,
+              "start": 1797162917703,
+              "ms": 8.222599999997328,
+              "end": 1797162917711,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "fixture-Blink",
+              "rep": 0,
+              "start": 1797162917712,
+              "ms": 7.559700000001612,
+              "end": 1797162917720,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "fixture-Frown",
+              "rep": 0,
+              "start": 1797162917721,
+              "ms": 7.678400000000693,
+              "end": 1797162917728,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 87,
+              "response": 110,
+              "text": 50
+            }
+          ]
+        },
+        {
+          "withSetup": 2947,
+          "ms": 153.2103999999963,
+          "audit": 128.31029999999737,
+          "split": 24.90009999999893,
+          "splitTokens": 581,
+          "request": 339,
+          "response": 2268,
+          "tokens": 2607,
+          "MiB": 268.7265625,
+          "samples": 8,
+          "calls": [
+            {
+              "task": "fixture-report",
+              "rep": 1,
+              "start": 1797162920221,
+              "ms": 128.31029999999737,
+              "end": 1797162920349,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 80,
+              "response": 1946,
+              "text": 1042
+            },
+            {
+              "task": "fixture-Smile",
+              "rep": 1,
+              "start": 1797162920354,
+              "ms": 9.53349999999773,
+              "end": 1797162920363,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "fixture-Blink",
+              "rep": 1,
+              "start": 1797162920364,
+              "ms": 7.8004000000000815,
+              "end": 1797162920371,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "fixture-Frown",
+              "rep": 1,
+              "start": 1797162920372,
+              "ms": 7.566200000001118,
+              "end": 1797162920380,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 87,
+              "response": 110,
+              "text": 50
+            }
+          ]
+        },
+        {
+          "withSetup": 2947,
+          "ms": 172.67249999999694,
+          "audit": 107.04469999999856,
+          "split": 65.62779999999839,
+          "splitTokens": 581,
+          "request": 339,
+          "response": 2268,
+          "tokens": 2607,
+          "MiB": 268.93359375,
+          "samples": 9,
+          "calls": [
+            {
+              "task": "fixture-report",
+              "rep": 2,
+              "start": 1797162922787,
+              "ms": 107.04469999999856,
+              "end": 1797162922894,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 80,
+              "response": 1946,
+              "text": 1042
+            },
+            {
+              "task": "fixture-Smile",
+              "rep": 2,
+              "start": 1797162922898,
+              "ms": 9.37329999999929,
+              "end": 1797162922907,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "fixture-Blink",
+              "rep": 2,
+              "start": 1797162922908,
+              "ms": 37.25470000000132,
+              "end": 1797162922945,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "fixture-Frown",
+              "rep": 2,
+              "start": 1797162922947,
+              "ms": 18.999799999997776,
+              "end": 1797162922966,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 87,
+              "response": 110,
+              "text": 50
+            }
+          ]
+        },
+        {
+          "withSetup": 2945,
+          "ms": 171.49159999999756,
+          "audit": 148.55559999999969,
+          "split": 22.935999999997875,
+          "splitTokens": 581,
+          "request": 339,
+          "response": 2268,
+          "tokens": 2607,
+          "MiB": 268.74609375,
+          "samples": 6,
+          "calls": [
+            {
+              "task": "fixture-report",
+              "rep": 3,
+              "start": 1797162925383,
+              "ms": 148.55559999999969,
+              "end": 1797162925532,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 80,
+              "response": 1946,
+              "text": 1042
+            },
+            {
+              "task": "fixture-Smile",
+              "rep": 3,
+              "start": 1797162925537,
+              "ms": 7.452299999997194,
+              "end": 1797162925545,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "fixture-Blink",
+              "rep": 3,
+              "start": 1797162925545,
+              "ms": 8.250199999998586,
+              "end": 1797162925553,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "fixture-Frown",
+              "rep": 3,
+              "start": 1797162925554,
+              "ms": 7.2335000000020955,
+              "end": 1797162925561,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 87,
+              "response": 110,
+              "text": 50
+            }
+          ]
+        },
+        {
+          "withSetup": 2947,
+          "ms": 169.81279999999606,
+          "audit": 106.702699999998,
+          "split": 63.110099999998056,
+          "splitTokens": 581,
+          "request": 339,
+          "response": 2268,
+          "tokens": 2607,
+          "MiB": 268.77734375,
+          "samples": 6,
+          "calls": [
+            {
+              "task": "fixture-report",
+              "rep": 4,
+              "start": 1797162927949,
+              "ms": 106.702699999998,
+              "end": 1797162928056,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 80,
+              "response": 1946,
+              "text": 1042
+            },
+            {
+              "task": "fixture-Smile",
+              "rep": 4,
+              "start": 1797162928061,
+              "ms": 7.623700000000099,
+              "end": 1797162928069,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "fixture-Blink",
+              "rep": 4,
+              "start": 1797162928069,
+              "ms": 32.45759999999791,
+              "end": 1797162928102,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 86,
+              "response": 106,
+              "text": 48
+            },
+            {
+              "task": "fixture-Frown",
+              "rep": 4,
+              "start": 1797162928102,
+              "ms": 23.028800000000047,
+              "end": 1797162928125,
+              "name": "execute_blender_code",
+              "error": false,
+              "request": 87,
+              "response": 110,
+              "text": 50
+            }
+          ]
+        }
+      ],
+      "geo": {
+        "Smile": {
+          "left": 910,
+          "right": 0,
+          "wrongSide": 399,
+          "maxError": 0,
+          "diff": 0,
+          "relativeErrorPercent": 99.99925037090266
+        },
+        "Blink": {
+          "left": 328,
+          "right": 0,
+          "wrongSide": 164,
+          "maxError": 0,
+          "diff": 0,
+          "relativeErrorPercent": 100
+        },
+        "Frown": {
+          "left": 696,
+          "right": 0,
+          "wrongSide": 306,
+          "maxError": 0,
+          "diff": 0,
+          "relativeErrorPercent": 99.99649209343714
+        }
+      }
+    }
+  },
+  "pro": {
+    "initial": 2762,
+    "definitions": 2650,
+    "instructions": 112,
+    "outputs": {
+      "centered-report": {
+        "keys": 55,
+        "vertices": 2694,
+        "unsculpted": [
+          "tongueOut"
+        ],
+        "missing": 0,
+        "ambiguous": [],
+        "max_offset": {
+          "Blink": 531.2080688476562,
+          "Frown": 415.41064453125,
+          "Smile": 1097.4830322265625,
+          "browDown_L": 524.7027587890625,
+          "browDown_R": 524.7027587890625,
+          "browInnerUp": 677.4503784179688,
+          "browOuterUp_L": 696.429443359375,
+          "browOuterUp_R": 696.429443359375,
+          "cheekPuff": 557.37060546875,
+          "cheekSquint_L": 454.8098449707031,
+          "cheekSquint_R": 454.8098449707031,
+          "eyeBlink_L": 531.2080688476562,
+          "eyeBlink_R": 531.2080688476562,
+          "eyeLookDown_L": 264.00189208984375,
+          "eyeLookDown_R": 264.00189208984375,
+          "eyeLookIn_L": 219.39920043945312,
+          "eyeLookIn_R": 219.39920043945312,
+          "eyeLookOut_L": 214.71841430664062,
+          "eyeLookOut_R": 214.71841430664062,
+          "eyeLookUp_L": 220.11814880371094,
+          "eyeLookUp_R": 220.11814880371094,
+          "eyeSquint_L": 296.8130798339844,
+          "eyeSquint_R": 296.8130798339844,
+          "eyeWide_L": 204.9073028564453,
+          "eyeWide_R": 204.9073028564453,
+          "jawForward": 544.1268310546875,
+          "jawLeft": 522.9177856445312,
+          "jawOpen": 2385.839111328125,
+          "jawRight": 522.9177856445312,
+          "mouthClose": 1578.642822265625,
+          "mouthDimple_L": 600.0625,
+          "mouthDimple_R": 600.0625,
+          "mouthFrown_L": 414.1159362792969,
+          "mouthFrown_R": 414.1159362792969,
+          "mouthFunnel": 810.5424194335938,
+          "mouthLeft": 716.7147216796875,
+          "mouthLowerDown_L": 425.0658874511719,
+          "mouthLowerDown_R": 425.0658874511719,
+          "mouthPress_L": 616.6011962890625,
+          "mouthPress_R": 616.6011962890625,
+          "mouthPucker": 677.6724853515625,
+          "mouthRight": 716.7147216796875,
+          "mouthRollLower": 540.3933715820312,
+          "mouthRollUpper": 608.2449951171875,
+          "mouthShrugLower": 435.4963073730469,
+          "mouthShrugUpper": 279.0447998046875,
+          "mouthSmile_L": 1097.4830322265625,
+          "mouthSmile_R": 1097.4830322265625,
+          "mouthStretch_L": 820.2548217773438,
+          "mouthStretch_R": 820.2548217773438,
+          "mouthUpperUp_L": 559.2110595703125,
+          "mouthUpperUp_R": 559.2110595703125,
+          "noseSneer_L": 288.0642395019531,
+          "noseSneer_R": 288.0642395019531
+        },
+        "arkit_missing": []
+      },
+      "centered-Smile": {
+        "created": 2,
+        "center": 0
+      },
+      "centered-Blink": {
+        "created": 2,
+        "center": 0
+      },
+      "centered-Frown": {
+        "created": 2,
+        "center": 0
+      },
+      "fixture-report": {
+        "keys": 55,
+        "vertices": 2694,
+        "unsculpted": [
+          "tongueOut"
+        ],
+        "missing": 0,
+        "ambiguous": [],
+        "max_offset": {
+          "Blink": 531.2080688476562,
+          "Frown": 415.41064453125,
+          "Smile": 1097.4830322265625,
+          "browDown_L": 524.7027587890625,
+          "browDown_R": 524.7027587890625,
+          "browInnerUp": 677.4503784179688,
+          "browOuterUp_L": 696.429443359375,
+          "browOuterUp_R": 696.429443359375,
+          "cheekPuff": 557.37060546875,
+          "cheekSquint_L": 454.8098449707031,
+          "cheekSquint_R": 454.8098449707031,
+          "eyeBlink_L": 531.2080688476562,
+          "eyeBlink_R": 531.2080688476562,
+          "eyeLookDown_L": 264.00189208984375,
+          "eyeLookDown_R": 264.00189208984375,
+          "eyeLookIn_L": 219.39920043945312,
+          "eyeLookIn_R": 219.39920043945312,
+          "eyeLookOut_L": 214.71841430664062,
+          "eyeLookOut_R": 214.71841430664062,
+          "eyeLookUp_L": 220.11814880371094,
+          "eyeLookUp_R": 220.11814880371094,
+          "eyeSquint_L": 296.8130798339844,
+          "eyeSquint_R": 296.8130798339844,
+          "eyeWide_L": 204.9073028564453,
+          "eyeWide_R": 204.9073028564453,
+          "jawForward": 544.1268310546875,
+          "jawLeft": 522.9177856445312,
+          "jawOpen": 2385.839111328125,
+          "jawRight": 522.9177856445312,
+          "mouthClose": 1578.642822265625,
+          "mouthDimple_L": 600.0625,
+          "mouthDimple_R": 600.0625,
+          "mouthFrown_L": 414.1159362792969,
+          "mouthFrown_R": 414.1159362792969,
+          "mouthFunnel": 810.5424194335938,
+          "mouthLeft": 716.7147216796875,
+          "mouthLowerDown_L": 425.0658874511719,
+          "mouthLowerDown_R": 425.0658874511719,
+          "mouthPress_L": 616.6011962890625,
+          "mouthPress_R": 616.6011962890625,
+          "mouthPucker": 677.6724853515625,
+          "mouthRight": 716.7147216796875,
+          "mouthRollLower": 540.3933715820312,
+          "mouthRollUpper": 608.2449951171875,
+          "mouthShrugLower": 435.4963073730469,
+          "mouthShrugUpper": 279.0447998046875,
+          "mouthSmile_L": 1097.4830322265625,
+          "mouthSmile_R": 1097.4830322265625,
+          "mouthStretch_L": 820.2548217773438,
+          "mouthStretch_R": 820.2548217773438,
+          "mouthUpperUp_L": 559.2110595703125,
+          "mouthUpperUp_R": 559.2110595703125,
+          "noseSneer_L": 288.0642395019531,
+          "noseSneer_R": 288.0642395019531
+        },
+        "arkit_missing": []
+      },
+      "fixture-Smile": {
+        "created": 2,
+        "center": 5593
+      },
+      "fixture-Blink": {
+        "created": 2,
+        "center": 5593
+      },
+      "fixture-Frown": {
+        "created": 2,
+        "center": 5593
+      }
+    },
+    "centered": {
+      "summary": {
+        "withSetup": 1266,
+        "ms": 30.0612000000001,
+        "audit": 24.742300000000114,
+        "split": 4.237200000000485,
+        "splitTokens": 175,
+        "tokens": 921,
+        "MiB": 200.43359375
+      },
+      "trials": [
+        {
+          "withSetup": 1266,
+          "ms": 30.0612000000001,
+          "audit": 24.742300000000114,
+          "split": 5.318899999999985,
+          "splitTokens": 175,
+          "request": 116,
+          "response": 805,
+          "tokens": 921,
+          "MiB": 200.2421875,
+          "samples": 4,
+          "calls": [
+            {
+              "task": "centered-report",
+              "rep": 0,
+              "start": 1797162930230,
+              "ms": 24.742300000000114,
+              "end": 1797162930254,
+              "name": "facial",
+              "error": false,
+              "request": 25,
+              "response": 721,
+              "text": 699
+            },
+            {
+              "task": "centered-Smile",
+              "rep": 0,
+              "start": 1797162930258,
+              "ms": 1.7951000000000477,
+              "end": 1797162930260,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 28,
+              "text": 11
+            },
+            {
+              "task": "centered-Blink",
+              "rep": 0,
+              "start": 1797162930260,
+              "ms": 1.619799999999941,
+              "end": 1797162930262,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 28,
+              "text": 11
+            },
+            {
+              "task": "centered-Frown",
+              "rep": 0,
+              "start": 1797162930265,
+              "ms": 1.9039999999999964,
+              "end": 1797162930266,
+              "name": "facial",
+              "error": false,
+              "request": 31,
+              "response": 28,
+              "text": 11
+            }
+          ]
+        },
+        {
+          "withSetup": 1266,
+          "ms": 22.347200000000612,
+          "audit": 18.110000000000127,
+          "split": 4.237200000000485,
+          "splitTokens": 175,
+          "request": 116,
+          "response": 805,
+          "tokens": 921,
+          "MiB": 200.27734375,
+          "samples": 3,
+          "calls": [
+            {
+              "task": "centered-report",
+              "rep": 1,
+              "start": 1797162931663,
+              "ms": 18.110000000000127,
+              "end": 1797162931682,
+              "name": "facial",
+              "error": false,
+              "request": 25,
+              "response": 721,
+              "text": 699
+            },
+            {
+              "task": "centered-Smile",
+              "rep": 1,
+              "start": 1797162931684,
+              "ms": 1.5684000000001106,
+              "end": 1797162931685,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 28,
+              "text": 11
+            },
+            {
+              "task": "centered-Blink",
+              "rep": 1,
+              "start": 1797162931685,
+              "ms": 1.3234000000002197,
+              "end": 1797162931687,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 28,
+              "text": 11
+            },
+            {
+              "task": "centered-Frown",
+              "rep": 1,
+              "start": 1797162931687,
+              "ms": 1.3454000000001543,
+              "end": 1797162931688,
+              "name": "facial",
+              "error": false,
+              "request": 31,
+              "response": 28,
+              "text": 11
+            }
+          ]
+        },
+        {
+          "withSetup": 1266,
+          "ms": 28.757199999999102,
+          "audit": 24.653799999999137,
+          "split": 4.103399999999965,
+          "splitTokens": 175,
+          "request": 116,
+          "response": 805,
+          "tokens": 921,
+          "MiB": 200.43359375,
+          "samples": 2,
+          "calls": [
+            {
+              "task": "centered-report",
+              "rep": 2,
+              "start": 1797162933028,
+              "ms": 24.653799999999137,
+              "end": 1797162933052,
+              "name": "facial",
+              "error": false,
+              "request": 25,
+              "response": 721,
+              "text": 699
+            },
+            {
+              "task": "centered-Smile",
+              "rep": 2,
+              "start": 1797162933054,
+              "ms": 1.4971000000005006,
+              "end": 1797162933056,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 28,
+              "text": 11
+            },
+            {
+              "task": "centered-Blink",
+              "rep": 2,
+              "start": 1797162933056,
+              "ms": 1.3321999999998297,
+              "end": 1797162933057,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 28,
+              "text": 11
+            },
+            {
+              "task": "centered-Frown",
+              "rep": 2,
+              "start": 1797162933058,
+              "ms": 1.2740999999996347,
+              "end": 1797162933059,
+              "name": "facial",
+              "error": false,
+              "request": 31,
+              "response": 28,
+              "text": 11
+            }
+          ]
+        },
+        {
+          "withSetup": 1266,
+          "ms": 44.04700000000048,
+          "audit": 38.878200000000106,
+          "split": 5.168800000000374,
+          "splitTokens": 175,
+          "request": 116,
+          "response": 805,
+          "tokens": 921,
+          "MiB": 200.4765625,
+          "samples": 3,
+          "calls": [
+            {
+              "task": "centered-report",
+              "rep": 3,
+              "start": 1797162934410,
+              "ms": 38.878200000000106,
+              "end": 1797162934449,
+              "name": "facial",
+              "error": false,
+              "request": 25,
+              "response": 721,
+              "text": 699
+            },
+            {
+              "task": "centered-Smile",
+              "rep": 3,
+              "start": 1797162934451,
+              "ms": 1.909599999999955,
+              "end": 1797162934453,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 28,
+              "text": 11
+            },
+            {
+              "task": "centered-Blink",
+              "rep": 3,
+              "start": 1797162934454,
+              "ms": 1.6321000000007189,
+              "end": 1797162934455,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 28,
+              "text": 11
+            },
+            {
+              "task": "centered-Frown",
+              "rep": 3,
+              "start": 1797162934455,
+              "ms": 1.6270999999997002,
+              "end": 1797162934457,
+              "name": "facial",
+              "error": false,
+              "request": 31,
+              "response": 28,
+              "text": 11
+            }
+          ]
+        },
+        {
+          "withSetup": 1266,
+          "ms": 39.60140000000047,
+          "audit": 35.391599999999926,
+          "split": 4.209800000000541,
+          "splitTokens": 175,
+          "request": 116,
+          "response": 805,
+          "tokens": 921,
+          "MiB": 200.484375,
+          "samples": 3,
+          "calls": [
+            {
+              "task": "centered-report",
+              "rep": 4,
+              "start": 1797162935791,
+              "ms": 35.391599999999926,
+              "end": 1797162935826,
+              "name": "facial",
+              "error": false,
+              "request": 25,
+              "response": 721,
+              "text": 699
+            },
+            {
+              "task": "centered-Smile",
+              "rep": 4,
+              "start": 1797162935828,
+              "ms": 1.5897000000004482,
+              "end": 1797162935830,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 28,
+              "text": 11
+            },
+            {
+              "task": "centered-Blink",
+              "rep": 4,
+              "start": 1797162935830,
+              "ms": 1.3315999999995256,
+              "end": 1797162935831,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 28,
+              "text": 11
+            },
+            {
+              "task": "centered-Frown",
+              "rep": 4,
+              "start": 1797162935831,
+              "ms": 1.2885000000005675,
+              "end": 1797162935833,
+              "name": "facial",
+              "error": false,
+              "request": 31,
+              "response": 28,
+              "text": 11
+            }
+          ]
+        }
+      ],
+      "geo": {
+        "Smile": {
+          "left": 511,
+          "right": 511,
+          "wrongSide": 0,
+          "maxError": 0.0000152587890625,
+          "diff": 0,
+          "relativeErrorPercent": 9.950427716796552
+        },
+        "Blink": {
+          "left": 164,
+          "right": 164,
+          "wrongSide": 0,
+          "maxError": 0,
+          "diff": 0,
+          "relativeErrorPercent": 0
+        },
+        "Frown": {
+          "left": 390,
+          "right": 390,
+          "wrongSide": 0,
+          "maxError": 0.0000152587890625,
+          "diff": 0,
+          "relativeErrorPercent": 6.04063897894073
+        }
+      }
+    },
+    "fixture": {
+      "summary": {
+        "withSetup": 1267,
+        "ms": 33.19670000000042,
+        "audit": 27.54700000000048,
+        "split": 5.536900000000969,
+        "splitTokens": 178,
+        "tokens": 924,
+        "MiB": 200.45703125
+      },
+      "trials": [
+        {
+          "withSetup": 1267,
+          "ms": 36.88300000000163,
+          "audit": 31.34610000000066,
+          "split": 5.536900000000969,
+          "splitTokens": 178,
+          "request": 116,
+          "response": 808,
+          "tokens": 924,
+          "MiB": 200.36328125,
+          "samples": 3,
+          "calls": [
+            {
+              "task": "fixture-report",
+              "rep": 0,
+              "start": 1797162937156,
+              "ms": 31.34610000000066,
+              "end": 1797162937188,
+              "name": "facial",
+              "error": false,
+              "request": 25,
+              "response": 721,
+              "text": 699
+            },
+            {
+              "task": "fixture-Smile",
+              "rep": 0,
+              "start": 1797162937191,
+              "ms": 2.0442000000002736,
+              "end": 1797162937194,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 29,
+              "text": 12
+            },
+            {
+              "task": "fixture-Blink",
+              "rep": 0,
+              "start": 1797162937194,
+              "ms": 1.8311000000012427,
+              "end": 1797162937196,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 29,
+              "text": 12
+            },
+            {
+              "task": "fixture-Frown",
+              "rep": 0,
+              "start": 1797162937197,
+              "ms": 1.6615999999994528,
+              "end": 1797162937198,
+              "name": "facial",
+              "error": false,
+              "request": 31,
+              "response": 29,
+              "text": 12
+            }
+          ]
+        },
+        {
+          "withSetup": 1267,
+          "ms": 26.27729999999974,
+          "audit": 21.68039999999928,
+          "split": 4.59690000000046,
+          "splitTokens": 178,
+          "request": 116,
+          "response": 808,
+          "tokens": 924,
+          "MiB": 200.47265625,
+          "samples": 3,
+          "calls": [
+            {
+              "task": "fixture-report",
+              "rep": 1,
+              "start": 1797162938665,
+              "ms": 21.68039999999928,
+              "end": 1797162938686,
+              "name": "facial",
+              "error": false,
+              "request": 25,
+              "response": 721,
+              "text": 699
+            },
+            {
+              "task": "fixture-Smile",
+              "rep": 1,
+              "start": 1797162938689,
+              "ms": 1.7242999999998574,
+              "end": 1797162938690,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 29,
+              "text": 12
+            },
+            {
+              "task": "fixture-Blink",
+              "rep": 1,
+              "start": 1797162938690,
+              "ms": 1.524199999999837,
+              "end": 1797162938692,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 29,
+              "text": 12
+            },
+            {
+              "task": "fixture-Frown",
+              "rep": 1,
+              "start": 1797162938692,
+              "ms": 1.3484000000007654,
+              "end": 1797162938694,
+              "name": "facial",
+              "error": false,
+              "request": 31,
+              "response": 29,
+              "text": 12
+            }
+          ]
+        },
+        {
+          "withSetup": 1267,
+          "ms": 33.19670000000042,
+          "audit": 27.54700000000048,
+          "split": 5.649699999999939,
+          "splitTokens": 178,
+          "request": 116,
+          "response": 808,
+          "tokens": 924,
+          "MiB": 200.8046875,
+          "samples": 4,
+          "calls": [
+            {
+              "task": "fixture-report",
+              "rep": 2,
+              "start": 1797162940086,
+              "ms": 27.54700000000048,
+              "end": 1797162940113,
+              "name": "facial",
+              "error": false,
+              "request": 25,
+              "response": 721,
+              "text": 699
+            },
+            {
+              "task": "fixture-Smile",
+              "rep": 2,
+              "start": 1797162940116,
+              "ms": 2.1286999999992986,
+              "end": 1797162940119,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 29,
+              "text": 12
+            },
+            {
+              "task": "fixture-Blink",
+              "rep": 2,
+              "start": 1797162940119,
+              "ms": 1.7620000000006257,
+              "end": 1797162940121,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 29,
+              "text": 12
+            },
+            {
+              "task": "fixture-Frown",
+              "rep": 2,
+              "start": 1797162940121,
+              "ms": 1.7590000000000146,
+              "end": 1797162940123,
+              "name": "facial",
+              "error": false,
+              "request": 31,
+              "response": 29,
+              "text": 12
+            }
+          ]
+        },
+        {
+          "withSetup": 1267,
+          "ms": 17.89550000000054,
+          "audit": 13.285799999999654,
+          "split": 4.609700000000885,
+          "splitTokens": 178,
+          "request": 116,
+          "response": 808,
+          "tokens": 924,
+          "MiB": 200.44921875,
+          "samples": 3,
+          "calls": [
+            {
+              "task": "fixture-report",
+              "rep": 3,
+              "start": 1797162941452,
+              "ms": 13.285799999999654,
+              "end": 1797162941465,
+              "name": "facial",
+              "error": false,
+              "request": 25,
+              "response": 721,
+              "text": 699
+            },
+            {
+              "task": "fixture-Smile",
+              "rep": 3,
+              "start": 1797162941467,
+              "ms": 1.6726000000016938,
+              "end": 1797162941469,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 29,
+              "text": 12
+            },
+            {
+              "task": "fixture-Blink",
+              "rep": 3,
+              "start": 1797162941469,
+              "ms": 1.5046999999995023,
+              "end": 1797162941471,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 29,
+              "text": 12
+            },
+            {
+              "task": "fixture-Frown",
+              "rep": 3,
+              "start": 1797162941471,
+              "ms": 1.4323999999996886,
+              "end": 1797162941472,
+              "name": "facial",
+              "error": false,
+              "request": 31,
+              "response": 29,
+              "text": 12
+            }
+          ]
+        },
+        {
+          "withSetup": 1267,
+          "ms": 34.282099999998536,
+          "audit": 28.63929999999891,
+          "split": 5.642799999999625,
+          "splitTokens": 178,
+          "request": 116,
+          "response": 808,
+          "tokens": 924,
+          "MiB": 200.45703125,
+          "samples": 3,
+          "calls": [
+            {
+              "task": "fixture-report",
+              "rep": 4,
+              "start": 1797162942800,
+              "ms": 28.63929999999891,
+              "end": 1797162942829,
+              "name": "facial",
+              "error": false,
+              "request": 25,
+              "response": 721,
+              "text": 699
+            },
+            {
+              "task": "fixture-Smile",
+              "rep": 4,
+              "start": 1797162942832,
+              "ms": 1.9996999999984837,
+              "end": 1797162942834,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 29,
+              "text": 12
+            },
+            {
+              "task": "fixture-Blink",
+              "rep": 4,
+              "start": 1797162942834,
+              "ms": 1.9927000000006956,
+              "end": 1797162942836,
+              "name": "facial",
+              "error": false,
+              "request": 30,
+              "response": 29,
+              "text": 12
+            },
+            {
+              "task": "fixture-Frown",
+              "rep": 4,
+              "start": 1797162942836,
+              "ms": 1.6504000000004453,
+              "end": 1797162942838,
+              "name": "facial",
+              "error": false,
+              "request": 31,
+              "response": 29,
+              "text": 12
+            }
+          ]
+        }
+      ],
+      "geo": {
+        "Smile": {
+          "left": 511,
+          "right": 511,
+          "wrongSide": 0,
+          "maxError": 0,
+          "diff": 1097.4830294815497,
+          "relativeErrorPercent": 9.950427877666353
+        },
+        "Blink": {
+          "left": 164,
+          "right": 164,
+          "wrongSide": 0,
+          "maxError": 0,
+          "diff": 531.2080571678107,
+          "relativeErrorPercent": 0
+        },
+        "Frown": {
+          "left": 390,
+          "right": 390,
+          "wrongSide": 0,
+          "maxError": 0,
+          "diff": 415.4106402103827,
+          "relativeErrorPercent": 6.040639182922054
+        }
+      }
+    }
+  }
+}

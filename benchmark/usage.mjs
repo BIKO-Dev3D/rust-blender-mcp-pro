@@ -1,0 +1,30 @@
+import {readFileSync,readdirSync,appendFileSync,existsSync} from 'node:fs';
+import {homedir} from 'node:os';
+import {join} from 'node:path';
+import assert from 'node:assert/strict';
+const root='results/01-grid100-run01';
+const key=process.argv[2];
+assert(/^[ABC]$/.test(key));
+const src=join(homedir(),'.codex/sessions/2026/12/14');
+const file=join(src,process.argv[3]);
+assert(readdirSync(src).includes(process.argv[3]));
+const rows=readFileSync(file,'utf8').trim().split(/\r?\n/).map(x=>JSON.parse(x));
+assert.equal(rows.find(x=>x.type==='session_meta').payload.agent_path,'/root/grid_'+key.toLowerCase());
+const only=filter=>{const a=rows.filter(filter);assert.equal(a.length,1);return a[0]};
+const {model,effort}=only(x=>x.type==='turn_context').payload;
+const done=only(x=>x.payload?.type==='task_complete');
+const start=only(x=>x.payload?.type==='task_started');
+assert.equal(done.payload.turn_id,start.payload.turn_id);
+const u=rows.filter(x=>x.type==='token_usage_record'&&x.payload.turn_id===done.payload.turn_id).map(x=>x.payload);
+const counts={};
+for(const name of ['input_tokens','cached_input_tokens','cache_write_input_tokens','output_tokens','reasoning_output_tokens','total_tokens']){
+  counts[name]=u.reduce((n,r)=>n+r.usage[name],0);
+  assert.equal(counts[name],u.at(-1).turn_token_usage[name]);
+}
+assert.equal(counts.input_tokens+counts.output_tokens,counts.total_tokens);
+const outer=rows.filter(x=>['custom_tool_call','custom_tool_call_output','function_call','function_call_output'].includes(x.payload?.type)).map(x=>({event:x.payload.type,time:x.timestamp}));
+const usage={method:key,model,effort,start:start.timestamp,end:done.timestamp,durationMs:done.payload.duration_ms,ttftMs:done.payload.time_to_first_token_ms,responses:u.length,counts,outer,thinkingMs:null,charge:null,reason:'No separate thinking clock or billing fields'};
+const path=root+'/usage.jsonl';
+if(existsSync(path))assert(!readFileSync(path,'utf8').includes('"method":"'+key+'"'));
+appendFileSync(path,JSON.stringify(usage)+'\n');
+console.log(key,model,effort,usage.durationMs,counts);

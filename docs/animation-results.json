@@ -1,0 +1,1053 @@
+{
+  "official": {
+    "100": {
+      "summary": {
+        "ms": 465.47720000000027,
+        "tokens": 321,
+        "MiB": 262.6328125
+      },
+      "trials": [
+        {
+          "samples": 19,
+          "ms": 465.47720000000027,
+          "request": 82,
+          "response": 239,
+          "tokens": 321,
+          "MiB": 262.6328125
+        },
+        {
+          "samples": 18,
+          "ms": 492.6167999999998,
+          "request": 82,
+          "response": 239,
+          "tokens": 321,
+          "MiB": 262.4609375
+        },
+        {
+          "samples": 19,
+          "ms": 433.9945000000007,
+          "request": 82,
+          "response": 239,
+          "tokens": 321,
+          "MiB": 262.6953125
+        }
+      ]
+    },
+    "500": {
+      "summary": {
+        "ms": 1976.3372000000018,
+        "tokens": 321,
+        "MiB": 263.4453125
+      },
+      "trials": [
+        {
+          "samples": 79,
+          "ms": 1986.4899999999998,
+          "request": 82,
+          "response": 239,
+          "tokens": 321,
+          "MiB": 263.4453125
+        },
+        {
+          "samples": 77,
+          "ms": 1976.3372000000018,
+          "request": 82,
+          "response": 239,
+          "tokens": 321,
+          "MiB": 263.41015625
+        },
+        {
+          "samples": 78,
+          "ms": 1918.4665000000023,
+          "request": 82,
+          "response": 239,
+          "tokens": 321,
+          "MiB": 263.7890625
+        }
+      ]
+    },
+    "1000": {
+      "summary": {
+        "ms": 3799.689900000001,
+        "tokens": 323,
+        "MiB": 263.63671875
+      },
+      "trials": [
+        {
+          "samples": 149,
+          "ms": 3799.689900000001,
+          "request": 82,
+          "response": 241,
+          "tokens": 323,
+          "MiB": 263.75390625
+        },
+        {
+          "samples": 153,
+          "ms": 3793.8253000000004,
+          "request": 82,
+          "response": 241,
+          "tokens": 323,
+          "MiB": 263.578125
+        },
+        {
+          "samples": 150,
+          "ms": 3880.555999999997,
+          "request": 82,
+          "response": 241,
+          "tokens": 323,
+          "MiB": 263.63671875
+        }
+      ]
+    },
+    "initial": 5769,
+    "quality": {
+      "walk-loop": {
+        "ok": true,
+        "object": "Receiver",
+        "action": "Receiver|Walk",
+        "frames": [
+          1,
+          48
+        ],
+        "loops": false,
+        "pops": [
+          {
+            "bone": "Skeleton_arm_joint_R__3_",
+            "rot_deg": 2.965,
+            "loc_m": 0.01719
+          },
+          {
+            "bone": "leg_joint_R_1",
+            "rot_deg": 2.977,
+            "loc_m": 0.00399
+          },
+          {
+            "bone": "Skeleton_arm_joint_R",
+            "rot_deg": 2.935,
+            "loc_m": 0.0041
+          },
+          {
+            "bone": "leg_joint_L_2",
+            "rot_deg": 2.23,
+            "loc_m": 0.01071
+          },
+          {
+            "bone": "Skeleton_arm_joint_R__2_",
+            "rot_deg": 2.2,
+            "loc_m": 0.01008
+          },
+          {
+            "bone": "leg_joint_L_1",
+            "rot_deg": 2.606,
+            "loc_m": 0.00404
+          },
+          {
+            "bone": "Skeleton_arm_joint_L__2_",
+            "rot_deg": 1.635,
+            "loc_m": 0.00953
+          },
+          {
+            "bone": "Skeleton_arm_joint_L__3_",
+            "rot_deg": 1.635,
+            "loc_m": 0.00522
+          },
+          {
+            "bone": "leg_joint_L_5",
+            "rot_deg": 0.937,
+            "loc_m": 0.00994
+          },
+          {
+            "bone": "Skeleton_arm_joint_L__4_",
+            "rot_deg": 1.404,
+            "loc_m": 0.00399
+          }
+        ],
+        "hitches": [
+          {
+            "bone": "leg_joint_R_1",
+            "deg_per_frame_in": 0.89,
+            "deg_per_frame_out": 7.671,
+            "kind": "kink"
+          },
+          {
+            "bone": "leg_joint_L_1",
+            "deg_per_frame_in": 0.318,
+            "deg_per_frame_out": 6.848,
+            "kind": "kink"
+          },
+          {
+            "bone": "Skeleton_arm_joint_R",
+            "deg_per_frame_in": 1.29,
+            "deg_per_frame_out": 7.516,
+            "kind": "kink"
+          },
+          {
+            "bone": "Skeleton_arm_joint_R__3_",
+            "deg_per_frame_in": 1.78,
+            "deg_per_frame_out": 7.611,
+            "kind": "kink"
+          },
+          {
+            "bone": "leg_joint_L_2",
+            "deg_per_frame_in": 0.52,
+            "deg_per_frame_out": 5.485,
+            "kind": "kink"
+          },
+          {
+            "bone": "Skeleton_arm_joint_R__2_",
+            "deg_per_frame_in": 1.308,
+            "deg_per_frame_out": 5.637,
+            "kind": "kink"
+          },
+          {
+            "bone": "Skeleton_arm_joint_L__3_",
+            "deg_per_frame_in": 0.633,
+            "deg_per_frame_out": 4.136,
+            "kind": "kink"
+          },
+          {
+            "bone": "Skeleton_arm_joint_L__4_",
+            "deg_per_frame_in": 0.553,
+            "deg_per_frame_out": 3.689,
+            "kind": "kink"
+          },
+          {
+            "bone": "Skeleton_arm_joint_L__2_",
+            "deg_per_frame_in": 1.394,
+            "deg_per_frame_out": 4.136,
+            "kind": "kink"
+          },
+          {
+            "bone": "Skeleton_neck_joint_2",
+            "deg_per_frame_in": 0.378,
+            "deg_per_frame_out": 2.475,
+            "kind": "kink"
+          }
+        ],
+        "note": "speed changes across the seam: match the tangents (Graph Editor, auto-clamped/cyclic) or re-pose frame 2/N-1",
+        "pass": false
+      },
+      "walk-audit": "Audit 'Receiver|Walk' on Receiver: frames 1-48 @ 24 fps, 79 curves\nINTERPOLATION: 3792 linear/constant keys (fine if blocking or mechanical, otherwise ease them)\nOVERLAP/TWINNING not checked: keys every 1-2 frames (baked or scripted)\nFEET checked: leg_joint_L_5, leg_joint_R_5 (in-place)\n",
+      "defect-audit": "Audit 'Receiver|Walk' on Receiver: frames 1-48 @ 24 fps, 79 curves\nINTERPOLATION: 3792 linear/constant keys (fine if blocking or mechanical, otherwise ease them)\nOVERLAP/TWINNING not checked: keys every 1-2 frames (baked or scripted)\nFOOT BELOW FLOOR (leg_joint_L_5): lowest point (skinned mesh) 0.201 under the floor (armature origin) at frame 24; it clips through (often a swing leg that doesn't fold enough)\nFOOT BELOW FLOOR (leg_joint_R_5): lowest point (skinned mesh) 0.112 under the floor (armature origin) at frame 24; it clips through (often a swing leg that doesn't fold enough)\nFEET checked: leg_joint_L_5, leg_joint_R_5 (in-place)\n",
+      "defect-loop": {
+        "ok": true,
+        "object": "Cube",
+        "action": "CubeAction",
+        "frames": [
+          1,
+          25
+        ],
+        "loops": true,
+        "pops": [],
+        "hitches": [],
+        "pass": true
+      },
+      "pop-loop": {
+        "ok": true,
+        "object": "Cube",
+        "action": "CubeAction",
+        "frames": [
+          1,
+          25
+        ],
+        "loops": false,
+        "pops": [
+          {
+            "bone": "<object>",
+            "rot_deg": 0,
+            "loc_m": 0.2
+          }
+        ],
+        "hitches": [],
+        "pass": false
+      },
+      "still-loop": {
+        "ok": true,
+        "object": "Cube",
+        "action": "CubeAction",
+        "frames": [
+          1,
+          25
+        ],
+        "loops": true,
+        "pops": [],
+        "hitches": [],
+        "pass": true
+      }
+    },
+    "catalog": 4534,
+    "instructions": 1235,
+    "allCalls": [
+      {
+        "task": "ready",
+        "ms": 15.185399999999845,
+        "request": 15,
+        "response": 206,
+        "error": false
+      },
+      {
+        "task": "background",
+        "ms": 1840.1943999999999,
+        "request": 0,
+        "response": 0
+      },
+      {
+        "task": "audit-100",
+        "ms": 465.47720000000027,
+        "request": 82,
+        "response": 239,
+        "error": false
+      },
+      {
+        "task": "ready",
+        "ms": 13.781300000000556,
+        "request": 15,
+        "response": 204,
+        "error": false
+      },
+      {
+        "task": "background",
+        "ms": 1831.2344000000003,
+        "request": 0,
+        "response": 0
+      },
+      {
+        "task": "audit-100",
+        "ms": 492.6167999999998,
+        "request": 82,
+        "response": 239,
+        "error": false
+      },
+      {
+        "task": "ready",
+        "ms": 10.718999999999141,
+        "request": 15,
+        "response": 206,
+        "error": false
+      },
+      {
+        "task": "background",
+        "ms": 1832.4018999999998,
+        "request": 0,
+        "response": 0
+      },
+      {
+        "task": "audit-100",
+        "ms": 433.9945000000007,
+        "request": 82,
+        "response": 239,
+        "error": false
+      },
+      {
+        "task": "ready",
+        "ms": 19.174800000000687,
+        "request": 15,
+        "response": 206,
+        "error": false
+      },
+      {
+        "task": "background",
+        "ms": 1834.8166999999994,
+        "request": 0,
+        "response": 0
+      },
+      {
+        "task": "audit-500",
+        "ms": 1986.4899999999998,
+        "request": 82,
+        "response": 239,
+        "error": false
+      },
+      {
+        "task": "ready",
+        "ms": 22.837200000001758,
+        "request": 15,
+        "response": 206,
+        "error": false
+      },
+      {
+        "task": "background",
+        "ms": 1832.3923999999988,
+        "request": 0,
+        "response": 0
+      },
+      {
+        "task": "audit-500",
+        "ms": 1976.3372000000018,
+        "request": 82,
+        "response": 239,
+        "error": false
+      },
+      {
+        "task": "ready",
+        "ms": 14.187399999998888,
+        "request": 15,
+        "response": 206,
+        "error": false
+      },
+      {
+        "task": "background",
+        "ms": 1835.2180000000008,
+        "request": 0,
+        "response": 0
+      },
+      {
+        "task": "audit-500",
+        "ms": 1918.4665000000023,
+        "request": 82,
+        "response": 239,
+        "error": false
+      },
+      {
+        "task": "ready",
+        "ms": 12.5583000000006,
+        "request": 15,
+        "response": 208,
+        "error": false
+      },
+      {
+        "task": "background",
+        "ms": 1821.9845999999998,
+        "request": 0,
+        "response": 0
+      },
+      {
+        "task": "audit-1000",
+        "ms": 3799.689900000001,
+        "request": 82,
+        "response": 241,
+        "error": false
+      },
+      {
+        "task": "ready",
+        "ms": 12.73240000000078,
+        "request": 15,
+        "response": 208,
+        "error": false
+      },
+      {
+        "task": "background",
+        "ms": 1823.4640999999974,
+        "request": 0,
+        "response": 0
+      },
+      {
+        "task": "audit-1000",
+        "ms": 3793.8253000000004,
+        "request": 82,
+        "response": 241,
+        "error": false
+      },
+      {
+        "task": "ready",
+        "ms": 10.115099999995437,
+        "request": 15,
+        "response": 208,
+        "error": false
+      },
+      {
+        "task": "background",
+        "ms": 1826.1910000000062,
+        "request": 0,
+        "response": 0
+      },
+      {
+        "task": "audit-1000",
+        "ms": 3880.555999999997,
+        "request": 82,
+        "response": 241,
+        "error": false
+      }
+    ]
+  },
+  "pro": {
+    "100": {
+      "summary": {
+        "ms": 82.40960000000018,
+        "tokens": 242,
+        "MiB": 203.76171875
+      },
+      "trials": [
+        {
+          "samples": 7,
+          "ms": 82.40960000000018,
+          "request": 37,
+          "response": 205,
+          "tokens": 242,
+          "MiB": 203.76171875
+        },
+        {
+          "samples": 5,
+          "ms": 81.76350000000002,
+          "request": 37,
+          "response": 205,
+          "tokens": 242,
+          "MiB": 203.796875
+        },
+        {
+          "samples": 5,
+          "ms": 94.79410000000007,
+          "request": 37,
+          "response": 205,
+          "tokens": 242,
+          "MiB": 203.67578125
+        }
+      ]
+    },
+    "500": {
+      "summary": {
+        "ms": 374.6814999999997,
+        "tokens": 242,
+        "MiB": 204.26171875
+      },
+      "trials": [
+        {
+          "samples": 16,
+          "ms": 380.6831000000002,
+          "request": 37,
+          "response": 205,
+          "tokens": 242,
+          "MiB": 204.13671875
+        },
+        {
+          "samples": 17,
+          "ms": 374.6814999999997,
+          "request": 37,
+          "response": 205,
+          "tokens": 242,
+          "MiB": 204.328125
+        },
+        {
+          "samples": 20,
+          "ms": 374.4260000000013,
+          "request": 37,
+          "response": 205,
+          "tokens": 242,
+          "MiB": 204.26171875
+        }
+      ]
+    },
+    "1000": {
+      "summary": {
+        "ms": 716.8268000000007,
+        "tokens": 238,
+        "MiB": 204.3515625
+      },
+      "trials": [
+        {
+          "samples": 31,
+          "ms": 716.8268000000007,
+          "request": 37,
+          "response": 201,
+          "tokens": 238,
+          "MiB": 204.50390625
+        },
+        {
+          "samples": 32,
+          "ms": 717.0534000000007,
+          "request": 37,
+          "response": 201,
+          "tokens": 238,
+          "MiB": 204.3515625
+        },
+        {
+          "samples": 32,
+          "ms": 710.5257000000001,
+          "request": 37,
+          "response": 201,
+          "tokens": 238,
+          "MiB": 204.2265625
+        }
+      ]
+    },
+    "initial": 2725,
+    "quality": {
+      "walk-loop": {
+        "pass": false,
+        "frames": [
+          1,
+          48
+        ],
+        "checked": 19,
+        "pops": 19,
+        "hitches": 19,
+        "speed_checked": true,
+        "issues": [
+          {
+            "name": "Hips",
+            "deg": 0.041417,
+            "distance": 0.003997,
+            "pop": true,
+            "angular": false,
+            "linear": true
+          },
+          {
+            "name": "Skeleton_torso_joint_2",
+            "deg": 0.04946,
+            "distance": 0.004005,
+            "pop": true,
+            "angular": false,
+            "linear": true
+          },
+          {
+            "name": "torso_joint_3",
+            "deg": 0.133283,
+            "distance": 0.004041,
+            "pop": true,
+            "angular": false,
+            "linear": true
+          },
+          {
+            "name": "Skeleton_neck_joint_1",
+            "deg": 0.251079,
+            "distance": 0.004072,
+            "pop": true,
+            "angular": true,
+            "linear": true
+          },
+          {
+            "name": "Skeleton_neck_joint_2",
+            "deg": 0.945631,
+            "distance": 0.004098,
+            "pop": true,
+            "angular": true,
+            "linear": true
+          },
+          {
+            "name": "Skeleton_arm_joint_L__4_",
+            "deg": 1.403736,
+            "distance": 0.003987,
+            "pop": true,
+            "angular": true,
+            "linear": true
+          },
+          {
+            "name": "Skeleton_arm_joint_L__3_",
+            "deg": 1.635337,
+            "distance": 0.005223,
+            "pop": true,
+            "angular": true,
+            "linear": true
+          },
+          {
+            "name": "Skeleton_arm_joint_L__2_",
+            "deg": 1.635331,
+            "distance": 0.009525,
+            "pop": true,
+            "angular": true,
+            "linear": true
+          }
+        ]
+      },
+      "walk-audit": {
+        "frames": [
+          1,
+          48
+        ],
+        "keys": {
+          "curves": 79,
+          "keys": 3792,
+          "linear_or_held": 3792,
+          "scaled": 0,
+          "constraints": 0,
+          "synchronized": false,
+          "flips": 0,
+          "invalid": 0,
+          "partial_quaternions": 0,
+          "examples": []
+        },
+        "contact": {
+          "ground": 0,
+          "band": 0.03606,
+          "in_place": true,
+          "feet": {
+            "leg_joint_L_5": {
+              "gap": -0.021835,
+              "lowest_frame": 27,
+              "below": 0,
+              "hover": false,
+              "slide": null,
+              "slide_distance": 0,
+              "contact_steps": 26,
+              "source": "mesh"
+            },
+            "leg_joint_R_5": {
+              "gap": -0.017775,
+              "lowest_frame": 3,
+              "below": 0,
+              "hover": false,
+              "slide": [
+                43,
+                48
+              ],
+              "slide_distance": 0.147942,
+              "contact_steps": 13,
+              "source": "mesh"
+            }
+          }
+        }
+      },
+      "defect-audit": {
+        "frames": [
+          1,
+          48
+        ],
+        "keys": {
+          "curves": 79,
+          "keys": 3792,
+          "linear_or_held": 3792,
+          "scaled": 0,
+          "constraints": 0,
+          "synchronized": false,
+          "flips": 0,
+          "invalid": 0,
+          "partial_quaternions": 0,
+          "examples": []
+        },
+        "contact": {
+          "ground": 0,
+          "band": 0.03606,
+          "in_place": true,
+          "feet": {
+            "leg_joint_L_5": {
+              "gap": -0.201417,
+              "lowest_frame": 24,
+              "below": 9,
+              "hover": false,
+              "slide": [
+                16,
+                19
+              ],
+              "slide_distance": 0.048359,
+              "contact_steps": 13,
+              "source": "mesh"
+            },
+            "leg_joint_R_5": {
+              "gap": -0.111799,
+              "lowest_frame": 24,
+              "below": 4,
+              "hover": false,
+              "slide": [
+                43,
+                48
+              ],
+              "slide_distance": 0.147942,
+              "contact_steps": 13,
+              "source": "mesh"
+            }
+          }
+        }
+      },
+      "defect-loop": {
+        "pass": false,
+        "frames": [
+          1,
+          25
+        ],
+        "checked": 1,
+        "pops": 0,
+        "hitches": 1,
+        "speed_checked": true,
+        "issues": [
+          {
+            "name": "Cube",
+            "deg": 0,
+            "distance": 0,
+            "pop": false,
+            "angular": false,
+            "linear": true
+          }
+        ]
+      },
+      "pop-loop": {
+        "pass": false,
+        "frames": [
+          1,
+          25
+        ],
+        "checked": 1,
+        "pops": 1,
+        "hitches": 1,
+        "speed_checked": true,
+        "issues": [
+          {
+            "name": "Cube",
+            "deg": 0,
+            "distance": 0.2,
+            "pop": true,
+            "angular": false,
+            "linear": true
+          }
+        ]
+      },
+      "still-loop": {
+        "pass": true,
+        "frames": [
+          1,
+          25
+        ],
+        "checked": 1,
+        "pops": 0,
+        "hitches": 0,
+        "speed_checked": true,
+        "issues": []
+      }
+    },
+    "catalog": 2568,
+    "instructions": 157,
+    "allCalls": [
+      {
+        "task": "launch",
+        "ms": 642.9372,
+        "request": 16,
+        "response": 184,
+        "error": false
+      },
+      {
+        "task": "open",
+        "ms": 28.074699999999893,
+        "request": 50,
+        "response": 50,
+        "error": false
+      },
+      {
+        "task": "audit-100",
+        "ms": 82.40960000000018,
+        "request": 37,
+        "response": 205,
+        "error": false
+      },
+      {
+        "task": "close",
+        "ms": 155.0336000000002,
+        "request": 16,
+        "response": 22,
+        "error": false
+      },
+      {
+        "task": "launch",
+        "ms": 666.6051000000002,
+        "request": 16,
+        "response": 184,
+        "error": false
+      },
+      {
+        "task": "open",
+        "ms": 21.22360000000026,
+        "request": 50,
+        "response": 50,
+        "error": false
+      },
+      {
+        "task": "audit-100",
+        "ms": 81.76350000000002,
+        "request": 37,
+        "response": 205,
+        "error": false
+      },
+      {
+        "task": "close",
+        "ms": 146.6806999999999,
+        "request": 16,
+        "response": 22,
+        "error": false
+      },
+      {
+        "task": "launch",
+        "ms": 636.1465000000003,
+        "request": 16,
+        "response": 184,
+        "error": false
+      },
+      {
+        "task": "open",
+        "ms": 21.05580000000009,
+        "request": 50,
+        "response": 50,
+        "error": false
+      },
+      {
+        "task": "audit-100",
+        "ms": 94.79410000000007,
+        "request": 37,
+        "response": 205,
+        "error": false
+      },
+      {
+        "task": "close",
+        "ms": 154.57830000000013,
+        "request": 16,
+        "response": 22,
+        "error": false
+      },
+      {
+        "task": "launch",
+        "ms": 761.2869999999994,
+        "request": 16,
+        "response": 184,
+        "error": false
+      },
+      {
+        "task": "open",
+        "ms": 21.524199999999837,
+        "request": 50,
+        "response": 50,
+        "error": false
+      },
+      {
+        "task": "audit-500",
+        "ms": 380.6831000000002,
+        "request": 37,
+        "response": 205,
+        "error": false
+      },
+      {
+        "task": "close",
+        "ms": 152.8760000000002,
+        "request": 16,
+        "response": 22,
+        "error": false
+      },
+      {
+        "task": "launch",
+        "ms": 608.9814999999999,
+        "request": 16,
+        "response": 184,
+        "error": false
+      },
+      {
+        "task": "open",
+        "ms": 18.905300000000352,
+        "request": 50,
+        "response": 50,
+        "error": false
+      },
+      {
+        "task": "audit-500",
+        "ms": 374.6814999999997,
+        "request": 37,
+        "response": 205,
+        "error": false
+      },
+      {
+        "task": "close",
+        "ms": 177.3138000000008,
+        "request": 16,
+        "response": 22,
+        "error": false
+      },
+      {
+        "task": "launch",
+        "ms": 756.7162000000008,
+        "request": 16,
+        "response": 184,
+        "error": false
+      },
+      {
+        "task": "open",
+        "ms": 35.73150000000169,
+        "request": 50,
+        "response": 50,
+        "error": false
+      },
+      {
+        "task": "audit-500",
+        "ms": 374.4260000000013,
+        "request": 37,
+        "response": 205,
+        "error": false
+      },
+      {
+        "task": "close",
+        "ms": 225.91640000000007,
+        "request": 16,
+        "response": 22,
+        "error": false
+      },
+      {
+        "task": "launch",
+        "ms": 605.1623000000018,
+        "request": 16,
+        "response": 184,
+        "error": false
+      },
+      {
+        "task": "open",
+        "ms": 36.01789999999892,
+        "request": 51,
+        "response": 51,
+        "error": false
+      },
+      {
+        "task": "audit-1000",
+        "ms": 716.8268000000007,
+        "request": 37,
+        "response": 201,
+        "error": false
+      },
+      {
+        "task": "close",
+        "ms": 221.85039999999935,
+        "request": 16,
+        "response": 22,
+        "error": false
+      },
+      {
+        "task": "launch",
+        "ms": 625.9694999999992,
+        "request": 16,
+        "response": 184,
+        "error": false
+      },
+      {
+        "task": "open",
+        "ms": 37.27249999999913,
+        "request": 51,
+        "response": 51,
+        "error": false
+      },
+      {
+        "task": "audit-1000",
+        "ms": 717.0534000000007,
+        "request": 37,
+        "response": 201,
+        "error": false
+      },
+      {
+        "task": "close",
+        "ms": 224.95100000000093,
+        "request": 16,
+        "response": 22,
+        "error": false
+      },
+      {
+        "task": "launch",
+        "ms": 622.0470000000005,
+        "request": 16,
+        "response": 184,
+        "error": false
+      },
+      {
+        "task": "open",
+        "ms": 31.7429000000011,
+        "request": 51,
+        "response": 51,
+        "error": false
+      },
+      {
+        "task": "audit-1000",
+        "ms": 710.5257000000001,
+        "request": 37,
+        "response": 201,
+        "error": false
+      },
+      {
+        "task": "close",
+        "ms": 231.99299999999857,
+        "request": 16,
+        "response": 22,
+        "error": false
+      }
+    ]
+  }
+}

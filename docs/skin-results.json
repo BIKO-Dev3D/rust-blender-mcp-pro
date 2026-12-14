@@ -1,0 +1,832 @@
+{
+  "official": {
+    "catalog": 4534,
+    "instructions": 1235,
+    "initial": 5769,
+    "adult": {
+      "summary": {
+        "success": 10,
+        "medianMs": 319.3521499999997,
+        "maxMs": 334.2469999999994,
+        "minMs": 286.9199000000008,
+        "medianPeakMiB": 289.466796875,
+        "medianServerMiB": 74.1875,
+        "medianTokens": 250,
+        "totalTokens": 2500
+      },
+      "trials": [
+        {
+          "ms": 327.31629999999996,
+          "error": false,
+          "request": 94,
+          "response": 156,
+          "tokens": 250,
+          "samples": 17,
+          "peakMiB": 289.49609375,
+          "serverMiB": 74.1875
+        },
+        {
+          "ms": 319.7371000000003,
+          "error": false,
+          "request": 94,
+          "response": 156,
+          "tokens": 250,
+          "samples": 15,
+          "peakMiB": 289.20703125,
+          "serverMiB": 74.1875
+        },
+        {
+          "ms": 298.5141999999996,
+          "error": false,
+          "request": 94,
+          "response": 156,
+          "tokens": 250,
+          "samples": 13,
+          "peakMiB": 289.51953125,
+          "serverMiB": 74.19140625
+        },
+        {
+          "ms": 333.13110000000233,
+          "error": false,
+          "request": 94,
+          "response": 156,
+          "tokens": 250,
+          "samples": 15,
+          "peakMiB": 289.36328125,
+          "serverMiB": 74.19140625
+        },
+        {
+          "ms": 334.2469999999994,
+          "error": false,
+          "request": 94,
+          "response": 156,
+          "tokens": 250,
+          "samples": 18,
+          "peakMiB": 289.4296875,
+          "serverMiB": 74.1953125
+        },
+        {
+          "ms": 321.73229999999967,
+          "error": false,
+          "request": 94,
+          "response": 156,
+          "tokens": 250,
+          "samples": 11,
+          "peakMiB": 289.38671875,
+          "serverMiB": 74.1953125
+        },
+        {
+          "ms": 318.96719999999914,
+          "error": false,
+          "request": 94,
+          "response": 156,
+          "tokens": 250,
+          "samples": 18,
+          "peakMiB": 290.578125,
+          "serverMiB": 74.140625
+        },
+        {
+          "ms": 298.8168000000005,
+          "error": false,
+          "request": 94,
+          "response": 156,
+          "tokens": 250,
+          "samples": 11,
+          "peakMiB": 289.46484375,
+          "serverMiB": 74.140625
+        },
+        {
+          "ms": 286.9199000000008,
+          "error": false,
+          "request": 94,
+          "response": 156,
+          "tokens": 250,
+          "samples": 18,
+          "peakMiB": 290.140625,
+          "serverMiB": 74.14453125
+        },
+        {
+          "ms": 301.60170000000653,
+          "error": false,
+          "request": 94,
+          "response": 156,
+          "tokens": 250,
+          "samples": 10,
+          "peakMiB": 289.46875,
+          "serverMiB": 74.14453125
+        }
+      ]
+    },
+    "mini": {
+      "summary": {
+        "success": 10,
+        "medianMs": 308.96645000000217,
+        "maxMs": 324.8462999999974,
+        "minMs": 298.0002000000022,
+        "medianPeakMiB": 289.396484375,
+        "medianServerMiB": 74.166015625,
+        "medianTokens": 315,
+        "totalTokens": 3150
+      },
+      "trials": [
+        {
+          "ms": 310.08340000000044,
+          "error": false,
+          "request": 94,
+          "response": 221,
+          "tokens": 315,
+          "samples": 14,
+          "peakMiB": 289.16015625,
+          "serverMiB": 74.1875
+        },
+        {
+          "ms": 301.3225999999995,
+          "error": false,
+          "request": 94,
+          "response": 221,
+          "tokens": 315,
+          "samples": 16,
+          "peakMiB": 290.21484375,
+          "serverMiB": 74.1875
+        },
+        {
+          "ms": 298.0002000000022,
+          "error": false,
+          "request": 94,
+          "response": 221,
+          "tokens": 315,
+          "samples": 15,
+          "peakMiB": 289.3203125,
+          "serverMiB": 74.19140625
+        },
+        {
+          "ms": 314.8593000000001,
+          "error": false,
+          "request": 94,
+          "response": 221,
+          "tokens": 315,
+          "samples": 15,
+          "peakMiB": 289.47265625,
+          "serverMiB": 74.19140625
+        },
+        {
+          "ms": 310.86299999999756,
+          "error": false,
+          "request": 94,
+          "response": 221,
+          "tokens": 315,
+          "samples": 11,
+          "peakMiB": 290.2265625,
+          "serverMiB": 74.1953125
+        },
+        {
+          "ms": 302.5169999999998,
+          "error": false,
+          "request": 94,
+          "response": 221,
+          "tokens": 315,
+          "samples": 12,
+          "peakMiB": 290.14453125,
+          "serverMiB": 74.140625
+        },
+        {
+          "ms": 318.39970000000176,
+          "error": false,
+          "request": 94,
+          "response": 221,
+          "tokens": 315,
+          "samples": 11,
+          "peakMiB": 289.2421875,
+          "serverMiB": 74.140625
+        },
+        {
+          "ms": 324.8462999999974,
+          "error": false,
+          "request": 94,
+          "response": 221,
+          "tokens": 315,
+          "samples": 14,
+          "peakMiB": 289.23828125,
+          "serverMiB": 74.14453125
+        },
+        {
+          "ms": 307.6368999999977,
+          "error": false,
+          "request": 94,
+          "response": 221,
+          "tokens": 315,
+          "samples": 10,
+          "peakMiB": 289.2578125,
+          "serverMiB": 74.14453125
+        },
+        {
+          "ms": 307.8495000000039,
+          "error": false,
+          "request": 94,
+          "response": 221,
+          "tokens": 315,
+          "samples": 10,
+          "peakMiB": 290.171875,
+          "serverMiB": 74.14453125
+        }
+      ]
+    }
+  },
+  "pro": {
+    "catalog": 2330,
+    "instructions": 157,
+    "initial": 2487,
+    "adult": {
+      "summary": {
+        "success": 10,
+        "medianMs": 26.21815000000015,
+        "maxMs": 37.46350000000166,
+        "minMs": 15.489399999999478,
+        "medianPeakMiB": 200.9453125,
+        "medianServerMiB": 15.6015625,
+        "medianTokens": 85,
+        "totalTokens": 850
+      },
+      "trials": [
+        {
+          "ms": 19.080599999999777,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 3,
+          "peakMiB": 200.57421875,
+          "serverMiB": 15.41796875
+        },
+        {
+          "ms": 15.489399999999478,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 1,
+          "peakMiB": 200.21484375,
+          "serverMiB": 15.578125
+        },
+        {
+          "ms": 24.22699999999986,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 2,
+          "peakMiB": 201.1171875,
+          "serverMiB": 15.58203125
+        },
+        {
+          "ms": 28.20930000000044,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 2,
+          "peakMiB": 201.00390625,
+          "serverMiB": 15.58203125
+        },
+        {
+          "ms": 19.30290000000059,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 3,
+          "peakMiB": 200.3671875,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 33.36629999999968,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 2,
+          "peakMiB": 200.68359375,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 33.95420000000013,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 3,
+          "peakMiB": 201.88671875,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 37.46350000000166,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 2,
+          "peakMiB": 201.046875,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 33.910500000001775,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 3,
+          "peakMiB": 201.015625,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 19.787599999999657,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 2,
+          "peakMiB": 200.88671875,
+          "serverMiB": 15.6015625
+        }
+      ]
+    },
+    "mini": {
+      "summary": {
+        "success": 10,
+        "medianMs": 19.26615000000038,
+        "maxMs": 36.35349999999926,
+        "minMs": 15.146499999999833,
+        "medianPeakMiB": 200.82421875,
+        "medianServerMiB": 15.6015625,
+        "medianTokens": 85,
+        "totalTokens": 850
+      },
+      "trials": [
+        {
+          "ms": 16.504199999999855,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 2,
+          "peakMiB": 200.921875,
+          "serverMiB": 15.578125
+        },
+        {
+          "ms": 15.146499999999833,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 3,
+          "peakMiB": 200.78515625,
+          "serverMiB": 15.58203125
+        },
+        {
+          "ms": 15.492299999999886,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 3,
+          "peakMiB": 200.78515625,
+          "serverMiB": 15.58203125
+        },
+        {
+          "ms": 19.221600000000763,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 2,
+          "peakMiB": 200.74609375,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 19.310699999999997,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 3,
+          "peakMiB": 201.1640625,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 36.35349999999926,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 4,
+          "peakMiB": 200.79296875,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 17.665600000000268,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 3,
+          "peakMiB": 200.85546875,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 33.2019999999975,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 3,
+          "peakMiB": 201.2265625,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 29.953800000002957,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 2,
+          "peakMiB": 200.11328125,
+          "serverMiB": 15.6015625
+        },
+        {
+          "ms": 32.14310000000114,
+          "error": false,
+          "request": 22,
+          "response": 63,
+          "tokens": 85,
+          "samples": 3,
+          "peakMiB": 201.05078125,
+          "serverMiB": 15.6015625
+        }
+      ]
+    }
+  },
+  "quality": {
+    "official-adult-rest": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 0,
+          "signed_volume_ratio_abs": 0.9999999818357973,
+          "max_ratio": 1.0000011122001051,
+          "mean_abs_strain": 2.8588608885124098e-8
+        }
+      }
+    },
+    "official-adult-flex": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 70,
+          "signed_volume_ratio_abs": 0.9946669949857876,
+          "max_ratio": 1.7830348435216616,
+          "mean_abs_strain": 0.014731717368384757
+        }
+      }
+    },
+    "official-adult-stress": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 95,
+          "signed_volume_ratio_abs": 0.9834496332545528,
+          "max_ratio": 1.8330030592538737,
+          "mean_abs_strain": 0.023296073496273596
+        }
+      }
+    },
+    "pro-adult-rest": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 0,
+          "signed_volume_ratio_abs": 0.9999999971304598,
+          "max_ratio": 1.0000011122001051,
+          "mean_abs_strain": 1.949181814743672e-8
+        }
+      }
+    },
+    "pro-adult-flex": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 32,
+          "signed_volume_ratio_abs": 0.9965719916242914,
+          "max_ratio": 1.465603941883705,
+          "mean_abs_strain": 0.012424883252159987
+        }
+      }
+    },
+    "pro-adult-stress": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 90,
+          "signed_volume_ratio_abs": 0.9912917122747241,
+          "max_ratio": 1.4803764737873362,
+          "mean_abs_strain": 0.020627756680137548
+        }
+      }
+    },
+    "previous-adult-rest": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 0,
+          "signed_volume_ratio_abs": 0.9999999971308099,
+          "max_ratio": 1.0000011122001051,
+          "mean_abs_strain": 1.94918438686325e-8
+        }
+      }
+    },
+    "previous-adult-flex": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 22,
+          "signed_volume_ratio_abs": 0.9944221021361419,
+          "max_ratio": 1.3292766806997454,
+          "mean_abs_strain": 0.014929760169022968
+        }
+      }
+    },
+    "previous-adult-stress": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 102,
+          "signed_volume_ratio_abs": 0.9858999296909184,
+          "max_ratio": 1.3655809523379576,
+          "mean_abs_strain": 0.026890623180987644
+        }
+      }
+    },
+    "official-mini-rest": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 0,
+          "signed_volume_ratio_abs": 0.9999999818357936,
+          "max_ratio": 1.0000011122001051,
+          "mean_abs_strain": 2.8588608871731346e-8
+        }
+      }
+    },
+    "official-mini-flex": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 70,
+          "signed_volume_ratio_abs": 0.9946669931378241,
+          "max_ratio": 1.7830348435216614,
+          "mean_abs_strain": 0.014731718280679228
+        }
+      }
+    },
+    "official-mini-stress": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 4,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 95,
+          "signed_volume_ratio_abs": 0.9834496205965968,
+          "max_ratio": 1.8330030592538737,
+          "mean_abs_strain": 0.023296065188407575
+        }
+      }
+    },
+    "pro-mini-rest": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 0,
+          "signed_volume_ratio_abs": 0.9999999971304575,
+          "max_ratio": 1.0000011122001051,
+          "mean_abs_strain": 1.949181814790464e-8
+        }
+      }
+    },
+    "pro-mini-flex": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 32,
+          "signed_volume_ratio_abs": 0.9965719916242799,
+          "max_ratio": 1.465603941883705,
+          "mean_abs_strain": 0.01242488325215999
+        }
+      }
+    },
+    "pro-mini-stress": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 90,
+          "signed_volume_ratio_abs": 0.9912917122747147,
+          "max_ratio": 1.4803764737873362,
+          "mean_abs_strain": 0.020627756680137554
+        }
+      }
+    },
+    "previous-mini-rest": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 0,
+          "signed_volume_ratio_abs": 0.9999999971308069,
+          "max_ratio": 1.0000011122001051,
+          "mean_abs_strain": 1.9491843868883578e-8
+        }
+      }
+    },
+    "previous-mini-flex": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 22,
+          "signed_volume_ratio_abs": 0.9944221021361341,
+          "max_ratio": 1.3292766806997454,
+          "mean_abs_strain": 0.014929760169022963
+        }
+      }
+    },
+    "previous-mini-stress": {
+      "weights_ok": true,
+      "meshes": {
+        "Cube": {
+          "linked": true,
+          "vertices": 9856,
+          "unweighted": 0,
+          "over_limit": 0,
+          "max_influences": 3,
+          "bad_sum": 0,
+          "edges": 19456,
+          "extreme": 102,
+          "signed_volume_ratio_abs": 0.9858999296909159,
+          "max_ratio": 1.3655809523379576,
+          "mean_abs_strain": 0.026890623180987654
+        }
+      }
+    }
+  },
+  "baseline": {
+    "adult": {
+      "medianMs": 18.27770000000237,
+      "n": 10
+    },
+    "mini": {
+      "medianMs": 17.858250000001135,
+      "n": 10
+    }
+  },
+  "safety": [
+    {
+      "task": "prevent-rebind",
+      "rep": 0,
+      "start": 1797158286450,
+      "ms": 8.16989999999987,
+      "end": 1797158286458,
+      "name": "skin",
+      "error": true,
+      "request": 22,
+      "response": 34,
+      "text": 17,
+      "reason": "Invalid arguments: Cube already has an armature modifier\nThe scene was rolled back."
+    },
+    {
+      "task": "prevent-rebind",
+      "rep": 0,
+      "start": 1797158287856,
+      "ms": 10.116500000000087,
+      "end": 1797158287866,
+      "name": "skin",
+      "error": true,
+      "request": 22,
+      "response": 34,
+      "text": 17,
+      "reason": "Invalid arguments: Cube already has an armature modifier\nThe scene was rolled back."
+    }
+  ]
+}

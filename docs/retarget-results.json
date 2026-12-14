@@ -1,0 +1,381 @@
+{
+  "official": {
+    "48": {
+      "summary": {
+        "ms": 95.28319999999985,
+        "tokens": 272,
+        "MiB": 261.7421875
+      },
+      "trials": [
+        {
+          "ms": 96.54509999999982,
+          "request": 97,
+          "response": 175,
+          "tokens": 272,
+          "MiB": 261.56640625
+        },
+        {
+          "ms": 95.28319999999985,
+          "request": 97,
+          "response": 175,
+          "tokens": 272,
+          "MiB": 262.16796875
+        },
+        {
+          "ms": 91.8132999999998,
+          "request": 97,
+          "response": 175,
+          "tokens": 272,
+          "MiB": 261.7421875
+        }
+      ]
+    },
+    "100": {
+      "summary": {
+        "ms": 147.1182000000008,
+        "tokens": 272,
+        "MiB": 262.96875
+      },
+      "trials": [
+        {
+          "ms": 148.48190000000068,
+          "request": 97,
+          "response": 175,
+          "tokens": 272,
+          "MiB": 261.61328125
+        },
+        {
+          "ms": 147.1182000000008,
+          "request": 97,
+          "response": 175,
+          "tokens": 272,
+          "MiB": 263.0703125
+        },
+        {
+          "ms": 142.4509999999973,
+          "request": 97,
+          "response": 175,
+          "tokens": 272,
+          "MiB": 262.96875
+        }
+      ]
+    },
+    "500": {
+      "summary": {
+        "ms": 635.2102999999988,
+        "tokens": 272,
+        "MiB": 267.23046875
+      },
+      "trials": [
+        {
+          "ms": 650.7036000000007,
+          "request": 97,
+          "response": 175,
+          "tokens": 272,
+          "MiB": 264.01171875
+        },
+        {
+          "ms": 630.6049999999996,
+          "request": 97,
+          "response": 175,
+          "tokens": 272,
+          "MiB": 267.3203125
+        },
+        {
+          "ms": 635.2102999999988,
+          "request": 97,
+          "response": 175,
+          "tokens": 272,
+          "MiB": 267.23046875
+        }
+      ]
+    },
+    "1000": {
+      "summary": {
+        "ms": 1354.2947000000022,
+        "tokens": 275,
+        "MiB": 273.6796875
+      },
+      "trials": [
+        {
+          "ms": 1262.3928000000014,
+          "request": 98,
+          "response": 177,
+          "tokens": 275,
+          "MiB": 273.6796875
+        },
+        {
+          "ms": 1354.2947000000022,
+          "request": 98,
+          "response": 177,
+          "tokens": 275,
+          "MiB": 268.1015625
+        },
+        {
+          "ms": 1357.3026000000027,
+          "request": 98,
+          "response": 177,
+          "tokens": 275,
+          "MiB": 273.8828125
+        }
+      ]
+    },
+    "initial": 5769,
+    "qa": {
+      "n": 112224,
+      "meanMm": 1.0936212556840517,
+      "maxMm": 4.242640687119315,
+      "maxSourceXChange": 0.17
+    }
+  },
+  "pro": {
+    "48": {
+      "summary": {
+        "ms": 41.96149999999943,
+        "tokens": 135,
+        "MiB": 203.3828125
+      },
+      "trials": [
+        {
+          "ms": 41.77740000000017,
+          "request": 33,
+          "response": 102,
+          "tokens": 135,
+          "MiB": 203.16796875
+        },
+        {
+          "ms": 43.0033999999996,
+          "request": 33,
+          "response": 102,
+          "tokens": 135,
+          "MiB": 203.3828125
+        },
+        {
+          "ms": 41.96149999999943,
+          "request": 33,
+          "response": 102,
+          "tokens": 135,
+          "MiB": 203.453125
+        }
+      ]
+    },
+    "100": {
+      "summary": {
+        "ms": 90.02689999999984,
+        "tokens": 135,
+        "MiB": 204.56640625
+      },
+      "trials": [
+        {
+          "ms": 90.02689999999984,
+          "request": 33,
+          "response": 102,
+          "tokens": 135,
+          "MiB": 204.56640625
+        },
+        {
+          "ms": 79.77220000000034,
+          "request": 33,
+          "response": 102,
+          "tokens": 135,
+          "MiB": 204.62890625
+        },
+        {
+          "ms": 94.27939999999944,
+          "request": 33,
+          "response": 102,
+          "tokens": 135,
+          "MiB": 203.203125
+        }
+      ]
+    },
+    "500": {
+      "summary": {
+        "ms": 345.8550000000014,
+        "tokens": 135,
+        "MiB": 211.81640625
+      },
+      "trials": [
+        {
+          "ms": 340.8491000000013,
+          "request": 33,
+          "response": 102,
+          "tokens": 135,
+          "MiB": 211.81640625
+        },
+        {
+          "ms": 393.1083000000017,
+          "request": 33,
+          "response": 102,
+          "tokens": 135,
+          "MiB": 211.7578125
+        },
+        {
+          "ms": 345.8550000000014,
+          "request": 33,
+          "response": 102,
+          "tokens": 135,
+          "MiB": 211.90234375
+        }
+      ]
+    },
+    "1000": {
+      "summary": {
+        "ms": 703.0035000000025,
+        "tokens": 137,
+        "MiB": 220.16796875
+      },
+      "trials": [
+        {
+          "ms": 681.509,
+          "request": 34,
+          "response": 103,
+          "tokens": 137,
+          "MiB": 220.07421875
+        },
+        {
+          "ms": 703.0035000000025,
+          "request": 34,
+          "response": 103,
+          "tokens": 137,
+          "MiB": 220.44140625
+        },
+        {
+          "ms": 726.6863999999987,
+          "request": 34,
+          "response": 103,
+          "tokens": 137,
+          "MiB": 220.16796875
+        }
+      ]
+    },
+    "initial": 2607,
+    "qa": {
+      "n": 112224,
+      "meanMm": 1.0936347529629384,
+      "maxMm": 4.242640687119315,
+      "maxSourceXChange": 0.17
+    }
+  },
+  "playback": {
+    "raised-official": {
+      "mapped": 19,
+      "unmapped": 0,
+      "frames": 48,
+      "samples": 912,
+      "max_degrees": 0.00007507097402903386,
+      "worst_bone_frame": [
+        "DEF-Skeleton_arm_joint_R__3_",
+        8
+      ],
+      "hip_error": 0.14007961002304284,
+      "hip_scale": 1.1499995254226154,
+      "hip_motion": 0.05469057046848148
+    },
+    "raised-pro": {
+      "mapped": 19,
+      "unmapped": 0,
+      "frames": 48,
+      "samples": 912,
+      "max_degrees": 0.000026758495149760573,
+      "worst_bone_frame": [
+        "DEF-leg_joint_L_5",
+        11
+      ],
+      "hip_error": 3.050948490433514e-8,
+      "hip_scale": 1.1499995254226154,
+      "hip_motion": 0.05469057046848148
+    },
+    "official": {
+      "mapped": 19,
+      "unmapped": 0,
+      "frames": 48,
+      "samples": 912,
+      "max_degrees": 0.00007925011705612357,
+      "worst_bone_frame": [
+        "Skeleton_arm_joint_L__2_",
+        8
+      ],
+      "hip_error": 3.7543951721935274e-9,
+      "hip_scale": 1,
+      "hip_motion": 0.04755703742432688
+    },
+    "pro": {
+      "mapped": 19,
+      "unmapped": 0,
+      "frames": 48,
+      "samples": 912,
+      "max_degrees": 0.000040926522185405235,
+      "worst_bone_frame": [
+        "Skeleton_arm_joint_L__2_",
+        14
+      ],
+      "hip_error": 8.329191036254957e-9,
+      "hip_scale": 1,
+      "hip_motion": 0.04755703742432688
+    },
+    "scaled": {
+      "mapped": 19,
+      "unmapped": 0,
+      "frames": 48,
+      "samples": 912,
+      "max_degrees": 0.000026758495149760573,
+      "worst_bone_frame": [
+        "DEF-leg_joint_L_5",
+        11
+      ],
+      "hip_error": 3.713994273278774e-8,
+      "hip_scale": 1.1499995254226154,
+      "hip_motion": 0.05469057046848148
+    },
+    "inPlace": {
+      "mapped": 19,
+      "unmapped": 0,
+      "frames": 48,
+      "samples": 912,
+      "max_degrees": 0.000026758495149760573,
+      "worst_bone_frame": [
+        "DEF-leg_joint_L_5",
+        11
+      ],
+      "hip_error": 0,
+      "hip_scale": null,
+      "hip_motion": null
+    }
+  },
+  "platform": {
+    "official": {
+      "mapped": 19,
+      "unmapped": 0,
+      "frames": 48,
+      "samples": 912,
+      "max_degrees": 0.00008413496625915276,
+      "worst_bone_frame": [
+        "Skeleton_arm_joint_R__3_",
+        38
+      ],
+      "hip_error": 0.1400796556865596,
+      "hip_scale": 1.149999940395369,
+      "hip_motion": 0.054690590203356246
+    },
+    "pro": {
+      "mapped": 19,
+      "unmapped": 0,
+      "frames": 48,
+      "samples": 912,
+      "max_degrees": 0.00004092652222069538,
+      "worst_bone_frame": [
+        "Skeleton_arm_joint_L__2_",
+        14
+      ],
+      "hip_error": 9.578569232504429e-9,
+      "hip_scale": 1.149999940395369,
+      "hip_motion": 0.054690590203356246
+    }
+  },
+  "guards": [
+    "Invalid arguments: Use 1..10000 frames, up to 500000 mapped samples\nThe scene was rolled back.",
+    "Invalid arguments: Unknown bone in Invalid -> Hips\nThe scene was rolled back.",
+    "Invalid arguments: Target already animated. Use a fresh FK rig\nThe scene was rolled back."
+  ]
+}

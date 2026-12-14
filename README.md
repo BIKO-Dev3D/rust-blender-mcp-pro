@@ -29,3 +29,5 @@ The Rust bridge uses PyO3 to call Blender's Python API. Blender evaluates scenes
 [Abdellah Oubouhouch](https://github.com/abdellah-oubouhouch) directed the project with ChatGPT Codex as development lead and three specialist AI agents covering character, motion and dynamics. The [Blender skills collection](https://github.com/EL4CTEO/blender-skills) served as a reference.
 
 This fork modifies the upstream server, bridge, tool schemas, geometry processing, tests and documentation. Original work by EL4CTEO. See the [Apache 2.0 license](LICENSE) and [change history](CHANGELOG.md). Historical benchmark data includes retired tools.
+
+[Contributor roles and acknowledgments](CONTRIBUTORS.md) · [Original source archive](rust-blender-mcp-pro-0.6.0-source.zip)

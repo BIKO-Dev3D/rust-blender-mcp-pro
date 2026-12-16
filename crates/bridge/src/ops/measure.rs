@@ -997,6 +997,26 @@ fn islands(py: Python<'_>, a: &MeasureArgs) -> OpResult {
     Ok(Reply::text(lines.join("\n")))
 }
 
+// Round out bounds for f32 transforms and the f32 BVH query. Never prune on
+// unsupported objects, invalid corners or a tie. No cross-frame cache.
+fn surface_lower_bound(pt: V3, corners: &[V3]) -> f64 {
+    let mut lower = 0.0_f64;
+    for k in 0..3 {
+        let mut lo = f64::INFINITY;
+        let mut hi = f64::NEG_INFINITY;
+        for p in corners {
+            if !p[k].is_finite() {
+                return 0.;
+            }
+            lo = lo.min(p[k]);
+            hi = hi.max(p[k]);
+        }
+        let pad = (1. + pt[k].abs() + lo.abs() + hi.abs()) * 1e-5;
+        lower = lower.max((lo - pt[k]).max(pt[k] - hi) - pad);
+    }
+    lower
+}
+
 fn nearest_points(py: Python<'_>, a: &MeasureArgs) -> OpResult {
     if a.points.is_empty() {
         return Err(invalid(
@@ -1015,16 +1035,22 @@ fn nearest_points(py: Python<'_>, a: &MeasureArgs) -> OpResult {
         return Err(invalid("no mesh objects available to measure against"));
     }
     let dg = depsgraph(py)?;
-    let mut trees = Vec::new();
+    let mut trees: Vec<Option<Option<Obj<'_>>>> = vec![None; objs.len()];
+    let mut boxes = Vec::with_capacity(objs.len());
     for obj in &objs {
-        if let Ok((tree, _)) = world_tree(py, obj, &dg) {
-            trees.push((obj.string("name")?, tree));
-        }
+        let b =
+            if objs.len() > 1 && obj.string("type")? == "MESH" && obj.string("mode")? == "OBJECT" {
+                super::look::evaluated_bounds(&dg, std::slice::from_ref(obj))
+                    .ok()
+                    .flatten()
+            } else {
+                None
+            };
+        boxes.push(b);
     }
-    if trees.is_empty() {
-        return Err(invalid("none of the target objects have measurable faces"));
-    }
+    let mut any_surface = false;
     struct NearestHit {
+        index: usize,
         dist: f64,
         name: String,
         point: Vec<f64>,
@@ -1034,7 +1060,38 @@ fn nearest_points(py: Python<'_>, a: &MeasureArgs) -> OpResult {
     let mut lines = Vec::new();
     for pt in &a.points {
         let mut best: Option<NearestHit> = None;
-        for (name, tree) in &trees {
+        let mut order: Vec<_> = boxes
+            .iter()
+            .enumerate()
+            .map(|(i, b)| {
+                (
+                    i,
+                    b.as_ref()
+                        .map_or(0., |b| surface_lower_bound(*pt, &b.corners)),
+                )
+            })
+            .collect();
+        order.sort_unstable_by(|a, b| a.1.total_cmp(&b.1).then(a.0.cmp(&b.0)));
+        for (index, lower) in order {
+            // Confirm at least one measurable surface first, so an empty
+            // selection still returns the same error as an exhaustive search.
+            if best.as_ref().is_some_and(|h| lower > h.dist)
+                || (any_surface && a.max_distance.is_some_and(|d| d >= 0. && lower > d))
+            {
+                break;
+            }
+            let obj = &objs[index];
+            let tree = trees[index].get_or_insert_with(|| {
+                with_world_bmesh(py, obj, &dg, |bm, _| {
+                    Ok(py
+                        .import("mathutils.bvhtree")?
+                        .getattr("BVHTree")?
+                        .call_method1("FromBMesh", (bm,))?)
+                })
+                .ok()
+            });
+            let Some(tree) = tree else { continue };
+            any_surface = true;
             let hit = match a.max_distance {
                 Some(d) => tree.call_method1("find_nearest", (pt.to_vec(), d))?,
                 None => tree.call_method1("find_nearest", (pt.to_vec(),))?,
@@ -1044,10 +1101,14 @@ fn nearest_points(py: Python<'_>, a: &MeasureArgs) -> OpResult {
                 continue;
             }
             let dist: f64 = hit.get_item(3)?.extract()?;
-            if best.as_ref().is_none_or(|b| dist < b.dist) {
+            if best
+                .as_ref()
+                .is_none_or(|b| dist < b.dist || (dist == b.dist && index < b.index))
+            {
                 best = Some(NearestHit {
+                    index,
                     dist,
-                    name: name.clone(),
+                    name: obj.string("name")?,
                     point: loc.extract()?,
                     normal: hit.get_item(1)?.extract()?,
                     face: hit.get_item(2)?.extract()?,
@@ -1067,7 +1128,30 @@ fn nearest_points(py: Python<'_>, a: &MeasureArgs) -> OpResult {
             None => lines.push(format!("{} -> no surface within range", p3(pt))),
         }
     }
+    if !any_surface {
+        return Err(invalid("none of the target objects have measurable faces"));
+    }
     Ok(Reply::text(lines.join("\n")))
+}
+
+#[cfg(test)]
+mod pruning_tests {
+    use super::*;
+
+    #[test]
+    fn lower_bound_is_conservative_at_faces_and_outside() {
+        let corners = [[-1.; 3], [1.; 3]];
+        assert_eq!(surface_lower_bound([1., 0., 0.], &corners), 0.);
+        assert_eq!(surface_lower_bound([1.0000001, 0., 0.], &corners), 0.);
+        for i in -100..=100 {
+            let p = [i as f64 / 7., i as f64 / 5., 0.];
+            let distance = (p[0].abs()-1.).max(0.).hypot((p[1].abs()-1.).max(0.));
+            let bound = surface_lower_bound(p, &corners);
+            assert!(bound <= distance);
+            if distance > 1. { assert!(bound > 0.); }
+        }
+        assert_eq!(surface_lower_bound([99.;3], &[[f64::NAN;3]]),0.);
+    }
 }
 
 fn camera_pick(py: Python<'_>, a: &MeasureArgs) -> OpResult {
@@ -1393,12 +1477,14 @@ pub fn run(py: Python<'_>, a: &MeasureArgs) -> OpResult {
             // One line per object, up to limit (default 200) and the reply budget.
             let mut budget = Budget::new(REPLY_BYTES);
             let mut lines = Vec::new();
-            for o in objs
+            let all = bounds(py, &objs)?.ok_or_else(|| invalid("No bounds"))?;
+            for (o, corners) in objs
                 .iter()
+                .zip(all.corners.chunks_exact(8))
                 .skip(a.offset)
                 .take(a.limit.unwrap_or(200).max(1))
             {
-                let b = one_bounds(py, o)?;
+                let b = super::look::from_corners(corners.to_vec()).expect("eight corners");
                 let line = format!(
                     "{}: min {} max {} size {}",
                     o.string("name")?,
@@ -1415,7 +1501,6 @@ pub fn run(py: Python<'_>, a: &MeasureArgs) -> OpResult {
                 lines.push(more);
             }
             if objs.len() > 1 {
-                let all = bounds(py, &objs)?.unwrap();
                 lines.push(format!(
                     "all {}: min {} max {} size {} centre {}",
                     objs.len(),

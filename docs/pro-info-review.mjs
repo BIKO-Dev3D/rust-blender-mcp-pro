@@ -32,10 +32,10 @@ const info=(args,fail=false)=>call("pro_info",args,fail);
 const full={};
 for(const t of list)full[t.name]=await info({tool:t.name});
 const initial=cost(list)+enc.encode(init.instructions).length;
-assert.equal(list.length,28);
+assert.equal(list.length,27);
 const self=list.find(t=>t.name==="pro_info");
 assert.deepEqual(full.pro_info,self);
-assert.equal(Object.keys(full).length,28);
+assert.equal(Object.keys(full).length,27);
 const selected=await info({tool:"pro_info",fields:"tool,fields,search,report,instance"});
 assert.deepEqual(selected.fields,self.inputSchema.properties);
 const results={initial,definitions:Object.keys(full).length,checks:{},search:{}};
@@ -45,7 +45,7 @@ if((await import("node:fs")).existsSync(baseline)){
  assert.deepEqual(full,{...prev.full,pro_info:self});
  console.log("Verified definitions",Object.keys(full).length);
 }
-for(const [tool,fields] of [["render","action=plan,frames"],["inspect","action=api,query,live"],["scene","workspace_action,name"],["rig","armature,bones"],["object","action,location"],["batch","steps"]]){
+for(const [tool,fields] of [["render","action=plan,frames"],["inspect","action=api,query,live"],["scene","workspace_action,name"],["rig","armature,bones"],["record_viewport","start,end"],["batch","steps"]]){
  const r=await info({tool,fields});
  if(tool==="render")assert(r.fields.action.help.includes("checkpoint"));
  if(tool==="batch")assert(r.$defs.BatchStep);

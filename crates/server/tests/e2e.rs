@@ -145,7 +145,15 @@ fn pro_info_describes_every_advertised_tool_including_itself() {
     let mut mcp = if pro_test() { Mcp::start() } else { Mcp::start_with(&["--pro"]) };
     let list = mcp.request("tools/list", json!({}));
     let tools = list["result"]["tools"].as_array().unwrap();
-    assert_eq!(tools.len(), 28);
+    assert_eq!(tools.len(), 27);
+    for removed in ["modifier", "nodes"] {
+        assert!(tools.iter().all(|t| t["name"] != removed));
+        let reply = mcp.request("tools/call", json!({"name":"pro_info","arguments":{"tool":removed}}));
+        assert_eq!(reply["result"]["isError"], true, "{reply}");
+    }
+    assert!(tools.iter().any(|t| t["name"] == "record_viewport"));
+    assert!(tools.iter().all(|t| t["name"] != "object"));
+    assert!(tools.iter().any(|t| t["name"] == "look" && t["inputSchema"].to_string().contains("screenshot")));
     assert!(tools.iter().any(|t| t["name"] == "pro_info"));
     for tool in tools {
         let name = &tool["name"];
@@ -1383,6 +1391,8 @@ fn batch_atomic_transactions_dry_run_and_revisions() {
             "workspaces",
             "editors",
             "focus",
+            "screenshot",
+            "record_viewport",
             "retarget",
             "skin",
             "rig"

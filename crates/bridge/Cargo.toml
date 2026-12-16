@@ -1,6 +1,6 @@
 [package]
 name = "bmcp-bridge"
-version = "0.6.0"
+version = "0.6.5"
 edition.workspace = true
 license.workspace = true
 publish = false
@@ -10,6 +10,7 @@ name = "bmcp_bridge"
 crate-type = ["cdylib"]
 
 [dependencies]
+anyhow.workspace = true
 bmcp-proto = { package = "rust-blender-mcp-proto", path = "../proto" }
 bmcp-geom = { path = "../geom" }
 pyo3 = { version = "0.30", features = ["abi3-py311", "extension-module", "generate-import-lib"] }
@@ -19,6 +20,16 @@ interprocess.workspace = true
 getrandom.workspace = true
 crossbeam-channel = "0.5"
 bytemuck = "1"
+image = { version = "0.25", default-features = false }
 
 [build-dependencies]
 pyo3-build-config = "0.30"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.58", features = [
+    "Foundation","Graphics_Capture", "Graphics_DirectX_Direct3D11","Win32_System_Performance",
+    "Win32_Graphics_Direct3D11", "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Dxgi_Common", "Win32_Graphics_Dwm",
+    "Win32_System_WinRT_Direct3D11", "Win32_System_WinRT_Graphics_Capture",
+    "Win32_UI_WindowsAndMessaging", "Win32_Graphics_Gdi",
+] }

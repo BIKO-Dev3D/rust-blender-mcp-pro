@@ -32,6 +32,60 @@ impl Node {
 }
 
 impl Tree {
+    /// Branch and bound over pairs of triangle boxes. Include edge/edge minima.
+    pub fn surface_gap(&self, b: &Self) -> f64 {
+        if self.nodes.is_empty() || b.nodes.is_empty() {
+            return f64::INFINITY;
+        }
+        let mut best = f64::INFINITY;
+        self.surface_pair(0, b, 0, &mut best);
+        best.sqrt()
+    }
+    fn surface_pair(&self, i: usize, b: &Self, j: usize, best: &mut f64) {
+        let (x, y) = (&self.nodes[i], &b.nodes[j]);
+        let delta: V3 = std::array::from_fn(|k| (x.lo[k] - y.hi[k]).max(y.lo[k] - x.hi[k]).max(0.));
+        if dot(delta, delta) >= *best {
+            return;
+        }
+        if let Some(ids) = x.children
+            && x.range.len() >= y.range.len()
+        {
+            for id in ids {
+                self.surface_pair(id, b, j, best)
+            }
+        } else if let Some(ids) = y.children {
+            for id in ids {
+                self.surface_pair(i, b, id, best)
+            }
+        } else {
+            for &a in &self.tris[x.range.clone()] {
+                for &t in &b.tris[y.range.clone()] {
+                    if contact(a, t) {
+                        *best = 0.;
+                        return;
+                    }
+                    for k in 0..3 {
+                        *best = best.min(distance2(a, t[k])).min(distance2(t, a[k]));
+                        let u = sub(a[(k + 1) % 3], a[k]);
+                        for l in 0..3 {
+                            let v = sub(t[(l + 1) % 3], t[l]);
+                            let n = cross(u, v);
+                            let d = dot(n, n);
+                            if d == 0. {
+                                continue;
+                            }
+                            let w = sub(t[l], a[k]);
+                            if (0.0..=d).contains(&dot(cross(w, v), n))
+                                && (0.0..=d).contains(&dot(cross(w, u), n))
+                            {
+                                *best = best.min(dot(w, n).powi(2) / d);
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
     /// Skip non-finite vertices and triangles of zero area.
     pub fn new(mut triangles: Vec<Tri>) -> Self {
         triangles.retain(|&[a, b, c]| {
@@ -430,6 +484,15 @@ mod tests {
         assert_eq!(surface.gap(&strip, None), Some(3.));
     }
 
+    #[test]
+    fn surface_distance_includes_skew_edges() {
+        let a = Tree::new(vec![[[-3., 0., 0.], [3., 0., 0.], [0., -1., -1.]]]);
+        let b = Tree::new(vec![[[0., -3., 2.], [0., 3., 2.], [0., 1., 3.]]]);
+        assert_eq!(a.surface_gap(&b), 2.);
+        assert_eq!(b.surface_gap(&a), 2.);
+        assert_eq!(a.surface_gap(&a), 0.);
+        assert!((cube(2.).surface_gap(&cube(1.)) - 1.).abs() < 1e-8);
+    }
     #[test]
     fn empty_surface() {
         let empty = Tree::new(vec![[[0.; 3]; 3]]);

@@ -27,6 +27,12 @@ pub struct Contact {
 }
 
 impl Body {
+    pub fn point_gap(&self, p: Point) -> f64 {
+        self.tree().nearest(p)
+    }
+    pub fn surface_gap(&self, b: &Self) -> f64 {
+        self.tree().surface_gap(b.tree())
+    }
     pub fn new(points: &[Point], indices: &[i32]) -> Result<Self, &'static str> {
         if !indices.len().is_multiple_of(3) || points.iter().flatten().any(|v| !v.is_finite()) {
             return Err("invalid or non-finite mesh data");

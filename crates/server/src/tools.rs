@@ -24,7 +24,7 @@ use base64::Engine;
 use bmcp_proto::{
     AnimateArgs, AssetArgs, BakeArgs, BatchArgs, CameraQaArgs, ExecArgs, FailKind, FileAction,
     FileArgs, InspectArgs, LookArgs, MaterialArgs, MeasureArgs, MeshEditArgs, ModifierArgs,
-    NodesArgs, ObjectArgs, Op, RenderAction, RenderArgs, Reply, SceneArgs, SetArgs, StageArgs,
+    NodesArgs, Op, RenderAction, RenderArgs, Reply, SceneArgs, SetArgs, StageArgs,
     UndoArgs, UvArgs,
 };
 use rmcp::handler::server::{router::tool::ToolRouter, tool::ToolCallContext, wrapper::Parameters};
@@ -193,7 +193,12 @@ impl BlenderServer {
     pub fn new(sessions: Arc<Sessions>, compact: bool) -> Self {
         let mut tool_router = Self::tool_router();
         let mut state = crate::pro::State::default();
-        if !compact {
+        if compact {
+            // Remove standalone Pro routes before discovery and pro_info indexing.
+            for name in ["modifier", "nodes"] {
+                tool_router.map.remove(name);
+            }
+        } else {
             tool_router.map.remove("pro_info");
         }
         let routing = serde_json::to_value(schemars::schema_for!(Routing)).unwrap_or_default();
@@ -261,8 +266,10 @@ impl BlenderServer {
                 | Op::Rig(_)
                 | Op::Retarget(_)
                 | Op::AnimationQa(_)
+                | Op::ValidateScene(_)
                 | Op::Facial(_)
                 | Op::Garment(_)
+                | Op::RecordViewport(_)
         ) && !client.ack.capabilities.iter().any(|c| c == op.name())
         {
             return Err(error_result(format!(
@@ -271,6 +278,24 @@ impl BlenderServer {
                 client.ack.bridge_version,
                 op.name()
             )));
+        }
+        if matches!(&op, Op::RecordViewport(a) if a.live && a.preview){
+            return Err(error_result("Choose either preview or live."));
+        }
+        if matches!(&op, Op::RecordViewport(a) if a.preview)
+            && !client.ack.capabilities.iter().any(|c| c == "native_preview")
+        {
+            return Err(error_result("Native preview requires bridge 0.6.3 or newer."));
+        }
+        if matches!(&op, Op::RecordViewport(a) if a.live)
+            && !client.ack.capabilities.iter().any(|c| c == "live_capture")
+        {
+            return Err(error_result("Live capture needs the Windows 0.6.2 bridge or newer."));
+        }
+        if matches!(&op, Op::Look(a) if a.view == bmcp_proto::LookView::Screenshot)
+            && !client.ack.capabilities.iter().any(|c| c == "screenshot")
+        {
+            return Err(error_result("Live screenshots require the 0.6.1 bridge or newer. No render was started."));
         }
         if matches!(&op,Op::Look(a) if a.view==bmcp_proto::LookView::Focus)
             && !client.ack.capabilities.iter().any(|c| c == "focus")
@@ -539,14 +564,21 @@ impl BlenderServer {
         self.run(Op::Inspect(args)).await
     }
 
+    #[tool(description = "Camera and audio MP4. Native 720x1280 at 30fps, preview:true samples 10/s. Alternatively live:true captures visible 540x960. Requires interactive Blender and NVENC.")]
+    async fn record_viewport(
+        &self, Parameters(args): Parameters<bmcp_proto::RecordViewportArgs>,
+    ) -> Result<CallToolResult, McpError> {
+        self.run(Op::RecordViewport(args)).await
+    }
+
     #[tool(
-        description = "See the scene. Returns one image: several orthographic angles on a labelled sheet (default), the scene camera, the user's viewport, the camera across frames, saved viewpoints or cameras on one sheet, a free view (pose), a section, image datablocks and files, or a comparison of two images with difference metrics. Diagnostic shadings (clay, face_orientation, material_id, uv_checker, wireframe) expose form, flipped normals, material assignments and UVs; labels names objects in the picture, crop zooms into a detail, clip cuts away near or far geometry. Use view=focus to frame selected objects or targets in the live viewport and return framing details without an image."
+        description = "Use view=screenshot for the live 3D editor without rendering. Returns one image: several orthographic angles on a labelled sheet (default), the scene camera, the user's viewport, the camera across frames, saved viewpoints or cameras on one sheet, a free view (pose), a section, image datablocks and files, or a comparison of two images with difference metrics. Diagnostic shadings (clay, face_orientation, material_id, uv_checker, wireframe) expose form, flipped normals, material assignments and UVs; labels names objects in the picture, crop zooms into a detail, clip cuts away near or far geometry. Use view=focus to frame selected objects or targets in the live viewport and return framing details without an image."
     )]
     async fn look(
         &self,
         Parameters(args): Parameters<LookArgs>,
     ) -> Result<CallToolResult, McpError> {
-        if args.view == bmcp_proto::LookView::Focus {
+        if matches!(args.view, bmcp_proto::LookView::Focus | bmcp_proto::LookView::Screenshot) {
             return self.run(Op::Look(args)).await;
         }
         self.run_visual(Op::Look(args), 2048, None).await
@@ -991,16 +1023,6 @@ impl BlenderServer {
     }
 
     #[tool(
-        description = "Objects without a script: create primitives, lights, cameras, empties, text, curves from points or splines and collection instances; transform (yaw_only keeps objects upright); duplicate; delete; parent; join; apply transforms; move the origin; collections (move, create, rename, reparent, flags); select; show or hide; rename; convert to mesh; drop onto the surface below; drape onto chosen surface objects (rigidly by origin or lowest point, optionally tilted to the surface normal, or vertex by vertex); scatter seeded copies (linked by default) over surface meshes, avoiding exclude footprints, with structured placement data; set or remove custom properties; proxy (lighter viewport only). shared_policy decides what apply, origin, convert and join do to data shared with other objects. Takes names or globs. One undo step."
-    )]
-    async fn object(
-        &self,
-        Parameters(args): Parameters<ObjectArgs>,
-    ) -> Result<CallToolResult, McpError> {
-        self.run(Op::Object(Box::new(args))).await
-    }
-
-    #[tool(
         description = "Set properties of any datablock or struct by name: the write side of inspect. Works for objects, modifiers, materials, lights, cameras, render and scene settings, custom properties. Wrong names or values come back with the valid ones."
     )]
     async fn set(&self, Parameters(args): Parameters<SetArgs>) -> Result<CallToolResult, McpError> {
@@ -1110,6 +1132,13 @@ impl BlenderServer {
         Parameters(args): Parameters<bmcp_proto::AnimationQaArgs>,
     ) -> Result<CallToolResult, McpError> {
         self.run(Op::AnimationQa(args)).await
+    }
+    #[tool(description = "Validate evaluated frames. Specify checks with kind, object and thresholds in Blender units. See pro_info for rules.")]
+    async fn validate_scene(
+        &self,
+        Parameters(args): Parameters<bmcp_proto::ValidateSceneArgs>,
+    ) -> Result<CallToolResult, McpError> {
+        self.run(Op::ValidateScene(args)).await
     }
     #[tool(
         description = "Preview mapping, bake rest-relative motion onto a fresh FK rig, or check evaluated playback. Map target to source names."

@@ -27,7 +27,7 @@ await request("initialize",{protocolVersion:"2025-06-18",capabilities:{},clientI
 child.stdin.write(JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized"})+"\n");
 const mode=process.argv[2]||"interactive";
 const list=(await request("tools/list",{})).tools;
-assert.equal(list.length,28);
+assert.equal(list.length,27);
 assert(list.find(t=>t.name==="scene").inputSchema.properties.workspace_action);
 const isNew=["interactive","background"].includes(mode);
 if(!isNew)throw Error("Use interactive or background");

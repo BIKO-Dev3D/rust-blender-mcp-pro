@@ -1,0 +1,472 @@
+{
+  "side": "old",
+  "round": 0,
+  "rows": [
+    {
+      "key": "factory-scene",
+      "i": -1,
+      "ms": 2.070799999999508,
+      "digest": "e0e62f8b945fb2e0586e847e946d4b954d732c46755b0670bb141c4224ab2e21",
+      "match": true,
+      "tokens": 128
+    },
+    {
+      "key": "factory-scene",
+      "i": 0,
+      "ms": 0.8702000000012049,
+      "digest": "e0e62f8b945fb2e0586e847e946d4b954d732c46755b0670bb141c4224ab2e21",
+      "match": true,
+      "tokens": 128
+    },
+    {
+      "key": "factory-scene",
+      "i": 1,
+      "ms": 0.6483000000007451,
+      "digest": "e0e62f8b945fb2e0586e847e946d4b954d732c46755b0670bb141c4224ab2e21",
+      "match": true,
+      "tokens": 128
+    },
+    {
+      "key": "factory-scene",
+      "i": 2,
+      "ms": 0.6212999999988824,
+      "digest": "e0e62f8b945fb2e0586e847e946d4b954d732c46755b0670bb141c4224ab2e21",
+      "match": true,
+      "tokens": 128
+    },
+    {
+      "key": "factory-inspect",
+      "i": -1,
+      "ms": 2.146999999999025,
+      "digest": "496428035f129afe53b21f8d653caebae7c186b624d4bd69ad5e1ba52bbe4067",
+      "match": true,
+      "tokens": 105
+    },
+    {
+      "key": "factory-inspect",
+      "i": 0,
+      "ms": 1.6748000000006869,
+      "digest": "496428035f129afe53b21f8d653caebae7c186b624d4bd69ad5e1ba52bbe4067",
+      "match": true,
+      "tokens": 105
+    },
+    {
+      "key": "factory-inspect",
+      "i": 1,
+      "ms": 1.4267999999992753,
+      "digest": "496428035f129afe53b21f8d653caebae7c186b624d4bd69ad5e1ba52bbe4067",
+      "match": true,
+      "tokens": 105
+    },
+    {
+      "key": "factory-inspect",
+      "i": 2,
+      "ms": 1.2716999999993277,
+      "digest": "496428035f129afe53b21f8d653caebae7c186b624d4bd69ad5e1ba52bbe4067",
+      "match": true,
+      "tokens": 105
+    },
+    {
+      "key": "factory-bounds",
+      "i": -1,
+      "ms": 0.6836999999995896,
+      "digest": "19129c1f126f7e29f7fd178865d7ab56a63e5ed575557d6980e8eb8d8f019850",
+      "match": true,
+      "tokens": 60
+    },
+    {
+      "key": "factory-bounds",
+      "i": 0,
+      "ms": 0.5282000000006519,
+      "digest": "19129c1f126f7e29f7fd178865d7ab56a63e5ed575557d6980e8eb8d8f019850",
+      "match": true,
+      "tokens": 60
+    },
+    {
+      "key": "factory-bounds",
+      "i": 1,
+      "ms": 0.4091000000007625,
+      "digest": "19129c1f126f7e29f7fd178865d7ab56a63e5ed575557d6980e8eb8d8f019850",
+      "match": true,
+      "tokens": 60
+    },
+    {
+      "key": "factory-bounds",
+      "i": 2,
+      "ms": 0.41260000000147556,
+      "digest": "19129c1f126f7e29f7fd178865d7ab56a63e5ed575557d6980e8eb8d8f019850",
+      "match": true,
+      "tokens": 60
+    },
+    {
+      "key": "factory-nearest1",
+      "i": -1,
+      "ms": 0.7568999999984953,
+      "digest": "5bcaccd9ff429a05707e530eeef56f7ea31fa1e1cb834e0540dc9cc9fc6a15de",
+      "match": true,
+      "tokens": 90
+    },
+    {
+      "key": "factory-nearest1",
+      "i": 0,
+      "ms": 0.6950999999990017,
+      "digest": "5bcaccd9ff429a05707e530eeef56f7ea31fa1e1cb834e0540dc9cc9fc6a15de",
+      "match": true,
+      "tokens": 90
+    },
+    {
+      "key": "factory-nearest1",
+      "i": 1,
+      "ms": 0.8100000000013097,
+      "digest": "5bcaccd9ff429a05707e530eeef56f7ea31fa1e1cb834e0540dc9cc9fc6a15de",
+      "match": true,
+      "tokens": 90
+    },
+    {
+      "key": "factory-nearest1",
+      "i": 2,
+      "ms": 0.83889999999883,
+      "digest": "5bcaccd9ff429a05707e530eeef56f7ea31fa1e1cb834e0540dc9cc9fc6a15de",
+      "match": true,
+      "tokens": 90
+    },
+    {
+      "key": "factory-nearest32",
+      "i": -1,
+      "ms": 1.0962999999992462,
+      "digest": "d6f1cc05af8bd80ca98748a10d0116354114df5fcd5d0955c786ea86cff604ff",
+      "match": true,
+      "tokens": 2000
+    },
+    {
+      "key": "factory-nearest32",
+      "i": 0,
+      "ms": 1.1669000000001688,
+      "digest": "d6f1cc05af8bd80ca98748a10d0116354114df5fcd5d0955c786ea86cff604ff",
+      "match": true,
+      "tokens": 2000
+    },
+    {
+      "key": "factory-nearest32",
+      "i": 1,
+      "ms": 0.9585999999999331,
+      "digest": "d6f1cc05af8bd80ca98748a10d0116354114df5fcd5d0955c786ea86cff604ff",
+      "match": true,
+      "tokens": 2000
+    },
+    {
+      "key": "factory-nearest32",
+      "i": 2,
+      "ms": 0.9985000000015134,
+      "digest": "d6f1cc05af8bd80ca98748a10d0116354114df5fcd5d0955c786ea86cff604ff",
+      "match": true,
+      "tokens": 2000
+    },
+    {
+      "key": "factory-range",
+      "i": -1,
+      "ms": 1.2036000000007334,
+      "digest": "b629b8774967c43ee2a028058bdccf5d0df94d135eff50faf8313ae7b6557bce",
+      "match": true,
+      "tokens": 1255
+    },
+    {
+      "key": "factory-range",
+      "i": 0,
+      "ms": 1.156699999999546,
+      "digest": "b629b8774967c43ee2a028058bdccf5d0df94d135eff50faf8313ae7b6557bce",
+      "match": true,
+      "tokens": 1255
+    },
+    {
+      "key": "factory-range",
+      "i": 1,
+      "ms": 0.9341000000003987,
+      "digest": "b629b8774967c43ee2a028058bdccf5d0df94d135eff50faf8313ae7b6557bce",
+      "match": true,
+      "tokens": 1255
+    },
+    {
+      "key": "factory-range",
+      "i": 2,
+      "ms": 0.7394000000003871,
+      "digest": "b629b8774967c43ee2a028058bdccf5d0df94d135eff50faf8313ae7b6557bce",
+      "match": true,
+      "tokens": 1255
+    },
+    {
+      "key": "grid100",
+      "i": 0,
+      "ms": 332.7065999999995,
+      "digest": "8d2a2519124aa6d825e3cf88ac660f4abf46202fde0f5077a1c57611d8d37cda",
+      "match": true,
+      "tokens": 4766
+    },
+    {
+      "key": "bmw-bounds",
+      "i": -1,
+      "ms": 1.969600000000355,
+      "digest": "533bd9bc475591bc07ffc83a275fd3ab291fc4b1545eec762a23bf211a74c2fa",
+      "match": true,
+      "tokens": 2069
+    },
+    {
+      "key": "bmw-bounds",
+      "i": 0,
+      "ms": 2.2546000000002095,
+      "digest": "533bd9bc475591bc07ffc83a275fd3ab291fc4b1545eec762a23bf211a74c2fa",
+      "match": true,
+      "tokens": 2069
+    },
+    {
+      "key": "bmw-bounds",
+      "i": 1,
+      "ms": 2.031199999999444,
+      "digest": "533bd9bc475591bc07ffc83a275fd3ab291fc4b1545eec762a23bf211a74c2fa",
+      "match": true,
+      "tokens": 2069
+    },
+    {
+      "key": "bmw-bounds",
+      "i": 2,
+      "ms": 1.9646999999986292,
+      "digest": "533bd9bc475591bc07ffc83a275fd3ab291fc4b1545eec762a23bf211a74c2fa",
+      "match": true,
+      "tokens": 2069
+    },
+    {
+      "key": "bmw-nearest1",
+      "i": -1,
+      "ms": 291.89849999999933,
+      "digest": "ce64bad907100c320b458ecac75061107779b9939caa9104fcce5c7ee513e75c",
+      "match": true,
+      "tokens": 103
+    },
+    {
+      "key": "bmw-nearest1",
+      "i": 0,
+      "ms": 135.4372999999996,
+      "digest": "ce64bad907100c320b458ecac75061107779b9939caa9104fcce5c7ee513e75c",
+      "match": true,
+      "tokens": 103
+    },
+    {
+      "key": "bmw-nearest1",
+      "i": 1,
+      "ms": 134.70670000000064,
+      "digest": "ce64bad907100c320b458ecac75061107779b9939caa9104fcce5c7ee513e75c",
+      "match": true,
+      "tokens": 103
+    },
+    {
+      "key": "bmw-nearest1",
+      "i": 2,
+      "ms": 136.44959999999992,
+      "digest": "ce64bad907100c320b458ecac75061107779b9939caa9104fcce5c7ee513e75c",
+      "match": true,
+      "tokens": 103
+    },
+    {
+      "key": "bmw-nearest32",
+      "i": -1,
+      "ms": 139.17439999999988,
+      "digest": "92d72c79d580be5a09b2da6daed140422ad5014962e7076485ffcde6592537ad",
+      "match": true,
+      "tokens": 2338
+    },
+    {
+      "key": "bmw-nearest32",
+      "i": 0,
+      "ms": 174.20449999999983,
+      "digest": "92d72c79d580be5a09b2da6daed140422ad5014962e7076485ffcde6592537ad",
+      "match": true,
+      "tokens": 2338
+    },
+    {
+      "key": "bmw-nearest32",
+      "i": 1,
+      "ms": 138.2038999999986,
+      "digest": "92d72c79d580be5a09b2da6daed140422ad5014962e7076485ffcde6592537ad",
+      "match": true,
+      "tokens": 2338
+    },
+    {
+      "key": "bmw-nearest32",
+      "i": 2,
+      "ms": 134.96280000000115,
+      "digest": "92d72c79d580be5a09b2da6daed140422ad5014962e7076485ffcde6592537ad",
+      "match": true,
+      "tokens": 2338
+    },
+    {
+      "key": "bmw-range",
+      "i": -1,
+      "ms": 136.10800000000017,
+      "digest": "e7e102b5cf3eae2bfc88fe39c70d164d6a28ba19a95335cbf2c4d07c2bbff91d",
+      "match": true,
+      "tokens": 1571
+    },
+    {
+      "key": "bmw-range",
+      "i": 0,
+      "ms": 135.82850000000144,
+      "digest": "e7e102b5cf3eae2bfc88fe39c70d164d6a28ba19a95335cbf2c4d07c2bbff91d",
+      "match": true,
+      "tokens": 1571
+    },
+    {
+      "key": "bmw-range",
+      "i": 1,
+      "ms": 133.67150000000038,
+      "digest": "e7e102b5cf3eae2bfc88fe39c70d164d6a28ba19a95335cbf2c4d07c2bbff91d",
+      "match": true,
+      "tokens": 1571
+    },
+    {
+      "key": "bmw-range",
+      "i": 2,
+      "ms": 138.66280000000006,
+      "digest": "e7e102b5cf3eae2bfc88fe39c70d164d6a28ba19a95335cbf2c4d07c2bbff91d",
+      "match": true,
+      "tokens": 1571
+    },
+    {
+      "key": "classroom-bounds",
+      "i": -1,
+      "ms": 8.897800000000643,
+      "digest": "2eb9932e0545d9f521262d048f32b26c66438cc938d58161dd390c4fc0df346d",
+      "match": true,
+      "tokens": 10382
+    },
+    {
+      "key": "classroom-bounds",
+      "i": 0,
+      "ms": 9.043300000001182,
+      "digest": "2eb9932e0545d9f521262d048f32b26c66438cc938d58161dd390c4fc0df346d",
+      "match": true,
+      "tokens": 10382
+    },
+    {
+      "key": "classroom-bounds",
+      "i": 1,
+      "ms": 8.900900000000547,
+      "digest": "2eb9932e0545d9f521262d048f32b26c66438cc938d58161dd390c4fc0df346d",
+      "match": true,
+      "tokens": 10382
+    },
+    {
+      "key": "classroom-bounds",
+      "i": 2,
+      "ms": 8.870100000000093,
+      "digest": "2eb9932e0545d9f521262d048f32b26c66438cc938d58161dd390c4fc0df346d",
+      "match": true,
+      "tokens": 10382
+    },
+    {
+      "key": "classroom-nearest1",
+      "i": -1,
+      "ms": 299.3689999999988,
+      "digest": "980680c293877765ca40757b27015b1d9815b4fb943c24710297cd12267ec7a6",
+      "match": true,
+      "tokens": 96
+    },
+    {
+      "key": "classroom-nearest1",
+      "i": 0,
+      "ms": 212.7357000000011,
+      "digest": "980680c293877765ca40757b27015b1d9815b4fb943c24710297cd12267ec7a6",
+      "match": true,
+      "tokens": 96
+    },
+    {
+      "key": "classroom-nearest1",
+      "i": 1,
+      "ms": 213.02089999999953,
+      "digest": "980680c293877765ca40757b27015b1d9815b4fb943c24710297cd12267ec7a6",
+      "match": true,
+      "tokens": 96
+    },
+    {
+      "key": "classroom-nearest1",
+      "i": 2,
+      "ms": 201.03360000000066,
+      "digest": "980680c293877765ca40757b27015b1d9815b4fb943c24710297cd12267ec7a6",
+      "match": true,
+      "tokens": 96
+    },
+    {
+      "key": "classroom-nearest32",
+      "i": -1,
+      "ms": 246.1864999999998,
+      "digest": "6fa098f444d6a60508d92e375b31e7499ac4763db47a06a37e7fa392337e3f7a",
+      "match": true,
+      "tokens": 2174
+    },
+    {
+      "key": "classroom-nearest32",
+      "i": 0,
+      "ms": 225.75470000000132,
+      "digest": "6fa098f444d6a60508d92e375b31e7499ac4763db47a06a37e7fa392337e3f7a",
+      "match": true,
+      "tokens": 2174
+    },
+    {
+      "key": "classroom-nearest32",
+      "i": 1,
+      "ms": 247.14000000000124,
+      "digest": "6fa098f444d6a60508d92e375b31e7499ac4763db47a06a37e7fa392337e3f7a",
+      "match": true,
+      "tokens": 2174
+    },
+    {
+      "key": "classroom-nearest32",
+      "i": 2,
+      "ms": 289.0080999999991,
+      "digest": "6fa098f444d6a60508d92e375b31e7499ac4763db47a06a37e7fa392337e3f7a",
+      "match": true,
+      "tokens": 2174
+    },
+    {
+      "key": "classroom-range",
+      "i": -1,
+      "ms": 235.57979999999952,
+      "digest": "665839cb0e6c9b2cda4af09364cb222318361eb257c36e7aade1f03ae281c0fc",
+      "match": true,
+      "tokens": 1111
+    },
+    {
+      "key": "classroom-range",
+      "i": 0,
+      "ms": 240.13750000000073,
+      "digest": "665839cb0e6c9b2cda4af09364cb222318361eb257c36e7aade1f03ae281c0fc",
+      "match": true,
+      "tokens": 1111
+    },
+    {
+      "key": "classroom-range",
+      "i": 1,
+      "ms": 253.43589999999858,
+      "digest": "665839cb0e6c9b2cda4af09364cb222318361eb257c36e7aade1f03ae281c0fc",
+      "match": true,
+      "tokens": 1111
+    },
+    {
+      "key": "classroom-range",
+      "i": 2,
+      "ms": 203.17699999999968,
+      "digest": "665839cb0e6c9b2cda4af09364cb222318361eb257c36e7aade1f03ae281c0fc",
+      "match": true,
+      "tokens": 1111
+    }
+  ],
+  "exe": "548689ec2240a0f642eb96ea6d7f68b17458fca5b919e37a860d41c6f520ca9c",
+  "bridge": "9132044ab5f9ae9a26e2c99705a15d26f634dbe9d0cbf0268c85186048fd9351",
+  "initial": 2454,
+  "tools": 27,
+  "pid": 17056,
+  "edge": [
+    "(2, 0, 5) -> Bench_batch_1 at (3, 0, 5), dist 1, normal (-1, 0, 0), face 0",
+    "(2, 0, 5) -> Bench_batch_0 at (1, 0, 5), dist 1, normal (1, 0, 0), face 2",
+    "(0, 0, 5) -> no surface within range\n(2, 0, 5) -> no surface within range\n(1, 0, 5) -> Bench_batch_0 at (1, 0, 5), dist 0, normal (1, 0, 0), face 2"
+  ]
+}

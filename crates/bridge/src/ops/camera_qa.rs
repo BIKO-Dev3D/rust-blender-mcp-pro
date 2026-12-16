@@ -48,7 +48,7 @@ impl View {
     }
 }
 
-fn sample(
+pub(super) fn sample(
     py: Python<'_>,
     scene: &Obj<'_>,
     a: &CameraQaArgs,

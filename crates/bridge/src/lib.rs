@@ -109,6 +109,9 @@ fn start(py: Python<'_>, headless: bool) -> PyResult<String> {
 /// Stops the bridge and removes its instance file. Safe to call twice.
 #[pyfunction]
 fn stop(py: Python<'_>) -> PyResult<()> {
+    if let Some((shared,_)) = runtime::handles() {
+        ops::record_viewport::live::poll(py,&shared,true);
+    }
     let Some(rt) = lock(&RUNTIME).take() else {
         return Ok(());
     };

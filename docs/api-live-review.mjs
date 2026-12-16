@@ -26,7 +26,7 @@ try{
 await request("initialize",{protocolVersion:"2025-06-18",capabilities:{},clientInfo:{name:"api-review",version:"1"}});
 child.stdin.write(JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized"})+"\n");
 const list=(await request("tools/list",{})).tools;
-assert.equal(list.length,28);
+assert.equal(list.length,27);
 assert(list.find(t=>t.name==="inspect").inputSchema.properties.action.enum.includes("api"));
 const search=(query,extra={},fail=false)=>call("inspect",{action:"api",query,extra},fail);
 const pid=Number(process.argv[2]);assert(Number.isInteger(pid)&&pid>0);

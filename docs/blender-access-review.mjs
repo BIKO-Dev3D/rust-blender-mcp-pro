@@ -23,7 +23,7 @@ for (const mode of ["blender","guarded","off"]) {
   const init=await request("initialize",{protocolVersion:"2025-06-18",capabilities:{},clientInfo:{name:"access-review",version:"1"}});
   child.stdin.write(JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized"})+"\n");
   const list=(await request("tools/list",{})).tools;
-  assert.equal(list.length,28);
+  assert.equal(list.length,27);
   const session=await call("session",{action:"use",pid});
   console.log(mode,session);
   assert(session.includes("0.6.0")&&session.includes(mode));

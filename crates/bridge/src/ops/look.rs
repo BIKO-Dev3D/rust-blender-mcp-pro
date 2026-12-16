@@ -75,11 +75,18 @@ pub fn bounds(py: Python<'_>, objects: &[Obj<'_>]) -> PyResult<Option<Bounds>> {
     let depsgraph = bpy(py)?
         .path("context")?
         .call_method0("evaluated_depsgraph_get")?;
-    let mut corners = Vec::new();
+    evaluated_bounds(&depsgraph, objects)
+}
+
+pub(super) fn evaluated_bounds(
+    depsgraph: &Obj<'_>,
+    objects: &[Obj<'_>],
+) -> PyResult<Option<Bounds>> {
+    let mut corners = Vec::with_capacity(objects.len() * 8);
     for o in objects {
-        let ev = o.call_method1("evaluated_get", (&depsgraph,))?;
-        let m: Vec<Vec<f64>> = ev.g("matrix_world")?.extract()?;
-        let bb: Vec<Vec<f64>> = ev.g("bound_box")?.extract()?;
+        let ev = o.call_method1("evaluated_get", (depsgraph,))?;
+        let m: [[f64; 4]; 4] = ev.g("matrix_world")?.extract()?;
+        let bb: [[f64; 3]; 8] = ev.g("bound_box")?.extract()?;
         for c in bb {
             corners.push([
                 m[0][0] * c[0] + m[0][1] * c[1] + m[0][2] * c[2] + m[0][3],
@@ -88,8 +95,11 @@ pub fn bounds(py: Python<'_>, objects: &[Obj<'_>]) -> PyResult<Option<Bounds>> {
             ]);
         }
     }
+    Ok(from_corners(corners))
+}
+pub(super) fn from_corners(corners: Vec<V3>) -> Option<Bounds> {
     if corners.is_empty() {
-        return Ok(None);
+        return None;
     }
     let mut min = [f64::MAX; 3];
     let mut max = [f64::MIN; 3];
@@ -99,7 +109,7 @@ pub fn bounds(py: Python<'_>, objects: &[Obj<'_>]) -> PyResult<Option<Bounds>> {
             max[i] = max[i].max(c[i]);
         }
     }
-    Ok(Some(Bounds { corners, min, max }))
+    Some(Bounds { corners, min, max })
 }
 
 pub fn pick_targets<'py>(
@@ -232,7 +242,12 @@ struct Scratch<'py> {
 }
 
 pub fn run(py: Python<'_>, a: &LookArgs) -> OpResult {
-    if a.view==LookView::Focus{return super::focus::run(py,a);}
+    if a.view == LookView::Screenshot {
+        return super::screenshot::run(py, a);
+    }
+    if a.view == LookView::Focus {
+        return super::focus::run(py, a);
+    }
     let bpy = bpy(py)?;
     let scene = bpy.path("context.scene")?;
     let mut scratch = Scratch::default();
@@ -917,7 +932,9 @@ fn shoot<'py>(
     // The picture an overlay goes under.
     let mut overlay_view: Option<&str> = None;
     match view {
-        LookView::Image | LookView::Compare | LookView::Focus => unreachable!("handled above"),
+        LookView::Image | LookView::Compare | LookView::Focus | LookView::Screenshot => {
+            unreachable!("handled above")
+        }
         LookView::Viewport => {
             set_scene_aspect(saved)?;
             capture("viewport")?;

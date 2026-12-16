@@ -1,6 +1,21 @@
 # Rust Blender MCP Pro benchmark study
 
-Two experiments answer different questions. The first compared servers on a camera-heavy workload. The second compared object creation strategies inside one server. Neither measured a change in final render speed.
+## Pro 0.6.5 against unmodified EL4CTEO 0.5.7
+
+![Summed call times on shared geometry tasks](docs/brand/geometry.svg)
+
+| December 16, 2026 | EL4CTEO 0.5.7 | Pro 0.6.4 | Pro 0.6.5 |
+|---|---:|---:|---:|
+| Summed time across 129 calls | 11.103 s | 11.253 s | 2.771 s |
+| Definitions and instructions | 19,495 tokens | 2,454 tokens | 2,454 tokens |
+| Requests and full replies | 255,573 tokens | 225,636 tokens | 225,636 tokens |
+| Task checks passed | 129 | 129 | 129 |
+
+Pro 0.6.5 took 75.0% less call time on this geometry-heavy suite. Nearest-surface work dominated. The 100-cube batch remained slower at the median. Pro used 87.4% fewer initial tokens and 11.7% fewer task payload tokens than upstream. Pro 0.6.4 already had these token savings. These figures measure serialized traffic and MCP calls. They do not measure billing, Python execution speed or final rendering.
+
+[Method and limitations](results/upstream65-timed/README.md) · [Raw timings and hashes](results/upstream65-timed/) · [Runner](benchmark/upstream65.mjs)
+
+The earlier studies below address different workloads. **Rust extended** in the December 13 results refers to our older local development build.
 
 ## What changed when we switched servers?
 

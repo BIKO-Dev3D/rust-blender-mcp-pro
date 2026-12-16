@@ -1,5 +1,6 @@
 pub mod animate;
 pub mod animation_qa;
+pub mod validate_scene;
 pub mod facial;
 pub mod garment;
 pub mod simulation;
@@ -22,6 +23,8 @@ pub mod inspect;
 pub mod inventory;
 pub mod io;
 pub mod look;
+mod screenshot;
+pub(crate) mod record_viewport;
 mod focus;
 pub mod look_sheets;
 pub mod material;
@@ -190,6 +193,7 @@ pub fn run_body(py: Python<'_>, job: &Job, op: &Op) -> OpResult {
             InspectAction::Mesh => mesh::get(py, &a.to_mesh_get()),
         },
         Op::Look(a) => look::run(py, a),
+        Op::RecordViewport(a) => record_viewport::run(py, a),
         Op::Render(a) => render::run(py, job, a),
         Op::Nodes(a) => nodes::run(py, a),
         Op::File(a) => io::file(py, a),
@@ -213,6 +217,7 @@ pub fn run_body(py: Python<'_>, job: &Job, op: &Op) -> OpResult {
         Op::Stage(a) => stage::run(py, a),
         Op::CameraQa(a) => camera_qa::run(py, a),
         Op::AnimationQa(a) => animation_qa::run(py, a),
+        Op::ValidateScene(a) => validate_scene::run(py, a),
         Op::Facial(a) => facial::run(py, a),
         Op::Garment(a) => garment::run(py, a),
         Op::Simulation(a) => simulation::run(py, a),

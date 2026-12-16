@@ -1,4 +1,4 @@
-![Rust Blender MCP Pro · 0.6.0 · 28 tools · Apache 2.0 · Experimental](docs/brand/hero.svg)
+![Rust Blender MCP Pro · 0.6.5 · 27 tools · Apache 2.0 · Experimental](docs/brand/hero.svg)
 
 <p align="center">
   <a href="#quick-start"><strong>Quick start</strong></a>　·　
@@ -15,6 +15,8 @@ Control Blender from an MCP client. Ask for a camera check, build an export rig 
 | | Start here | What you can do |
 |---|---|---|
 | 🎥 | [Camera](docs/camera-qa.md) · [Render](docs/render-plan.md) | Find framing issues and check render settings before rendering. |
+| 🎬 | [Viewport recording](docs/record-viewport.md) · [Scene validation](docs/validate-scene.md) | Record an MP4 with timeline audio, then locate missed contacts, sliding feet and obstructed views by frame. |
+| 📐 | [Geometry measurements](docs/pro.md#geometry-measurements) | Find the closest surface to a set of points or measure object bounds. |
 | 🦴 | [Rig](docs/rig.md) · [Retarget](docs/retarget.md) | Check a skeleton, build a game rig and transfer motion. |
 | 🎭 | [Facial](docs/facial.md) · [Garment](docs/garment.md) | Adjust expressions and fit a shell to selected faces. |
 | 🏃 | [Animation QA](docs/animation-qa.md) | Flag possible foot sliding and loop discontinuities. |
@@ -67,6 +69,14 @@ Call `session` with `{"action":"list"}` to confirm the bridge. Ask `pro_info` fo
 </details>
 
 ## Measured performance
+
+### Direct comparison with EL4CTEO
+
+[![129 geometry-heavy calls per build. Upstream 11.103 seconds, Pro 0.6.4 11.253 seconds, Pro 0.6.5 2.771 seconds.](docs/brand/geometry.svg)](results/upstream65-timed/README.md)
+
+Pro 0.6.5 completed this workload **4.01× as fast** as unmodified EL4CTEO 0.5.7. Nearest-surface queries accounted for most of the gain. The 100-cube batch took **333 ms** versus **313 ms** upstream at the median. Initial tool definitions and instructions used 2,454 tokens versus 19,495. [Read the measurements and limitations](results/upstream65-timed/README.md).
+
+### Earlier experiments
 
 [![Historical camera-heavy suite against Blender Authors MCP. Pro used 94.4% fewer payload tokens and 37.1% less summed call time. All 522 Pro checks passed.](docs/brand/stats.svg)](BENCHMARKS.md)
 

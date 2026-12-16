@@ -45,6 +45,8 @@ pub enum Op {
     Facial(FacialArgs),
     Garment(GarmentArgs),
     Simulation(SimulationArgs),
+    RecordViewport(RecordViewportArgs),
+    ValidateScene(ValidateSceneArgs),
 }
 
 impl Op {
@@ -80,7 +82,8 @@ impl Op {
             Op::Facial(_) => "facial",
             Op::Garment(_) => "garment",
             Op::Simulation(_) => "simulation",
-            Op::AnimationQa(_) => "animation_qa",
+            Op::RecordViewport(_) => "record_viewport",
+            Op::ValidateScene(_) => "validate_scene", Op::AnimationQa(_) => "animation_qa",
         }
     }
 
@@ -97,8 +100,8 @@ impl Op {
             }
             Op::Facial(a) => a.action != FacialAction::Report,
             Op::Garment(a) => a.action == GarmentAction::Build,
-            Op::Simulation(_) => true,
-            Op::AnimationQa(_) => false,
+            Op::Simulation(_) | Op::RecordViewport(_) => true,
+            Op::AnimationQa(_) | Op::ValidateScene(_) => false,
             Op::Retarget(a) => a.action == RetargetAction::Bake,
             Op::Skin(a) => a.action == SkinAction::Bind,
             Op::Rig(a) => a.action != RigAction::Check,
@@ -367,7 +370,7 @@ pub enum LookView {
     /// Through the scene camera. overlay=<photo> lays this view (or pose)
     /// over a photo to judge a camera match (overlay_mode blend or edges).
     Camera,
-    /// What the user's 3D viewport shows (interactive sessions only).
+    /// OpenGL viewport render (interactive sessions only).
     Viewport,
     /// Frame selected objects or targets in the interactive 3D viewport. Changes the view only.
     Focus,
@@ -389,6 +392,8 @@ pub enum LookView {
     /// A cut at section {point, normal}, seen along -normal with that side
     /// removed ([0, 0, 1] a plan, [0, -1, 0] a front).
     Section,
+    /// Capture the largest live 3D editor including overlays without starting a render.
+    Screenshot,
 }
 
 #[derive(Debug, Clone, Copy, Default, PartialEq, Eq, Serialize, Deserialize)]
@@ -465,6 +470,25 @@ pub struct LookArgs {
     pub overlay_mode: Option<OverlayMode>,
     #[serde(default)]
     pub stats: bool,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+#[cfg_attr(feature = "schema", derive(schemars::JsonSchema))]
+#[serde(deny_unknown_fields)]
+pub struct RecordViewportArgs {
+    /// Sample 10 camera positions per second at native 720x1280. Mutually exclusive with live.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub preview: bool,
+    /// Record live 30 fps playback at 540x960, reporting actual source coverage.
+    #[serde(default, skip_serializing_if = "std::ops::Not::not")]
+    pub live: bool,
+    /// First scene frame, inclusive.
+    pub start: i32,
+    /// Last scene frame, inclusive.
+    pub end: i32,
+    /// Optional new absolute MP4 path. Defaults to a unique file alongside the blend file.
+    #[serde(default)]
+    pub output: Option<String>,
 }
 
 // A free viewpoint for look view=pose.
@@ -3045,4 +3069,47 @@ pub struct FacialArgs {
     /// Report individual peak offsets and missing ARKit channels.
     #[serde(default)]
     pub detail: bool,
+}
+
+#[derive(Debug,Clone,Serialize,Deserialize)]
+#[cfg_attr(feature="schema",derive(schemars::JsonSchema))]
+#[serde(deny_unknown_fields)]
+pub struct ValidateSceneArgs {
+    pub start:i32,
+    pub end:i32,
+    /// Inclusive ranges, every frame. Up to 32 rules per request.
+    pub checks:Vec<SceneCheck>,
+}
+
+#[derive(Debug,Clone,Copy,PartialEq,Eq,Serialize,Deserialize)]
+#[cfg_attr(feature="schema",derive(schemars::JsonSchema))]
+#[serde(rename_all="snake_case")]
+pub enum CheckKind {Contact,Intersection,Foot,Visibility,Movement,Timing}
+
+#[derive(Debug,Clone,Serialize,Deserialize)]
+#[cfg_attr(feature="schema",derive(schemars::JsonSchema))]
+#[serde(deny_unknown_fields)]
+pub struct SceneCheck {
+    pub kind:CheckKind,
+    pub object:String,
+    /// Mesh counterpart for contact, intersection or timing.
+    pub target:Option<String>,
+    /// Optional inclusive range inside the scan. Use planted intervals for feet.
+    pub frames:Option<[i32;2]>,
+    /// Track this evaluated mesh vertex or a pose bone head instead of the whole object.
+    pub vertex:Option<u32>,
+    pub bone:Option<String>,
+    /// Maximum contact gap or absolute foot height error (default 0.005 Blender units).
+    pub tolerance:Option<f64>,
+    /// Required for movement (per frame); foot planar drift from first frame (default 0.01).
+    pub limit:Option<f64>,
+    pub ground_z:Option<f64>,
+    /// Timing checks compare first contact to this frame, plus/minus slack.
+    pub expected:Option<i32>,
+    pub slack:Option<u32>,
+    pub camera:Option<String>,
+    pub margin:Option<f64>,
+    pub occluders:Option<Vec<String>>,
+    /// low, medium, high or critical. Default high.
+    pub severity:Option<String>,
 }

@@ -2,6 +2,7 @@
 //! or from a blocking loop (headless).
 
 use crate::ops;
+use crate::ops::record_viewport::live;
 use crate::transport::{Job, JobKey, Shared};
 use bmcp_proto::{BridgeMsg, FailKind, Failure, Op};
 use crossbeam_channel::Receiver;
@@ -175,6 +176,14 @@ pub fn run_job(py: Python<'_>, shared: &Shared, job: Job) {
                 ),
             )
             .into()))
+        } else if matches!(&job.op, Op::RecordViewport(a) if a.live) {
+            match live::begin(py, &job) {
+                Ok(()) => {
+                    live::defer(job);
+                    return;
+                }
+                Err(e) => Ok(Err(crate::error::invalid(format!("live: {e:#}")))),
+            }
         } else {
             crate::prof::begin(job.queued.elapsed().as_secs_f64() * 1000.0);
             let outcome = catch_unwind(AssertUnwindSafe(|| ops::dispatch(py, &job)));
@@ -230,6 +239,10 @@ const TICK_BUDGET: Duration = Duration::from_millis(80);
 /// Timer body. Returns the delay until the next call.
 pub fn tick(py: Python<'_>) -> Option<f64> {
     let (shared, rx) = handles()?;
+    if live::active() {
+        live::poll(py, &shared, false);
+        return Some(0.005);
+    }
     if shared.shutdown.load(Ordering::SeqCst) {
         return None;
     }
@@ -238,6 +251,9 @@ pub fn tick(py: Python<'_>) -> Option<f64> {
     let mut next = rx.try_recv().ok();
     while let Some(job) = next.take() {
         run_job(py, &shared, job);
+        if live::active() {
+            return Some(0.005);
+        }
         ran = true;
         if shared.shutdown.load(Ordering::SeqCst) || start.elapsed() > TICK_BUDGET {
             break;

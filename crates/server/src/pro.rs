@@ -61,7 +61,7 @@ impl State {
         let mut schema = Value::Object((*t.input_schema).clone());
         let summary = matches!(
             name.as_str(),
-            "camera_qa" | "scene" | "file" | "inspect" | "batch"
+            "validate_scene" | "camera_qa" | "scene" | "file" | "inspect" | "batch"
         );
         if summary {
             schema["properties"]["response"] = json!({"enum":["summary","issues","full"]});
@@ -82,6 +82,7 @@ impl State {
                 "source weights",
             ),
             "animation_qa" => ("Audit active keys, feet or loop.", "frames feet"),
+            "validate_scene" => ("Frame QA. checks: kind,object + options via pro_info.", "start end checks"),
             "retarget" => ("Fresh FK. Map target→source.", "map frames"),
             "rig" => (
                 "Create from bones. Game keeps bindings. Switch controls IK. Mirror roll from bone.",
@@ -104,22 +105,18 @@ impl State {
                 "Preflight with dry_run. Atomic QA step goes last.",
                 "expected_revision atomic dry_run operation_id",
             ),
-            "object" => (
-                "Create by kind/name. XYZ degrees.",
-                "objects kind name location rotation scale relative",
-            ),
             "file" => ("File info and IO", "path"),
             "measure" => ("Spatial queries and mesh QA", "objects"),
             "animate" => (
                 "Keyframes and timing. key needs keys [{path,frame,value}].",
                 "target keys",
             ),
+            "record_viewport" => ("Camera + audio MP4. 720x1280 at 30fps, preview:true samples 10/s. Or live:true for visible 540x960.", "start end output live preview"),
             "look" => (
-                "Focus frames selection or targets in live viewport.",
+                "screenshot captures live 3D editor without rendering. focus frames targets.",
                 "view targets frames",
             ),
             "material" => ("Edit materials", "name"),
-            "modifier" => ("Modifier stack", "objects type"),
             "render" => (
                 "Plan checks start without rendering. Frames [first,last,step].",
                 "job_id camera frames output",
@@ -135,12 +132,10 @@ impl State {
             "assets" => ("Search or import assets", "query"),
             "bake" => ("Bake texture", "kind"),
             "undo" => ("Undo or redo", "redo"),
-            "nodes" => ("Inspect or edit node trees", "target"),
             _ => return,
         };
         t.description = match name.as_str() {
-            "file" | "session" | "material" | "modifier" | "mesh_edit" | "uv" | "assets"
-            | "undo" | "nodes" => None,
+            "file" | "session" | "material" | "mesh_edit" | "uv" | "assets" | "undo" => None,
             _ => Some(desc.into()),
         };
         let mut short = json!({"type":"object","properties":{"extra":{"type":"object"}}});
@@ -173,9 +168,6 @@ impl State {
             }
             if let Some(default) = v.get("default") {
                 p["default"] = default.clone();
-            }
-            if name == "object" && matches!(k.as_str(), "location" | "scale" | "rotation") {
-                p = json!({"type":"array","items":{"type":"number"},"minItems":3,"maxItems":3});
             }
             if name == "batch" && k == "steps" {
                 p["items"] = json!({"type":"object","properties":{"op":{"type":"string"},"args":{"type":"object"},"id":{"type":"string"}},"required":["op"]});
@@ -271,6 +263,17 @@ impl State {
                     "verify_camera" => "camera_qa",
                     v => v,
                 };
+                // The object operation remains available only inside batch.
+                if op == "object" && let Some(args) = step["args"].as_object() {
+                    static FIELDS: std::sync::OnceLock<Value> = std::sync::OnceLock::new();
+                    let schema = FIELDS.get_or_init(|| serde_json::to_value(
+                        rmcp::schemars::schema_for!(bmcp_proto::ObjectArgs)).unwrap());
+                    for key in args.keys() {
+                        if schema["properties"].get(key).is_none() {
+                            return Err(format!("Step {i}: invalid object field {key}."));
+                        }
+                    }
+                }
                 if let Some(def) = self.definitions.get(tool)
                     && let Some(args) = step["args"].as_object()
                 {
@@ -332,6 +335,13 @@ impl State {
         };
         let d = result.structured_content.as_ref().unwrap_or(&Value::Null);
         let mut out = match m.name.as_str() {
+            "validate_scene" if d["failures"].is_array() => {
+                let rows = d["failures"].as_array().unwrap();
+                if m.issues || rows.len() <= 4 {
+                    return CallToolResult::success(vec![ContentBlock::text(d.to_string())]).into();
+                }
+                json!({"pass":false,"frames":d["frames"],"count":rows.len(),"first":&rows[..4]})
+            }
             "camera_qa" if d["frames"].is_array() => {
                 let mut counts = std::collections::BTreeMap::new();
                 let mut issues = vec![];

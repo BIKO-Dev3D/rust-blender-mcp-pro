@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="308" viewBox="0 0 1120 308" font-family="Arial, Helvetica, sans-serif" fill="#ecf4ff">
+<title>Time across 129 calls per server, lower is better</title>
+<rect width="1120" height="308" rx="18" fill="#091523"/>
+<text x="36" y="46" font-size="24" font-weight="bold">Geometry benchmark</text>
+<text x="1080" y="45" text-anchor="end" fill="#aac1d5" font-size="17">129 calls per build   ·   Seconds   ·   Lower is better</text>
+<g transform="translate(36 77)"><text y="23" font-size="20">EL4CTEO 0.5.7</text><rect x="194" width="744" height="30" rx="5" fill="#1b3046"/><rect x="194" width="688.386" height="30" rx="5" fill="#8ea6c1"/><text x="1044" y="23" text-anchor="end" font-size="21" font-weight="bold">11.103 s</text></g>
+<g transform="translate(36 134)"><text y="23" font-size="20">Pro 0.6.4</text><rect x="194" width="744" height="30" rx="5" fill="#1b3046"/><rect x="194" width="697.686" height="30" rx="5" fill="#f89d68"/><text x="1044" y="23" text-anchor="end" font-size="21" font-weight="bold">11.253 s</text></g>
+<g transform="translate(36 191)"><text y="23" font-size="20">Pro 0.6.5</text><rect x="194" width="744" height="30" rx="5" fill="#1b3046"/><rect x="194" width="171.802" height="30" rx="5" fill="#57e8e1"/><text x="1044" y="23" text-anchor="end" font-size="21" font-weight="bold">2.771 s</text></g>
+<text x="36" y="276" font-size="17" fill="#aac1d5">Blender 5.3 RC   /   Windows   /   Three rounds   /   Factory, BMW and Classroom   /   16 Dec 2026</text>
+</svg>

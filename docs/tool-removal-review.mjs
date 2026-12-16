@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 const root=resolve("target/api-study")+"/";
 (await import("node:fs")).mkdirSync(root,{recursive:true});
 for(const pro of [true,false]){
-const child=spawn(resolve("target/release/rust-blender-mcp.exe"),[...(pro?["--pro"]:[]),"--factory-startup","--exec","off"],{stdio:["pipe","pipe","inherit"],windowsHide:true});
+const child=spawn(resolve(process.argv[2]??"target/release/rust-blender-mcp.exe"),[...(pro?["--pro"]:[]),"--factory-startup","--exec","off"],{stdio:["pipe","pipe","inherit"],windowsHide:true});
 const it=createInterface({input:child.stdout})[Symbol.asyncIterator]();
 let id=0;
 async function request(method,params){
@@ -28,12 +28,16 @@ await request("initialize",{protocolVersion:"2025-06-18",capabilities:{},clientI
 child.stdin.write(JSON.stringify({jsonrpc:"2.0",method:"notifications/initialized"})+"\n");
 const list=(await request("tools/list",{})).tools;
 
-const expected="animate,animation_qa,assets,bake,batch,camera_qa,exec,facial,file,garment,inspect,look,material,measure,mesh_edit,modifier,nodes,object,pro_info,render,retarget,rig,scene,session,set,stage,undo,uv".split(",").filter(n=>pro||n!=="pro_info");
+const expected="animate,animation_qa,assets,bake,batch,camera_qa,exec,facial,file,garment,inspect,look,material,measure,mesh_edit,modifier,nodes,pro_info,record_viewport,render,retarget,rig,scene,session,set,stage,undo,uv,validate_scene".split(",").filter(n=>pro?!["modifier","nodes"].includes(n):n!=="pro_info");
 assert.deepEqual(list.map(t=>t.name).sort(),expected);
 async function rejected(name,args,pattern){
  const reply=await request("tools/call",{name,arguments:args});
  assert(reply.isError,JSON.stringify(reply));
  assert.match(JSON.stringify(reply),pattern);
+}
+if(pro)for(const op of ["modifier","nodes","object"]){
+ await rejected(op,{},/unknown tool|not found|method not found/i);
+ await rejected("pro_info",{tool:op},/unknown tool/i);
 }
 for(const op of ["skin","collision_advanced","simulation","verify_collision"]){
  await rejected(op,{},/unknown tool|not found|method not found/i);

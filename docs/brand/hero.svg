@@ -1737,9 +1737,9 @@
 <polygon points="943.1,102.0 934.9,106.0 933.7,103.9" fill="rgb(255,153,87)" stroke="#091523" stroke-opacity=".62" stroke-width=".8"/>
 <polygon points="952.3,284.7 953.0,275.6 955.4,275.6" fill="rgb(15,59,63)" stroke="#091523" stroke-opacity=".62" stroke-width=".8"/>
 <rect x="48" y="335" width="103" height="43" rx="9" fill="#192b41"/>
-<text x="99.5" y="363" font-size="18" fill="#57e8e1" font-weight="700" text-anchor="middle">v0.6.0</text>
+<text x="99.5" y="363" font-size="18" fill="#57e8e1" font-weight="700" text-anchor="middle">v0.6.5</text>
 <rect x="161" y="335" width="132" height="43" rx="9" fill="#192b41"/>
-<text x="227" y="363" font-size="18" fill="#f5f8ff" font-weight="700" text-anchor="middle">28 TOOLS</text>
+<text x="227" y="363" font-size="18" fill="#f5f8ff" font-weight="700" text-anchor="middle">27 TOOLS</text>
 <rect x="303" y="335" width="158" height="43" rx="9" fill="#192b41"/>
 <text x="382" y="363" font-size="18" fill="#f5f8ff" font-weight="700" text-anchor="middle">APACHE 2.0</text>
 <rect x="471" y="335" width="193" height="43" rx="9" fill="#192b41"/>

@@ -1,6 +1,12 @@
 # Changelog
 
-## Unreleased
+## 0.6.5 · 2026-12-16
+
+- Optimized nearest-surface queries and reused evaluated corners for bounds. [Direct comparison with upstream](results/upstream65-timed/README.md).
+- Since the previous public snapshot, added [scene validation](docs/validate-scene.md), [viewport MP4 recording and screenshots](docs/record-viewport.md).
+- Pro now advertises 27 tools. Standalone `object`, `modifier` and `nodes` calls have been removed from Pro. Existing batch steps remain available.
+
+## Earlier development history
 
 - Added [collision_advanced](docs/collision-advanced.md) for evaluated mesh contacts, convex penetration depth, sampled intrusion and vertical support checks. It is read-only and requires a bridge with the matching capability.
 

@@ -12,7 +12,11 @@
   <a href="https://github.com/abdellah-oubouhouch/rust-blender-mcp-pro/archive/refs/heads/main.zip">Download source ↓</a>
 </p>
 
-**Catch animation problems before the final render.** Use [`record_viewport`](docs/record-viewport.md) to watch the camera view with dialogue, music and sound effects from Blender’s timeline. Then use [`validate_scene`](docs/validate-scene.md) to find which frames fail your checks and by how much.
+**Catch animation problems before the final render.**
+
+- **See it** with [`record_viewport`](docs/record-viewport.md). Preview the camera view with dialogue, music and sound effects from Blender’s timeline.
+- **Measure it** with [`measure`](docs/pro.md#geometry-measurements). Check the gap between a boot and the ground or find the closest point on a prop to a fingertip.
+- **Validate it** with [`validate_scene`](docs/validate-scene.md). Find the exact frames where a planted foot slides or lifts, and see how far it moved.
 
 **Try a foot contact check** in your MCP client. Adapt the frame range and bone name to your shot.
 

@@ -1,4 +1,8 @@
-![Rust Blender MCP Pro · 0.6.5 · 27 tools · Apache 2.0 · Experimental](docs/brand/hero.svg)
+<p align="center">
+  <img src="docs/brand/stop-rendering-blind.png" width="720" alt="Rust Blender MCP Pro. Preview a walk cycle with audio and check where a boot meets the ground before rendering." />
+</p>
+
+<p align="center"><strong>Rust Blender MCP Pro 0.6.5</strong> · 27 tools · Apache 2.0 · Experimental</p>
 
 <p align="center">
   <a href="#quick-start"><strong>Quick start</strong></a>　·　
@@ -8,7 +12,15 @@
   <a href="https://github.com/abdellah-oubouhouch/rust-blender-mcp-pro/archive/refs/heads/main.zip">Download source ↓</a>
 </p>
 
-Control Blender from an MCP client. Ask for a camera check, build an export rig or find a broken animation loop. Pro returns compact summaries and lets you request the details you need.
+**Catch animation problems before the final render.** Use [`record_viewport`](docs/record-viewport.md) to watch the camera view with dialogue, music and sound effects from Blender’s timeline. Then use [`validate_scene`](docs/validate-scene.md) to find which frames fail your checks and by how much.
+
+**Try a foot contact check** in your MCP client. Adapt the frame range and bone name to your shot.
+
+> Preview frames 1–90 with audio. The left foot should stay planted on the floor at Z = 0 from frames 32–46. Track the `sole.L` bone on `Rig`. Report any frame where it drifts more than 0.01 Blender units horizontally or moves more than 0.005 units above or below the floor. Leave the animation unchanged.
+
+The highlighted boot illustrates the problem. Pro returns an MP4 and a separate diagnostic report.
+
+<sub>The [94% token reduction](docs/pro-benchmark.md) compares serialized payloads with Blender Authors MCP on camera-heavy tasks. The [4× speedup](results/upstream65-timed/README.md) compares geometry-heavy calls with EL4CTEO 0.5.7. Neither measures final render speed.</sub>
 
 ## Choose a workflow
 
